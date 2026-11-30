@@ -22,6 +22,7 @@
  */
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { checkPythonCron } from './python-cron-auth.js';
 
 const ROOT = process.cwd();
 const EXEMPT_RE = /\/\/\s*cron-auth-exempt:\s*(.+)/;
@@ -268,9 +269,20 @@ let checked = 0;
 const GATED_REQUIRE_CRON_RE = /\bif\s*\(\s*!\s*requireCron\s*\([^)]*\)\s*\)\s*(?:\{\s*)?return\b/;
 
 for (const cron of crons) {
-  // "/api/cron/foo" -> "api/cron/foo.ts"
+  // Python wrappers have a separate AST rule; existing TS rules stay unchanged.
   const rel = `${cron.path.replace(/^\//, '')}.ts`;
   const file = join(ROOT, rel);
+  const pythonFile = join(ROOT, `${cron.path.replace(/^\//, '')}.py`);
+  if (existsSync(file) && existsSync(pythonFile)) {
+    violations.push(`${cron.path} — both .ts and .py handlers exist; dispatch is ambiguous`);
+    continue;
+  }
+  if (!existsSync(file) && existsSync(pythonFile)) {
+    checked++;
+    const result = checkPythonCron(pythonFile);
+    if (!result.ok) violations.push(`${cron.path}  (${pythonFile}) — ${result.reason}`);
+    continue;
+  }
   if (!existsSync(file)) {
     missing.push(`${cron.path} -> ${rel} (scheduled but the handler does not exist)`);
     continue;
@@ -332,13 +344,17 @@ if (violations.length > 0) {
   for (const v of violations) console.error(`  ${v}`);
   console.error(`
 Every scheduled endpoint is a PUBLIC URL. Vercel calls it on a timer; so can
-anyone else. Add as the first statement of the handler:
+anyone else. For TypeScript, add as the first statement of the handler:
 
     import { requireCron } from '../_cron-utils.js';
     ...
     if (!requireCron(req, res)) return;
 
-Or, if it is genuinely safe to call unauthenticated, say why in the file:
+For Python, import require_cron from api._live.cron and begin do_GET(self)
+with \`if not require_cron(self): return\`, then call self.run_refresh().
+Python wrappers are AST-parsed and never eligible for exemptions.
+
+Or, for TypeScript, if it is genuinely safe to call unauthenticated, say why in the file:
 
     // cron-auth-exempt: <reason>
 `);
