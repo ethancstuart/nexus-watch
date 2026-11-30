@@ -2,11 +2,13 @@
 
 What it reads: the USGS ComCat FDSN event service, one unauthenticated GET:
     https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=<read-7d>&minmagnitude=2.5&orderby=time
-That is every M>=2.5 event worldwide for the last 7 days. parse() then keeps two sets:
-  - South Bay: M>=2.5 within 50 km of a public Manhattan Beach shore reference
-    point (region-level public geography; radius 50 km);
-  - worldwide: M>=5.0.
-The public-region filter runs locally; the request is the worldwide catalogue.
+That is every M>=2.5 event worldwide for the last 7 days. parse() keeps:
+  - California bounding region: M>=2.5, latitude 32.5..42.0 N and longitude
+    -124.5..-114.0 (inclusive). This rectangle is a public coverage region,
+    not an exact state boundary, a watch point or a user's location;
+  - worldwide: M>=4.5.
+There is no owner-specific point, radius or distance. Near-me matching happens
+only on each reader's device using that reader's own watchlist.
 
 Interface (W7):
   fetch(log) -> bytes          the live read; >= 1 s between GETs (1.5 s used); every GET is logged.
@@ -30,7 +32,6 @@ CLI: python3 -I usgs.py fetch <out.raw> [<log.txt>]      one live read, saved
 import datetime as dt
 import hashlib
 import json
-import math
 import os
 import sys
 import time
@@ -44,9 +45,8 @@ UA = "Mozilla/5.0 (compatible; source-check/1.0)"  # generic; no name, project, 
 GAP_S = 1.5
 WINDOW_DAYS = 7
 MIN_MAG_FETCH = 2.5
-REGION = {"watch_id": "public-south-bay-reference", "match_key": "place:manhattan-beach", "point": (-118.41, 33.884),
-          "radius_km": 50.0, "min_mag": 2.5, "label": "South Bay public reference area"}
-WORLD_MIN_MAG = 5.0
+CA_BOUNDS = {"west": -124.5, "east": -114.0, "south": 32.5, "north": 42.0}
+WORLD_MIN_MAG = 4.5
 _last_end = [0.0]
 
 
@@ -123,13 +123,6 @@ def _parse_iso(s):
     return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
-def km_between(lon1, lat1, lon2, lat2):
-    """Great-circle distance (haversine, mean Earth radius 6371.0 km)."""
-    p1, p2 = math.radians(lat1), math.radians(lat2)
-    a = math.sin((p2 - p1) / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(math.radians(lon2 - lon1) / 2) ** 2
-    return 2 * 6371.0 * math.asin(min(1.0, math.sqrt(a)))
-
-
 def _relevance(mag, regional):
     if regional:
         return 0.70 if mag >= 3.0 else 0.60
@@ -173,27 +166,26 @@ def parse(raw, read_at):
     floor_ms = int((read_dt - dt.timedelta(days=WINDOW_DAYS)).timestamp() * 1000)
     ceil_ms = int(read_dt.timestamp() * 1000)
     query = (doc.get("metadata") or {}).get("url")
-    rlon, rlat = REGION["point"]
     items = []
     for f in features:
         p, g = f.get("properties") or {}, f.get("geometry") or {}
         mag, t_ms, eid = p.get("mag"), p.get("time"), f.get("id")
         c = g.get("coordinates") or []
         if mag is None or t_ms is None or not eid or len(c) < 2:
-            continue  # no magnitude, time, id or epicentre: cannot be tested against either rule
+            continue  # no magnitude, time, id or epicentre: cannot be tested against either coverage rule
         if not (floor_ms <= t_ms <= ceil_ms):
             continue
         lon, lat = c[0], c[1]
         depth = c[2] if len(c) > 2 else None
-        d_km = km_between(rlon, rlat, lon, lat)
-        regional = d_km <= REGION["radius_km"] and mag >= REGION["min_mag"]
+        regional = (CA_BOUNDS["west"] <= lon <= CA_BOUNDS["east"] and
+                    CA_BOUNDS["south"] <= lat <= CA_BOUNDS["north"] and mag >= MIN_MAG_FETCH)
         world = mag >= WORLD_MIN_MAG
         if not (regional or world):
             continue
         iid = f"usgs-{eid}"
         upd = p.get("updated")
-        keys = ([REGION["match_key"], "region:california"] if regional else []) + ["topic:earth-wellbeing"]
-        so_what = (f"{d_km:.1f} km from the {REGION['label']} point (computed here from the USGS epicentre)"
+        keys = (["region:california"] if regional else []) + ["topic:earth-wellbeing"]
+        so_what = (f"USGS: M{mag:g} in the California bounding region."
                    if regional else None)
         ev = {
             "evidence_id": f"ev-{iid}", "issuer": "USGS", "title": f"ComCat event {eid} (FDSN GeoJSON, as read)",
@@ -221,9 +213,7 @@ def parse(raw, read_at):
             "map": {"event_id": iid, "label": p.get("title") or p.get("place"), "layer": "quake", "mag": mag},
             "issuer": ISSUER, "issuer_id": eid, "issuer_status": p.get("status"),
             "issuer_time_ms": t_ms, "issuer_updated_ms": upd, "issuer_place": p.get("place"),
-            "rule_sets": (["south_bay_m2.5_50km"] if regional else []) + (["world_m5"] if world else []),
-            "distance_km": round(d_km, 1) if regional else None,
-            "distance_basis": f"haversine from USGS epicentre to {REGION['watch_id']} point" if regional else None,
+            "rule_sets": (["california_bbox_m2.5"] if regional else []) + (["world_m4.5"] if world else []),
             "provenance": "live", "read_at": read_at})
     items.sort(key=lambda i: i["issuer_time_ms"], reverse=True)
     return items

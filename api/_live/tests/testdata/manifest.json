@@ -3,7 +3,7 @@
     "adapter": "usgs",
     "file": "usgs-20261130T133041Z.json.raw",
     "read_at": "2026-11-30T13:30:41Z",
-    "count": 71
+    "count": 129
   },
   {
     "adapter": "nws",

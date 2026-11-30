@@ -17,9 +17,13 @@ configuration names are `DATABASE_URL` and `CRON_SECRET`; values must never be
 logged. Each Python cron includes `data/live/curated/**` and excludes test raws.
 
 Schedules are additive to the existing manifest: 30 minutes (USGS, NWS, FAA),
-two hours (Federal Register, AI feeds), six hours (KEV, EIA). The shared handler
-rejects missing configuration or a wrong bearer header before worker imports or
-feed/file/database I/O. Fixed-size digests use `hmac.compare_digest`.
+two hours (Federal Register, AI feeds), six hours (KEV, EIA). Each Python route explicitly calls `require_cron(self)` as the first statement
+of `do_GET`, returning on refusal before delegating to `run_refresh`. The shared
+helper rejects missing configuration or a wrong bearer header before worker
+imports or feed/file/database I/O. `scripts/check-cron-auth.ts` parses Python
+wrappers with the standard-library AST rule; it never imports route files. The
+TS manifest test verifies every Python route through that same rule, while
+retaining all TypeScript refusal cases. Unsupported wrappers fail closed. Fixed-size digests use `hmac.compare_digest`.
 
 Issuer reads have a 220-second aggregate budget. Publication then obtains a
 transaction advisory lock, loads the latest state of every feed, discards reads
@@ -40,13 +44,14 @@ atomically. The public API must query only live_editions, never live_reads.
 
 ## Port notes
 
-Adapter fetch and parsing behavior is preserved. Three privacy-only wording
-changes replace the prototype's private USGS watch identifier with a public
-South Bay reference label, remove NWS private watch IDs from documentation, and
-remove owner attribution from KEV's generic patch-ranking explanation. The USGS
-public coastal anchor, geographic filter, issuer times and numeric distances
-are unchanged; they are not a reader's location. All personalization remains
-in the browser. AI's product-link guard is included, not silently disabled.
+USGS reads the seven-day worldwide M>=2.5 catalogue, then retains California's
+bounding region (latitude 32.5..42.0 N, longitude -124.5..-114.0, inclusive)
+at M>=2.5 plus worldwide M>=4.5. This is a bounding rectangle, not an exact state
+boundary. There is no owner-specific point, radius, place watch key or computed
+distance. Each user's near-me matching belongs solely to that user's browser.
+The historical 28 November LA sequence remains in the curated CHECKED case.
+The other adapters retain their original fetch/parse behavior with privacy-only
+NWS/KEV wording changes. AI's product-link guard remains included.
 
 Public curated rows follow the prototype's VERIFIED allowlist and overrides;
 see data/live/curated/README.md. Forecast F-C1 is APPROVED with no registered
