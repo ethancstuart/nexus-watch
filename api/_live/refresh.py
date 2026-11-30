@@ -211,6 +211,13 @@ def process_read(name, mod, raw, read_at, state, error=None, stage=None, raw_ref
                 ev.setdefault("domain", it.get("domain"))
                 evidence.setdefault(ev["evidence_id"], ev)
             prev = state["items"].get(key)
+            if name == "fedreg" and it.get("document_fingerprints"):
+                # A newest-page search can evict historical documents without
+                # revising the thread. Remember observed versions; only a new
+                # document or changed issuer content changes this fingerprint.
+                known = (prev or {}).get("item", {}).get("document_fingerprints", {})
+                it["document_fingerprints"] = {**known, **it["document_fingerprints"]}
+                it["fingerprint"] = hashlib.sha256(json.dumps(it["document_fingerprints"], sort_keys=True).encode()).hexdigest()
             own = it.get("status") if it.get("status") in FINAL else None
             if own:
                 status, rev = own, (prev or {}).get("rev", 1)

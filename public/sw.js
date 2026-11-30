@@ -39,6 +39,13 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // Live API: every fallback is stale, even a copy cached seconds ago.
+  // Keep legacy API freshness behavior unchanged.
+  if (url.origin === self.location.origin && url.pathname.startsWith('/api/v2/')) {
+    event.respondWith(networkFirstWithCache(event.request, API_CACHE, true));
+    return;
+  }
+
   // API routes: network-first with stale fallback
   if (url.pathname.startsWith('/api/')) {
     event.respondWith(networkFirstWithCache(event.request, API_CACHE));
@@ -94,9 +101,10 @@ self.addEventListener('message', (event) => {
   }
 });
 
-async function networkFirstWithCache(request, cacheName) {
+async function networkFirstWithCache(request, cacheName, flagFallback = false) {
   try {
     const response = await fetch(request);
+    if (flagFallback && !response.ok) throw new Error('Live API request failed');
     if (response.ok) {
       const cache = await caches.open(cacheName);
       // Clone with timestamp header for freshness checks
@@ -118,11 +126,11 @@ async function networkFirstWithCache(request, cacheName) {
       const cachedAt = parseInt(cached.headers.get('x-sw-cached-at') || '0');
       const ageMs = Date.now() - cachedAt;
       const MAX_STALE = 30 * 60 * 1000; // 30 minutes max stale for API data
-      if (cachedAt > 0 && ageMs > MAX_STALE) {
-        // Too stale — return with warning header
+      if (flagFallback || (cachedAt > 0 && ageMs > MAX_STALE)) {
+        // A live fallback always discloses the failed request; legacy keeps its age threshold.
         const headers = new Headers(cached.headers);
         headers.set('x-sw-stale', 'true');
-        headers.set('x-sw-age-seconds', String(Math.round(ageMs / 1000)));
+        if (cachedAt > 0) headers.set('x-sw-age-seconds', String(Math.max(0, Math.round(ageMs / 1000))));
         return new Response(cached.body, { status: cached.status, headers });
       }
       return cached;

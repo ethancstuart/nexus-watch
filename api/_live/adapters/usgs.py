@@ -32,6 +32,7 @@ CLI: python3 -I usgs.py fetch <out.raw> [<log.txt>]      one live read, saved
 import datetime as dt
 import hashlib
 import json
+import math
 import os
 import sys
 import time
@@ -157,6 +158,18 @@ def feature_collection(raw):
         for k in ("properties", "geometry"):
             if f.get(k) is not None and not isinstance(f[k], dict):
                 raise ValueError(f"features[{i}].{k} is {_jtype(f[k])}, not an object or null")
+    for f in features:
+        p, g = f.get("properties"), f.get("geometry")
+        if f.get("type") != "Feature" or not isinstance(f.get("id"), str) or not f["id"] or not isinstance(p, dict) or not isinstance(g, dict):
+            raise ValueError("USGS feature missing required fields")
+        c = g.get("coordinates")
+        if g.get("type") != "Point" or not isinstance(c, list) or len(c) < 2:
+            raise ValueError("USGS feature missing epicentre")
+        values = [p.get("mag"), p.get("time"), *c]
+        if any(type(v) not in (int, float) or not math.isfinite(v) for v in values):
+            raise ValueError("USGS feature has invalid magnitude, time or coordinates")
+        if not (-180 <= c[0] <= 180 and -90 <= c[1] <= 90):
+            raise ValueError("USGS epicentre outside coordinate bounds")
     return doc, features
 
 
@@ -171,8 +184,6 @@ def parse(raw, read_at):
         p, g = f.get("properties") or {}, f.get("geometry") or {}
         mag, t_ms, eid = p.get("mag"), p.get("time"), f.get("id")
         c = g.get("coordinates") or []
-        if mag is None or t_ms is None or not eid or len(c) < 2:
-            continue  # no magnitude, time, id or epicentre: cannot be tested against either coverage rule
         if not (floor_ms <= t_ms <= ceil_ms):
             continue
         lon, lat = c[0], c[1]

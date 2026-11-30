@@ -152,14 +152,23 @@ export function parseEdition(input: unknown): Edition {
     rules: rows(files['readiness-rules'].rules).filter((value) => linkOk(value, { evidence })),
   };
 }
-export type EditionResult = { ok: true; model: Edition } | { ok: false; reason: string };
+export type EditionResult = { ok: true; model: Edition } | { ok: false; reason: string; cached?: Edition };
 export async function loadEdition(fetcher: typeof fetch = fetch, signal?: AbortSignal): Promise<EditionResult> {
   try {
     const response = await fetcher('/api/v2/edition', { cache: 'no-store', credentials: 'omit', signal });
     if (response.status === 503) return { ok: false, reason: 'No edition is available yet (503).' };
     if (!response.ok) return { ok: false, reason: `Edition unavailable (HTTP ${response.status}).` };
     try {
-      return { ok: true, model: parseEdition(await response.json()) };
+      const model = parseEdition(await response.json());
+      // cached-at also catches young, unmarked fallbacks from the prior worker.
+      if (
+        response.headers.get('x-sw-stale') === 'true' ||
+        response.headers.has('x-sw-cached-at') ||
+        response.headers.has('x-sw-age-seconds')
+      ) {
+        return { ok: false, reason: 'The latest edition request failed.', cached: model };
+      }
+      return { ok: true, model };
     } catch {
       return { ok: false, reason: 'The edition was incomplete or failed the public-data checks.' };
     }
@@ -208,24 +217,44 @@ export function currentItems(values: Row[], model: Edition, lens: Lens): Row[] {
     );
   });
 }
+/** FAA as-read claims need positive membership at this edition's successful read. */
+function faaMembership(value: Row, model: Edition): boolean | null {
+  const event = model.events.find((e) => idOf(e) === value.event_id);
+  const record = { ...event, ...value };
+  const isFaa =
+    record.issuer === 'faa_nas' ||
+    record.adapter === 'faa_nas' ||
+    (record.domain === 'aviation' &&
+      (!!record.as_read || str(row(record.source).url).startsWith('https://nasstatus.faa.gov/')));
+  if (!isFaa) return null;
+  const latest = rows(model.meta.adapters).find((a) => a.adapter === 'faa_nas');
+  if (
+    latest?.health !== 'ok' ||
+    !Number.isFinite(Date.parse(str(latest.read_at))) ||
+    ['EXPIRED', 'CANCELLED'].includes(str(record.status)) ||
+    ['EXPIRED', 'CANCELLED'].includes(str(event?.status)) ||
+    isStale(value, model)
+  )
+    return false;
+  const check = row(record.live_check);
+  if (record.live_check != null) return check.listed === true && check.read_at === latest.read_at;
+  // A non-terminal live record from the successful active-list read is itself membership evidence.
+  return record.provenance === 'live' && record.issuer === 'faa_nas' && record.read_at === latest.read_at;
+}
 export function topFive(values: Row[], model: Edition, lens: Lens, stackKeys: string[] = []): Row[] {
   const win = lensWindow(model, lens);
   const candidates = values.filter(
     (v) =>
       lensKeep(v, lens, model) &&
       !isStale(v, model) &&
+      (lens !== 'travel' || faaMembership(v, model) !== false) &&
       !v.nas_listing &&
       (v.so_what || v.kev) &&
       !/\bGA\s+ACFT\b|general aviation|\bAD AP CLSD TO\b/i.test(str(v.title)) &&
       Date.parse(str(row(v.time).iso)) <= Date.parse(win.to),
   );
   const inWindow = (v: Row) => Date.parse(str(row(v.time).iso)) >= Date.parse(win.from);
-  const priority = (v: Row) =>
-    lens === 'security'
-      ? !!v.kev
-      : lens === 'travel' && v.live_check && row(v.live_check).listed === false
-        ? false
-        : lens === 'travel' && (v.active_as_read === true || row(v.as_read).active === true);
+  const priority = (v: Row) => (lens === 'security' ? !!v.kev : lens === 'travel' && faaMembership(v, model) === true);
   candidates.sort((a, b) => {
     if (lens === 'security') {
       const stack = (v: Row) => strings(v.watch_keys).some((key) => stackKeys.includes(key));

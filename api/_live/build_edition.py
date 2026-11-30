@@ -65,6 +65,49 @@ def in_lens(event, lens):
     return event['domain'] in lens['domains']
 
 
+# Curated public programmes identify airport/type, not a current issuer UUID.
+FAA_CASES = {'av-L1': 'EWR:groundStop', 'av-L2': 'AUS:groundStop', 'av-L3': 'HPN:groundDelay'}
+
+
+def reconcile_faa(events, snapshot, evidence):
+    report = snapshot['report'] if snapshot else {}
+    healthy = report.get('health') == 'ok'
+    at = report.get('read_at')
+    active = [i for i in (snapshot or {}).get('items', [])
+              if i.get('issuer') == 'faa_nas' and i.get('read_at') == at and not i.get('stale')
+              and i.get('status') not in ('EXPIRED', 'CANCELLED')]
+    threads = {i.get('thread_key') for i in active}
+    evidence_id = 'live-ev-faa-listing-' + str(at)
+    for event in events:
+        thread = FAA_CASES.get(event['id'])
+        if not thread:
+            continue
+        listed = thread in threads if healthy else None
+        event['live_check'] = {'read_at': at, 'listed': listed, 'health': report.get('health', 'could_not_read'),
+            'source': 'FAA NAS airport-events', 'evidence_ids': [evidence_id] if healthy else [],
+            'note': ('Listed in this successful FAA read.' if listed else 'Not listed in this successful FAA read.')
+                    if healthy else 'Could not read current FAA membership; historical as-read status is retained.'}
+    if not healthy:
+        return None
+    programmes = [i for i in active if i.get('thread_key', '').split(':')[-1] in ('groundStop', 'groundDelay')]
+    text = (f"FAA NAS listed {len(programmes)} ground stop/delay programme(s) at {at}; "
+            f"{len(active)} active status record(s) in total. This does not describe individual flights.")
+    from .adapters.faa_nas import ENDPOINT
+    evidence.append({'evidence_id': evidence_id, 'issuer': 'FAA', 'title': 'FAA NAS active-list membership as read',
+        'url': ENDPOINT, 'fetched_at': at, 'read_health': 'ok', 'sha256_received': report.get('sha256'),
+        'raw_file': report.get('raw_file'), 'published_at': None, 'quote': None, 'figure': text,
+        'kind': 'FACT', 'confidence': 'high', 'sample': False,
+        'does_not_show': 'Individual flight status or changes after this read.'})
+    return {'id': 'b-faa-current-listing', 'domain': 'aviation', 'section': 'aviation', 'kind': 'FACT',
+        'sample': False, 'provenance': 'live', 'issuer': 'faa_nas', 'adapter': 'faa_nas', 'read_at': at,
+        'title': text, 'text': text, 'so_what': None, 'status': 'NEW', 'relevance': 0.5,
+        'source': {'name': 'FAA NAS airport-events', 'url': ENDPOINT, 'fetched': at},
+        'time': {'iso': at, 'text': 'Feed read ' + at, 'prec': 'instant'},
+        'geo': {'type': 'none', 'precision': 'none'}, 'evidence_ids': [evidence_id],
+        'watch_hits': [], 'watch_keys': [], 'lenses': ['all', 'travel'],
+        'nas_listing': {'read_at': at, 'programmes': len(programmes), 'active_records': len(active)}}
+
+
 def build_edition(snapshots, *, edition_id, curated=None):
     curated = copy.deepcopy(curated if curated is not None else load_curated())
     snapshots = copy.deepcopy(snapshots)
@@ -101,10 +144,11 @@ def build_edition(snapshots, *, edition_id, curated=None):
                 raise ValueError('Invalid live provenance')
             key = (item.get('issuer'), item.get('issuer_id'))
             if key in identities:
-                identities[key]['live_seen'] = {'read_at': item['read_at'], 'status_as_read': item['status'],
+                historical = identities[key]
+                historical['live_seen'] = {'read_at': item['read_at'], 'status_as_read': item['status'],
                     'live_item_id': item['id'], 'stale': item.get('stale', False),
-                    'note': 'Also in the live read; the checked or verified item is shown instead.'}
-                continue
+                    'note': 'Historical checked/verified case; the latest live observation is published separately.'}
+                item['historical_case_id'] = historical['id']
             item.pop('evidence_row', None)
             item.update(checked=False, verified=False, watch_hits=[])
             item.setdefault('so_what', None)
@@ -113,6 +157,7 @@ def build_edition(snapshots, *, edition_id, curated=None):
             item.setdefault('watch_keys', [])
             item['lenses'] = list(dict.fromkeys(['all'] + [l['id'] for l in curated['domains']['lenses'] if l['id'] != 'readiness' and item['domain'] in l['domains']] + item.get('lenses', [])))
             events.append(item)
+    nas_line = reconcile_faa(events, by_adapter.get('faa_nas'), evidence)
     evidence = list({e['evidence_id']: e for e in evidence}.values())
     evidence_ids = {e['evidence_id'] for e in evidence}
     event_ids = set()
@@ -140,6 +185,14 @@ def build_edition(snapshots, *, edition_id, curated=None):
                 hint.update(badge=e['as_read']['label'], as_read_at=e['as_read']['at'])
             e['map'] = hint
     lines = curated['lines']
+    event_by_id = {e['id']: e for e in events}
+    for line in lines:
+        event = event_by_id.get(line.get('event_id'), {})
+        for field in ('live_check', 'live_seen'):
+            if field in event:
+                line[field] = copy.deepcopy(event[field])
+    if nas_line:
+        lines.append(nas_line)
     covered = {l.get('event_id') for l in lines}
     for e in events:
         if e['id'] in covered or e.get('brief_skip'):
@@ -162,13 +215,23 @@ def build_edition(snapshots, *, edition_id, curated=None):
                        'to': as_of, 'hours': 168 if l['id'] == 'markets' else 24,
                        'label': 'This week' if l['id'] == 'markets' else None,
                        **({'days': 7} if l['id'] == 'markets' else {})} for l in lenses}
+    evidence_by_id = {e['evidence_id']: e for e in evidence}
+    def stale(event):
+        # Same rules as the client isStale/currentItems consumer.
+        adapter = event.get('adapter') or event.get('issuer')
+        return (event.get('stale') is True or
+                any(r['adapter'] == adapter and r['health'] != 'ok' for r in reports) or
+                any(evidence_by_id.get(id, {}).get('read_health') not in (None, 'ok', 'unchanged')
+                    for id in event.get('evidence_ids', [])))
     counts_by_lens = {}
     for lens in lenses:
         counts_by_lens[lens['id']] = {}
         w = windows[lens['id']]
         for d in domains:
             es = [e for e in events if e['domain'] == d['id'] and in_lens(e, lens) and utc(w['from']) <= utc(e['time']['iso']) <= utc(w['to'])]
-            counts_by_lens[lens['id']][d['id']] = {'events': len(es), 'new': sum(e['status'] == 'NEW' for e in es),
+            carried = sum(stale(e) for e in es)
+            es = [e for e in es if not stale(e)]
+            counts_by_lens[lens['id']][d['id']] = {'events': len(es), 'carried': carried, 'new': sum(e['status'] == 'NEW' for e in es),
                 'revised': sum(e['status'].startswith('REVISED') for e in es)}
     counts = copy.deepcopy(counts_by_lens['all'])
     for d in domains:

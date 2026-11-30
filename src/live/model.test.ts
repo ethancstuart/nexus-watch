@@ -63,3 +63,59 @@ describe('edition windows and labels', () => {
     expect(topFive(rows, model, 'all').some((row) => row.stale)).toBe(false);
   });
 });
+
+describe('W10-05: Travel needs current successful FAA membership', () => {
+  const at = '2026-11-30T13:30:00Z';
+  function modelWithFaa(health = 'ok') {
+    const data = fixture();
+    (data.meta.adapters as Record<string, unknown>[]).push({ adapter: 'faa_nas', health, read_at: at });
+    return parseEdition(data);
+  }
+  const programme = (extra: Record<string, unknown> = {}) =>
+    item({
+      id: 'faa-programme',
+      domain: 'aviation',
+      layer: 'airport',
+      title: 'Historical FAA programme',
+      active_as_read: true,
+      as_read: { active: true, at: '2026-11-29T21:44:18Z' },
+      relevance: 1,
+      ...extra,
+    });
+  it.each([
+    undefined,
+    { listed: false, read_at: at },
+    { listed: true, read_at: '2026-11-29T21:44:18Z' },
+    { listed: true },
+  ])('keeps absent or unreconciled programmes out of the top five: %j', (live_check) => {
+    expect(topFive([programme({ live_check }), item()], modelWithFaa(), 'travel').map((r) => r.id)).toEqual([
+      'event-1',
+    ]);
+  });
+  it('prioritizes a programme explicitly listed at the latest successful read', () => {
+    expect(
+      topFive([item(), programme({ live_check: { listed: true, read_at: at } })], modelWithFaa(), 'travel')[0].id,
+    ).toBe('faa-programme');
+  });
+  it.each(['EXPIRED', 'CANCELLED'])(
+    'does not lead with a terminal programme even if a previous check said listed: %s',
+    (status) => {
+      expect(
+        topFive([programme({ status, live_check: { listed: true, read_at: at } })], modelWithFaa(), 'travel'),
+      ).toEqual([]);
+    },
+  );
+  it.each(['degraded', 'could_not_read'])(
+    'does not prioritize historical activity after a failed FAA read: %s',
+    (health) => {
+      expect(
+        topFive([programme({ live_check: { listed: true, read_at: at } })], modelWithFaa(health), 'travel'),
+      ).toEqual([]);
+    },
+  );
+  it('accepts a current machine-read FAA programme, but not its stale carry', () => {
+    const live = programme({ provenance: 'live', issuer: 'faa_nas', read_at: at });
+    expect(topFive([live], modelWithFaa(), 'travel')).toHaveLength(1);
+    expect(topFive([{ ...live, stale: true }], modelWithFaa(), 'travel')).toEqual([]);
+  });
+});

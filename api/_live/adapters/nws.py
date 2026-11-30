@@ -1,10 +1,8 @@
 """NWS alerts adapter (BUILD-PLAN W7; owner nw-readiness). Standard library only.
 
-What it reads: the NWS API (api.weather.gov), one unauthenticated GET:
-    https://api.weather.gov/alerts/active?zone=CAC037,PZZ655
-CAC037 is Los Angeles County (NWS county code) and PZZ655 a coastal marine zone. Both are public, region-level
-Public NWS zone identifiers. NWS asks for a User-Agent; a generic one is
-sent, with no name, project, email or other contact detail. No key, no account.
+What it reads: active alerts for California (area=CA), plus all US alerts whose
+NWS severity is Severe or Extreme. Both queries must complete and validate before
+absence is applied. Generic User-Agent; reader-specific matching stays on-device.
 
 Interface (W7):
   fetch(log) -> bytes          the live read; >= 1 s between GETs (1.5 s used); every GET is logged.
@@ -35,12 +33,12 @@ import urllib.error
 import urllib.request
 
 ISSUER = "nws"
-ZONES = ("CAC037", "PZZ655")
-URL = "https://api.weather.gov/alerts/active?zone=" + ",".join(ZONES)
-UA = "Mozilla/5.0 (compatible; source-check/1.0)"  # generic; no name, project, email or contact
+URL = "https://api.weather.gov/alerts/active?area=CA"
+NATIONAL_URL = "https://api.weather.gov/alerts/active?severity=Severe,Extreme"
+SOURCE_NAME = "NWS: California active alerts plus US Severe/Extreme active alerts"
+SCOPE = "California active alerts (area=CA), plus all US active alerts with NWS severity Severe or Extreme."
+UA = "Mozilla/5.0 (compatible; source-check/1.0)"
 GAP_S = 1.5
-# Public area match keys, and the SAME (FIPS-style) code NWS lists for the same area
-WATCH = {"CAC037": ("county:CAC037", "006037"), "PZZ655": ("zone:PZZ655", "057655")}
 _last_end = [0.0]
 
 
@@ -94,7 +92,9 @@ def _get(url, log, accept):
 
 
 def fetch(log):
-    return _get(URL, log, "application/geo+json")
+    # Preserve each query separately so a missing/invalid half cannot mean absence.
+    return json.dumps({"california": json.loads(_get(URL, log, "application/geo+json")),
+                       "national": json.loads(_get(NATIONAL_URL, log, "application/geo+json"))}).encode()
 
 
 # ---------- parse (pure) ----------
@@ -120,7 +120,7 @@ def feature_collection(raw):
     Required: a JSON object with type "FeatureCollection" and a 'features' member that is an array of objects, each
     with object-or-null 'properties' and 'geometry'. A missing, null or non-array 'features' is a failed read, never
     "no active alerts": refresh.py then records the parse failure and carries the last good read as stale instead of
-    expiring every active alert. Only an explicit empty array means NWS listed no active alerts for the zones.
+    expiring every active alert. Only an explicit empty array means NWS listed no active alerts for that query.
     Messages name the shape problem only, never body content."""
     doc = json.loads(raw.decode("utf-8") if isinstance(raw, (bytes, bytearray)) else raw)
     if not isinstance(doc, dict):
@@ -138,22 +138,75 @@ def feature_collection(raw):
         for k in ("properties", "geometry"):
             if f.get(k) is not None and not isinstance(f[k], dict):
                 raise ValueError(f"features[{i}].{k} is {_jtype(f[k])}, not an object or null")
+    if (doc.get("pagination") or {}).get("next"):
+        raise ValueError("Incomplete NWS page; absence cannot be inferred")
+    for f in features:
+        p = f.get("properties")
+        if f.get("type") != "Feature" or "geometry" not in f or not isinstance(p, dict):
+            raise ValueError("NWS feature is missing required fields")
+        if not isinstance(p.get("id") or f.get("id"), str) or not (p.get("id") or f.get("id")):
+            raise ValueError("NWS alert has no identifier")
+        if p.get("status") not in ("Actual", "Test", "Exercise", "System", "Draft"):
+            raise ValueError("NWS alert has invalid status")
+        if not isinstance(p.get("sent"), str) or not _utc(p["sent"]):
+            raise ValueError("NWS alert has no sent time")
+        if p["status"] != "Actual":
+            continue
+        if not isinstance(p.get("event"), str) or not p["event"]:
+            raise ValueError("NWS alert has no event")
+        if p.get("severity") not in ("Extreme", "Severe", "Moderate", "Minor", "Unknown"):
+            raise ValueError("NWS alert has invalid severity")
+        gc = p.get("geocode")
+        if not isinstance(gc, dict) or not isinstance(gc.get("UGC"), list) or not all(isinstance(z, str) for z in gc["UGC"]):
+            raise ValueError("NWS alert has invalid zone codes")
     return doc, features
 
 
+def scoped_features(raw):
+    doc = json.loads(raw)
+    # Standalone collections support offline issuer fixtures; production fetch
+    # always provides both query bodies, including explicit empty collections.
+    if isinstance(doc, dict) and ("california" in doc or "national" in doc):
+        if set(doc) != {"california", "national"}:
+            raise ValueError("Missing NWS coverage query")
+        ca = feature_collection(json.dumps(doc["california"]))[1]
+        national = feature_collection(json.dumps(doc["national"]))[1]
+        tagged = [(f, True) for f in ca] + [(f, False) for f in national]
+    else:
+        tagged = [(f, any(z.startswith("CA") for z in f["properties"].get("geocode", {}).get("UGC", [])))
+                  for f in feature_collection(raw)[1]]
+    kept = {}
+    for f, california in tagged:
+        p = f["properties"]
+        if p["status"] != "Actual" or not (california or p["severity"] in ("Severe", "Extreme")):
+            continue
+        aid = p.get("id") or f["id"]
+        if aid in kept:
+            previous, was_ca = kept[aid]
+            if previous != f:
+                raise ValueError("Conflicting NWS alert across coverage queries")
+            california = california or was_ca
+        kept[aid] = (f, california)
+    return list(kept.values())
+
+
+def coverage(raw, read_at):
+    scoped_features(raw)  # malformed content must not publish a healthy coverage row
+    return [{"source_id": "live-src-nws", "name": SOURCE_NAME, "domain": "hazards",
+             "url": URL, "urls": [URL, NATIONAL_URL], "last_read": read_at,
+             "read_health": "ok", "cadence": "every 30 minutes", "sample": False, "note": SCOPE}]
+
+
 def parse(raw, read_at):
-    doc, features = feature_collection(raw)
+    features = scoped_features(raw)
     sha = hashlib.sha256(raw if isinstance(raw, (bytes, bytearray)) else raw.encode("utf-8")).hexdigest()
     items = []
-    for f in features:
-        p = f.get("properties") or {}
+    for f, california in features:
+        p = f["properties"]
         aid = p.get("id") or f.get("id")
-        if not aid or p.get("status") != "Actual" or not p.get("sent"):
-            continue
         gc = p.get("geocode") or {}
         ugc, same = gc.get("UGC") or [], gc.get("SAME") or []
-        hits = [z for z, (_, s) in WATCH.items() if z in ugc or s in same]
-        keys = [WATCH[z][0] for z in hits] + ["region:california", "topic:earth-wellbeing"]
+        keys = ["zone:" + z for z in ugc] + (["region:california"] if california else []) + ["topic:earth-wellbeing"]
         times = {k: p.get(k) for k in ("sent", "effective", "onset", "expires", "ends")}
         ttext = "; ".join(f"{k} {v}" for k, v in times.items() if v and k in ("sent", "expires", "ends"))
         mtype = p.get("messageType")
@@ -186,7 +239,7 @@ def parse(raw, read_at):
             "layer": "weather",
             "issuer": ISSUER, "issuer_id": aid, "issuer_message_type": mtype,
             "issuer_refs": [r.get("identifier") for r in (p.get("references") or []) if r.get("identifier")],
-            "issuer_times": times, "issuer_zones": ugc, "issuer_same": same, "zone_hits": hits,
+            "issuer_times": times, "issuer_zones": ugc, "issuer_same": same,
             "cap": {k: p.get(k) for k in ("severity", "certainty", "urgency", "response", "category")},
             "area_desc": p.get("areaDesc"),
             "provenance": "live", "read_at": read_at})

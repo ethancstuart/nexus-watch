@@ -65,7 +65,7 @@ export async function renderLive(root: HTMLElement, page: LivePage, id = ''): Pr
   const result = await loadEdition(fetch, controller.signal);
   if (controller.signal.aborted || !shell.isConnected) return;
   content.replaceChildren();
-  if (!result.ok) {
+  if (!result.ok && !result.cached) {
     editionLabel.textContent = 'Could not read the public edition.';
     content.append(
       message(`Could not read — ${result.reason} Coverage and current conditions are unknown.`, true),
@@ -75,8 +75,20 @@ export async function renderLive(root: HTMLElement, page: LivePage, id = ''): Pr
     if (page === 'readiness') renderReadiness(content);
     return;
   }
-  const model = result.model;
-  editionLabel.textContent = `Edition ${str(model.meta.edition_id)} · as of ${str(model.meta.as_of)}`;
+  const model = result.ok ? result.model : result.cached!;
+  if (result.ok) editionLabel.textContent = `Edition ${str(model.meta.edition_id)} · as of ${str(model.meta.as_of)}`;
+  else {
+    editionLabel.textContent = `Showing the last edition we could read, from ${str(model.meta.as_of)} — latest request failed`;
+    editionLabel.classList.add('live-failure');
+    editionLabel.setAttribute('role', 'status');
+    content.append(
+      message(
+        'Could not read the latest edition. Everything below is from the cached snapshot; current conditions and source health are unknown.',
+        true,
+      ),
+      button('Try again', retry),
+    );
+  }
   if (model.withheld)
     content.append(
       message(

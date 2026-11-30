@@ -47,7 +47,7 @@ import urllib.request
 
 ADAPTER = "fedreg"
 ISSUER = "bis"
-PARSER_VERSION = "fedreg-bis-1"
+PARSER_VERSION = "fedreg-bis-2"
 UA = "Mozilla/5.0 (compatible; source-check/1.0)"  # generic; no name, project, e-mail or contact
 GAP_S = 1.5
 TIMEOUT_S = 60
@@ -240,6 +240,8 @@ def parse(raw, read_at):
             "does_not_show": "The rule's text or effect: only the API's metadata fields were read",
             "sample": False,
         }
+        document_fingerprints = {d["document_number"]: hashlib.sha256(
+            json.dumps(d, sort_keys=True, ensure_ascii=False).encode()).hexdigest() for d in docs}
         item = {
             "id": "bis-" + tid.replace(":", "-").replace("+", "_"),
             "domain": "markets",
@@ -271,6 +273,9 @@ def parse(raw, read_at):
             "rin": rins,
             "citation": cit,
             "revisions": [_version(d) for d in docs],
+            # Each thread depends on its issuer documents, never result-page metadata.
+            "document_fingerprints": document_fingerprints,
+            "fingerprint": hashlib.sha256(json.dumps(document_fingerprints, sort_keys=True).encode()).hexdigest(),
             "read_scope": {"description": scope, "count": count, "page_results": len(results)},
             "provenance": "live",
             "read_at": read_at,

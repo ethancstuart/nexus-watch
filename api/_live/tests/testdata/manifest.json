@@ -9,7 +9,7 @@
     "adapter": "nws",
     "file": "nws-20261130T133038Z.json.raw",
     "read_at": "2026-11-30T13:30:38Z",
-    "count": 3
+    "count": 2
   },
   {
     "adapter": "faa_nas",

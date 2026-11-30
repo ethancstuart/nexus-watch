@@ -198,3 +198,31 @@ describe('map geography', () => {
     });
   });
 });
+
+it('W10-05 keeps absent FAA programmes in historical detail, never the Travel lead panel', () => {
+  const data = fixture();
+  const at = data.meta.as_of;
+  (data.meta.adapters as Record<string, unknown>[]).push({ adapter: 'faa_nas', health: 'ok', read_at: at });
+  const old = item({
+    id: 'historical-faa',
+    title: 'Historical FAA ground stop',
+    domain: 'aviation',
+    layer: 'airport',
+    active_as_read: true,
+    as_read: { active: true, at: '2026-11-29T21:44:18Z', label: 'active at 2026-11-29T21:44Z (as read)' },
+    live_check: { listed: false, read_at: at },
+  });
+  data.files.events.events.push(old);
+  data.files.brief.lines.push(old);
+  const root = document.createElement('main');
+  document.body.append(root);
+  renderBrief(root, parseEdition(data));
+  [...root.querySelectorAll('button')].find((b) => b.textContent === 'Travel')!.click();
+  const lead = [...root.querySelectorAll('section')].find(
+    (s) => s.querySelector('h2')?.textContent === 'Overnight in 60 seconds',
+  )!;
+  expect(lead.textContent).not.toContain('Historical FAA ground stop');
+  expect(root.textContent).toContain('Historical FAA ground stop');
+  expect(root.textContent).toContain(`Not listed at the ${at} read.`);
+  expect(root.textContent).toContain('active at 2026-11-29T21:44Z (as read)');
+});

@@ -134,14 +134,24 @@ def _date(s):
 def parse(raw, read_at):
     """Pure: KEV entries added within WINDOW_DAYS before read_at, newest first."""
     doc = json.loads(raw.decode("utf-8") if isinstance(raw, (bytes, bytearray)) else raw)
+    if not isinstance(doc, dict) or not isinstance(doc.get("vulnerabilities"), list):
+        raise ValueError("KEV catalog has no vulnerabilities array")
+    for v in doc["vulnerabilities"]:
+        if not isinstance(v, dict) or any(not isinstance(v.get(k), str) or not v[k].strip()
+                for k in ("cveID", "dateAdded", "dueDate", "vulnerabilityName", "vendorProject", "product", "requiredAction")):
+            raise ValueError("KEV record missing required fields")
+        if not re.fullmatch(r"CVE-\d{4}-\d{4,}", v["cveID"]):
+            raise ValueError("KEV record has invalid CVE identifier")
+        for k in ("dateAdded", "dueDate"):
+            if not _date(v[k]):
+                raise ValueError("KEV record has invalid date")
+            datetime.date.fromisoformat(v[k])
     sha = hashlib.sha256(raw if isinstance(raw, (bytes, bytearray)) else raw.encode("utf-8")).hexdigest()
     read_day = datetime.date.fromisoformat(read_at[:10])
     start = read_day - datetime.timedelta(days=WINDOW_DAYS)
     version, released = doc.get("catalogVersion"), doc.get("dateReleased")
     keep = []
-    for v in doc.get("vulnerabilities", []):
-        if not isinstance(v, dict) or not isinstance(v.get("cveID"), str) or not _date(v.get("dateAdded")):
-            continue
+    for v in doc["vulnerabilities"]:
         added = datetime.date.fromisoformat(v["dateAdded"])
         if start <= added <= read_day:
             keep.append(v)

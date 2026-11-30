@@ -50,8 +50,23 @@ at M>=2.5 plus worldwide M>=4.5. This is a bounding rectangle, not an exact stat
 boundary. There is no owner-specific point, radius, place watch key or computed
 distance. Each user's near-me matching belongs solely to that user's browser.
 The historical 28 November LA sequence remains in the curated CHECKED case.
-The other adapters retain their original fetch/parse behavior with privacy-only
-NWS/KEV wording changes. AI's product-link guard remains included.
+NWS reads California active alerts (`area=CA`) plus all US active alerts whose
+issuer severity is Severe or Extreme. Both public queries must validate before
+absence is applied; missing or incomplete pages fail closed. Zone keys come from
+the issuer record, and requests use a generic User-Agent. Coverage states this
+scope. The saved pre-W10 NWS fixture is filtered by issuer geography/severity;
+its moderate marine alert is outside this independently defined public scope.
+NWS/USGS/KEV malformed documents or records preserve the last good state as stale.
+AI's product-link guard remains included.
+
+Curated cases retain their historical values, while matching live observations
+publish as separate events and Brief lines (including revisions, terminal status
+and stale carries). FAA historical programmes receive current membership checks
+from the latest successful feed, with an evidenced summary in Brief; failed reads
+leave membership unknown. Brief counts exclude stale/failed records using the
+client's rules and report in-window `carried` counts separately. Federal Register
+fingerprints retain each thread's observed issuer-document hashes across page
+eviction, excluding query pagination and result-count metadata. W10 tests include the real TypeScript count consumer.
 
 Public curated rows follow the prototype's VERIFIED allowlist and overrides;
 see data/live/curated/README.md. Forecast F-C1 is APPROVED with no registered
