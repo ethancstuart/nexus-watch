@@ -87,7 +87,7 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(store.state['items']['nws|1']['last_seen'], T2)
         self.assertEqual(store.reads, ['nws'])
 
-    def test_raw_capture_is_gzip_and_oversize_body_is_not_stored(self):
+    def test_raw_capture_gzips_and_skips_oversize(self):
         body = b'issuer data'
         self.assertEqual(gzip.decompress(db.pack_raw(body)), body)
         with patch.object(db, 'MAX_RAW_BYTES', 4):
