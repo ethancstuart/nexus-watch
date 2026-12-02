@@ -1,0 +1,126 @@
+{
+  "domains": [
+    {
+      "id": "hazards",
+      "label": "Hazards",
+      "name": "Hazards",
+      "accent": "--dom-hazards",
+      "scope": "All significant quakes plus severe weather",
+      "case_event_id": "hz-E1",
+      "case_title": "The LA South Bay earthquake sequence, 28 Nov 2026",
+      "check": "lanes14/hazards/CHECK.md: ACCURATE WITH 5 CORRECTIONS (applied)",
+      "map_mode": "points",
+      "status": "checked-case"
+    },
+    {
+      "id": "aviation",
+      "label": "Aviation & Travel",
+      "name": "Aviation & Travel",
+      "accent": "--dom-aviation",
+      "scope": "Airport status, ground stops, delays, airline outages",
+      "case_event_id": null,
+      "case_title": null,
+      "check": null,
+      "map_mode": "none",
+      "status": "verified"
+    },
+    {
+      "id": "cyber",
+      "label": "Cyber & Infrastructure",
+      "name": "Cyber",
+      "accent": "--dom-cyber",
+      "scope": "Vulnerabilities and confirmed incidents",
+      "case_event_id": "cy-E5",
+      "case_title": "Drupal SA-CORE-2026-019 and the two KEV entries",
+      "check": "lanes14/cyber/CHECK.md: ACCURATE WITH 9 CORRECTIONS (applied)",
+      "map_mode": "tray_chip",
+      "status": "checked-case"
+    },
+    {
+      "id": "ai",
+      "label": "AI Developments",
+      "name": "AI Developments",
+      "accent": "--dom-ai",
+      "scope": "Model releases, evaluations, compute, rules",
+      "case_event_id": null,
+      "case_title": null,
+      "check": null,
+      "map_mode": "none",
+      "status": "verified"
+    },
+    {
+      "id": "energy",
+      "label": "Energy & Shipping",
+      "name": "Energy & Shipping",
+      "accent": "--dom-energy",
+      "scope": "Oil prices, flows and chokepoints",
+      "case_event_id": "en-E1",
+      "case_title": "The Brent drop of 4 Nov 2026",
+      "check": "lanes14/energy/CHECK.md: ACCURATE WITH 14 CORRECTIONS (applied)",
+      "map_mode": "areas",
+      "status": "checked-case"
+    },
+    {
+      "id": "conflict",
+      "label": "Conflict & Geopolitics",
+      "name": "Conflict & Geopolitics",
+      "accent": "--dom-conflict",
+      "scope": "Council action, sanctions and official statements",
+      "case_event_id": "cf-EVC1",
+      "case_title": "UNSC resolution 2837 (2026) on Yemen sanctions",
+      "check": "lanes14/conflict/CHECK.md: 14 corrections (applied where this fixture uses the text)",
+      "map_mode": "areas",
+      "status": "checked-case"
+    },
+    {
+      "id": "markets",
+      "label": "Trade, Markets & Technology",
+      "name": "Trade, Markets & Technology",
+      "accent": "--dom-markets",
+      "scope": "Tariffs, export controls, watched companies, prices",
+      "case_event_id": null,
+      "case_title": null,
+      "check": null,
+      "map_mode": "none",
+      "status": "verified"
+    }
+  ],
+  "lenses": [
+    {
+      "id": "all",
+      "label": "All",
+      "domains": ["hazards", "aviation", "cyber", "ai", "energy", "conflict", "markets"],
+      "note": "Everything, ranked by relevance"
+    },
+    {
+      "id": "travel",
+      "label": "Travel",
+      "domains": ["aviation", "hazards", "energy"],
+      "note": "Airports, weather, quakes near travel hubs, fuel"
+    },
+    {
+      "id": "security",
+      "label": "Security",
+      "domains": ["cyber", "conflict", "ai"],
+      "note": "Incidents, vulnerabilities, sanctions, AI-enabled attacks"
+    },
+    {
+      "id": "markets",
+      "label": "Markets",
+      "domains": ["markets", "energy", "ai", "cyber"],
+      "note": "Prices, trade measures, watched companies, crypto platforms"
+    },
+    {
+      "id": "risk",
+      "label": "Risk",
+      "domains": ["hazards", "conflict", "energy", "cyber", "markets"],
+      "note": "What could disrupt operations"
+    },
+    {
+      "id": "readiness",
+      "label": "Readiness",
+      "domains": ["hazards", "energy", "cyber"],
+      "note": "Household readiness: hazards, power and fuel, cyber and infrastructure (a lens, not a domain)"
+    }
+  ]
+}
