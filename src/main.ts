@@ -2,6 +2,7 @@ import './styles/main.css';
 import { applyTheme } from './config/theme.ts';
 import { applyDensity } from './config/density.ts';
 import { Router } from './router.ts';
+import { liveRoute } from './live/route.ts';
 import { registerCommandPalette } from './ui/commandPalette.ts';
 import { registerPwaInstall } from './ui/pwaInstall.ts';
 import { initDataToasts } from './ui/dataToast.ts';
@@ -163,6 +164,16 @@ function renderSpaLedger(): void {
     })
     .catch((err) => showRouteError(appRoot, err));
 }
+
+// Additive live-edition routes; the landing page and legacy handlers stay unchanged.
+router
+  .on('/live', liveRoute(appRoot, 'brief'))
+  .on('/live/map', liveRoute(appRoot, 'map'))
+  .on('/live/watch', liveRoute(appRoot, 'watch'))
+  .on('/live/readiness', liveRoute(appRoot, 'readiness'))
+  .on('/live/coverage', liveRoute(appRoot, 'coverage'))
+  .on('/live/forecasts', liveRoute(appRoot, 'forecasts'))
+  .on('/live/deep/:id', liveRoute(appRoot, 'deep'));
 
 router
   .on('/', () => {

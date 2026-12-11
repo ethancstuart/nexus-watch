@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { checkPythonCron } from '../../../scripts/python-cron-auth.js';
 
 /**
  * EVERY SCHEDULED ENDPOINT REFUSES UNLESS THE SECRET IS SET AND PRESENTED.
@@ -118,6 +119,9 @@ const manifestNames = (
   JSON.parse(readFileSync(join(process.cwd(), 'vercel.json'), 'utf8')) as { crons: { path: string }[] }
 ).crons.map((c) => c.path.replace('/api/cron/', ''));
 
+const typescriptNames = manifestNames.filter((name) => existsSync(join(process.cwd(), `api/cron/${name}.ts`)));
+const pythonNames = manifestNames.filter((name) => existsSync(join(process.cwd(), `api/cron/${name}.py`)));
+
 let fetchSpy: ReturnType<typeof vi.fn>;
 let savedSecret: string | undefined;
 let savedDb: string | undefined;
@@ -161,11 +165,19 @@ const expectNoWork = () => {
 
 describe('the manifest and this test agree', () => {
   it('covers every path vercel.json schedules, and nothing else', () => {
-    expect(Object.keys(LOADERS).sort()).toEqual([...manifestNames].sort());
+    expect(Object.keys(LOADERS).sort()).toEqual([...typescriptNames].sort());
+    expect([...Object.keys(LOADERS), ...pythonNames].sort()).toEqual([...manifestNames].sort());
   });
 });
 
-describe.each(manifestNames)('/api/cron/%s', (name) => {
+describe.each(pythonNames)('/api/cron/%s Python auth', (name) => {
+  it('statically calls the shared fail-closed helper before any I/O', () => {
+    const result = checkPythonCron(join(process.cwd(), `api/cron/${name}.py`));
+    expect(result, result.reason).toEqual({ ok: true, reason: '' });
+  });
+});
+
+describe.each(typescriptNames)('/api/cron/%s', (name) => {
   it('refuses a request with no Authorization header when the secret is set', async () => {
     process.env.CRON_SECRET = SYNTHETIC_SECRET;
     const res = await call(name, { headers: {} });

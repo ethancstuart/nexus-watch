@@ -119,6 +119,34 @@
     {
       "source": "/api",
       "destination": "/index.html"
+    },
+    {
+      "source": "/live",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/live/map",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/live/watch",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/live/readiness",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/live/coverage",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/live/forecasts",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/live/deep/:id",
+      "destination": "/index.html"
     }
   ],
   "crons": [
@@ -189,6 +217,18 @@
     {
       "path": "/api/cron/source-ucdp",
       "schedule": "20 6 3 * *"
+    },
+    {
+      "path": "/api/cron/live-30m",
+      "schedule": "*/30 * * * *"
+    },
+    {
+      "path": "/api/cron/live-2h",
+      "schedule": "0 */2 * * *"
+    },
+    {
+      "path": "/api/cron/live-6h",
+      "schedule": "0 */6 * * *"
     }
   ],
   "headers": [
@@ -239,9 +279,26 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-31fQF/g9KGmEnutu6M7cTHdK4cN5J5z5NRerO5mFMfQ='; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; worker-src 'self' blob:; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-31fQF/g9KGmEnutu6M7cTHdK4cN5J5z5NRerO5mFMfQ='; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
         }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/cron/live-30m.py": {
+      "maxDuration": 300,
+      "includeFiles": "{api/_live/**,data/live/curated/**}",
+      "excludeFiles": "api/_live/tests/**"
+    },
+    "api/cron/live-2h.py": {
+      "maxDuration": 300,
+      "includeFiles": "{api/_live/**,data/live/curated/**}",
+      "excludeFiles": "api/_live/tests/**"
+    },
+    "api/cron/live-6h.py": {
+      "maxDuration": 300,
+      "includeFiles": "{api/_live/**,data/live/curated/**}",
+      "excludeFiles": "api/_live/tests/**"
+    }
+  }
 }

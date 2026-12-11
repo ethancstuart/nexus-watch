@@ -1,0 +1,511 @@
+{
+  "items": [
+    {
+      "id": "cy2-I1",
+      "domain": "cyber",
+      "kind": "FACT",
+      "strength": null,
+      "sample": false,
+      "title": "FBI FLASH: the FBI attributes the \"FaceStealer\" crypto-theft scheme to North Korean state-sponsored hackers and says they stole more than $400 million in cryptocurrency over 18 months",
+      "so_what": "The FBI's advice: join meetings through the official app with an invite code, keep the webcam off until you can see the inviter, and never run scripts offered as a meeting \"fix\".",
+      "source": {
+        "name": "FBI FLASH AC-111226-MS (IC3 Industry Alerts)",
+        "url": "https://www.ic3.gov/CSA/2026/261112.pdf",
+        "published": "2026-11-12T00:00:00Z",
+        "fetched": "2026-11-29T22:05:27Z"
+      },
+      "evidence_ids": ["cy2-EV1", "cy2-EV2"],
+      "status": "NEW",
+      "class": "FLASH",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_keys": [],
+      "watch_hits": [],
+      "lenses": ["all", "security", "markets", "risk"],
+      "relevance": 0.9,
+      "time": {
+        "text": "12 NOVEMBER 2026",
+        "iso": "2026-11-12T00:00:00Z",
+        "prec": "date"
+      },
+      "attribution_note": "The FBI's attribution, as stated in the FLASH. The FLASH names no victim platform.",
+      "checked": false,
+      "verified": true,
+      "merged_from": {
+        "pod": "lanes16/cyber-w2",
+        "verify_row": null,
+        "verify_claim": "FBI warned of a November crypto-theft scheme",
+        "verdict": "VERIFIED (`cy2-I1`)"
+      },
+      "provenance": "verified"
+    },
+    {
+      "id": "cy2-I2",
+      "domain": "cyber",
+      "kind": "FACT",
+      "strength": null,
+      "sample": false,
+      "title": "FBI FLASH: threat actors have used ARTEX, an open-source, LLM-driven penetration-testing framework, to automate intrusions since at least August 2026",
+      "so_what": "The FBI urges organisations with internet-exposed applications, self-service portals, cloud infrastructure and partner or supplier systems to apply the FLASH's Mitigations section.",
+      "source": {
+        "name": "FBI FLASH FLASH-20261113-001 (IC3 Industry Alerts)",
+        "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+        "published": "2026-11-13T00:00:00Z",
+        "fetched": "2026-11-29T22:05:29Z"
+      },
+      "evidence_ids": ["cy2-EV3", "cy2-EV2"],
+      "status": "NEW",
+      "class": "FLASH",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_keys": [],
+      "watch_hits": [],
+      "lenses": ["all", "security", "risk"],
+      "relevance": 0.88,
+      "time": {
+        "text": "13 NOVEMBER 2026",
+        "iso": "2026-11-13T00:00:00Z",
+        "prec": "date"
+      },
+      "checked": false,
+      "verified": true,
+      "merged_from": {
+        "pod": "lanes16/cyber-w2",
+        "verify_row": null,
+        "verify_claim": "FBI warned of an AI-driven attack framework in November",
+        "verdict": "VERIFIED (`cy2-I2`)"
+      },
+      "provenance": "verified"
+    },
+    {
+      "id": "cy2-I3",
+      "domain": "cyber",
+      "kind": "FACT",
+      "strength": null,
+      "sample": false,
+      "title": "Microsoft Threat Intelligence: state-sponsored and financially motivated actors have integrated ARTEX into their tooling since its July 2026 release",
+      "so_what": "Microsoft says ARTEX adds no new techniques, and that its most reliable signal is behavioural: many varied requests in a short time.",
+      "source": {
+        "name": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+        "published": "2026-11-25T18:09:06Z",
+        "fetched": "2026-11-29T22:05:30Z"
+      },
+      "evidence_ids": ["cy2-EV4"],
+      "status": "NEW",
+      "class": "Security blog post",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_keys": [],
+      "watch_hits": [],
+      "lenses": ["all", "security"],
+      "relevance": 0.75,
+      "time": {
+        "text": "2026-11-25T18:09:06+00:00",
+        "iso": "2026-11-25T18:09:06Z",
+        "prec": "instant"
+      },
+      "attribution_note": "Microsoft names the actors in its post; they are Microsoft's designations and are not repeated here.",
+      "checked": false,
+      "verified": true,
+      "merged_from": {
+        "pod": "lanes16/cyber-w2",
+        "verify_row": null,
+        "verify_claim": "Microsoft published a November report on AI-enabled attacks",
+        "verdict": "VERIFIED (`cy2-I3`)"
+      },
+      "provenance": "verified"
+    },
+    {
+      "id": "cy2-I4",
+      "domain": "cyber",
+      "kind": "FACT",
+      "strength": null,
+      "sample": false,
+      "title": "Microsoft research: two studies show post-training supply-chain attacks can hide backdoors that hijack AI coding agents",
+      "so_what": "Microsoft argues that trust in AI agents needs observability and controls outside the model.",
+      "source": {
+        "name": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
+        "published": "2026-11-12T17:00:00Z",
+        "fetched": "2026-11-29T22:05:33Z"
+      },
+      "evidence_ids": ["cy2-EV5"],
+      "status": "NEW",
+      "class": "Security blog post (research)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_keys": [],
+      "watch_hits": [],
+      "lenses": ["all", "security"],
+      "relevance": 0.55,
+      "time": {
+        "text": "2026-11-12T17:00:00+00:00 (modified 2026-11-23T22:30:28+00:00)",
+        "iso": "2026-11-12T17:00:00Z",
+        "prec": "instant"
+      },
+      "checked": false,
+      "verified": true,
+      "merged_from": {
+        "pod": "lanes16/cyber-w2",
+        "verify_row": null,
+        "verify_claim": "Microsoft published November research on attacks on AI coding agents",
+        "verdict": "VERIFIED (`cy2-I4`)"
+      },
+      "provenance": "verified"
+    },
+    {
+      "id": "cy2-I5",
+      "domain": "cyber",
+      "kind": "FACT",
+      "strength": null,
+      "sample": false,
+      "title": "UK NCSC: a \"marked rise in AI-assisted cyber attacks\" since September 2026, by threat actors using agentic offensive frameworks",
+      "so_what": "The NCSC says the weaknesses are familiar; what has changed is how quickly, persistently and cheaply they are attacked.",
+      "source": {
+        "name": "UK NCSC blog",
+        "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+        "published": "2026-11-24T12:00:00Z",
+        "fetched": "2026-11-29T22:05:36Z"
+      },
+      "evidence_ids": ["cy2-EV6"],
+      "status": "NEW",
+      "class": "Blog",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_keys": [],
+      "watch_hits": [],
+      "lenses": ["all", "security", "risk"],
+      "relevance": 0.8,
+      "time": {
+        "text": "2026-11-24",
+        "iso": "2026-11-24T00:00:00Z",
+        "prec": "date"
+      },
+      "checked": false,
+      "verified": true,
+      "merged_from": {
+        "pod": "lanes16/cyber-w2",
+        "verify_row": null,
+        "verify_claim": "The UK NCSC reported a rise in AI-assisted attacks",
+        "verdict": "VERIFIED (`cy2-I5`)"
+      },
+      "provenance": "verified"
+    },
+    {
+      "id": "cy2-I6",
+      "domain": "cyber",
+      "kind": "FACT",
+      "strength": null,
+      "sample": false,
+      "title": "UK NCSC Assessment \"Artificial intelligence and cyber intrusion\": AI-enabled threat trends, with three scenarios to 2028",
+      "so_what": "The NCSC says its scenarios are plausible possibilities, not predictions.",
+      "source": {
+        "name": "UK NCSC report",
+        "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+        "published": "2026-11-03T12:00:00Z",
+        "fetched": "2026-11-29T22:05:38Z"
+      },
+      "evidence_ids": ["cy2-EV7"],
+      "status": "NEW",
+      "class": "NCSC Assessment",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_keys": [],
+      "watch_hits": [],
+      "lenses": ["all", "security", "risk"],
+      "relevance": 0.6,
+      "time": {
+        "text": "RSS 2026-11-03 (page dates 2026-11-02 and 2026-11-03)",
+        "iso": "2026-11-03T00:00:00Z",
+        "prec": "date"
+      },
+      "checked": false,
+      "verified": true,
+      "merged_from": {
+        "pod": "lanes16/cyber-w2",
+        "verify_row": null,
+        "verify_claim": "The UK NCSC published an AI and cyber-intrusion assessment",
+        "verdict": "VERIFIED (`cy2-I6`)"
+      },
+      "provenance": "verified"
+    },
+    {
+      "id": "cy2-I7",
+      "domain": "cyber",
+      "kind": "FACT",
+      "strength": null,
+      "sample": false,
+      "title": "Mandiant (Google Threat Intelligence): multiple 2026 incidents of \"LLMJacking\", in which threat actors hijacked enterprise access to large language models",
+      "so_what": "Mandiant reports fraudulent charges above $100,000 in a single day, and up to $1 million in total at some organisations, before access was revoked.",
+      "source": {
+        "name": "Google Cloud Blog, Threat Intelligence",
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
+        "published": "2026-11-02T14:00:00Z",
+        "fetched": "2026-11-29T22:05:39Z"
+      },
+      "evidence_ids": ["cy2-EV8"],
+      "status": "NEW",
+      "class": "Threat intelligence blog post",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_keys": [],
+      "watch_hits": [],
+      "lenses": ["all", "security", "markets"],
+      "relevance": 0.65,
+      "time": {
+        "text": "RSS 2026-11-02T14:00:00Z",
+        "iso": "2026-11-02T14:00:00Z",
+        "prec": "instant"
+      },
+      "checked": false,
+      "verified": true,
+      "merged_from": {
+        "pod": "lanes16/cyber-w2",
+        "verify_row": null,
+        "verify_claim": "Google or Mandiant reported \"LLMJacking\" in November",
+        "verdict": "VERIFIED (`cy2-I7`)"
+      },
+      "provenance": "verified"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "cy2-EV1",
+      "source_id": "cy2-src-ic3",
+      "issuer": "FBI",
+      "title": "FLASH AC-111226-MS: North Korean Hackers Use Secretly Recorded Webcam Library of 900+ Tech Workers in $400M \"FaceStealer\" Crypto Theft Scheme",
+      "url": "https://www.ic3.gov/CSA/2026/261112.pdf",
+      "published_at": "2026-11-12",
+      "published_prec": "date",
+      "published_text": "12 NOVEMBER 2026",
+      "fetched_at": "2026-11-29T22:05:27Z",
+      "read_health": "ok",
+      "sha256_received": "f12a76dc2460cf7576647d43449cebba69a74bf1ecac9cd48402dd0975e1bb4d",
+      "raw_file": "lanes16/cyber-w2/raw/r01.html (a PDF; text in derived/r01.txt)",
+      "quote": "the actors have stolen more than $400 million in cryptocurrency over the past 18 months",
+      "figure": "Over 900 victim webcam videos seized by the FBI",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Which platforms or companies were victims (none named); technical stages are deliberately not reproduced here",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "cy2-EV2",
+      "source_id": "cy2-src-ic3",
+      "issuer": "FBI IC3",
+      "title": "IC3 Industry Alerts listing (2026)",
+      "url": "https://www.ic3.gov/CSA",
+      "published_at": null,
+      "published_prec": null,
+      "published_text": "listing: ARTEX Fri, 13 Nov 2026; Gootloader Mon, 16 Nov 2026",
+      "fetched_at": "2026-11-29T22:03:57Z",
+      "read_health": "ok",
+      "sha256_received": "746b2079af963fec4974f8e0337c900c4ab75b0c706fbf22ca02bc50bf463e0d",
+      "raw_file": "lanes16/cyber-w2/raw/c02.html",
+      "quote": null,
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Alert contents (read from the PDFs)",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "cy2-EV3",
+      "source_id": "cy2-src-ic3",
+      "issuer": "FBI",
+      "title": "FLASH-20261113-001: Threat Overview of ARTEX Autonomous Penetration Testing Framework",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+      "published_at": "2026-11-13",
+      "published_prec": "date",
+      "published_text": "13 NOVEMBER 2026",
+      "fetched_at": "2026-11-29T22:05:29Z",
+      "read_health": "ok",
+      "sha256_received": "9daa102a5996410d7bf39f828bf101c8434a20312338da3fa8346d9b2e9ef58f",
+      "raw_file": "lanes16/cyber-w2/raw/r02.html (a PDF; text in derived/r02.txt)",
+      "quote": "ARTEX is an open-source, large language model (LLM)-driven agentic platform that threat actors have weaponized",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "IOCs and techniques are deliberately not reproduced; the IOC file was not fetched",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "cy2-EV4",
+      "source_id": "cy2-src-msft",
+      "issuer": "Microsoft Threat Intelligence",
+      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+      "published_at": "2026-11-25T18:09:06Z",
+      "published_prec": "instant",
+      "published_text": "2026-11-25T18:09:06+00:00",
+      "fetched_at": "2026-11-29T22:05:30Z",
+      "read_health": "ok",
+      "sha256_received": "2a17e0f49896f5cc628466c1cbcb24cf93d8e959ec0741ae30116957e867f323",
+      "raw_file": "lanes16/cyber-w2/raw/r03.html",
+      "quote": "ARTEX does not introduce new attack techniques",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Victims; actor attributions are Microsoft's own",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "cy2-EV5",
+      "source_id": "cy2-src-msft",
+      "issuer": "Microsoft",
+      "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
+      "published_at": "2026-11-12T17:00:00Z",
+      "published_prec": "instant",
+      "published_text": "2026-11-12T17:00:00+00:00",
+      "fetched_at": "2026-11-29T22:05:33Z",
+      "read_health": "ok",
+      "sha256_received": "3f83d864080e28e4f723c0234d5d7da6aea9eae10e68651b5a7801b071fbaa3f",
+      "raw_file": "lanes16/cyber-w2/raw/r04.html",
+      "quote": "trustworthy enterprise AI requires independent observability and controls that sit outside the model",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Any observed in-the-wild incident: these are research studies",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "cy2-EV6",
+      "source_id": "cy2-src-ncsc",
+      "issuer": "UK NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "published_at": "2026-11-24",
+      "published_prec": "date",
+      "published_text": "2026-11-24",
+      "fetched_at": "2026-11-29T22:05:36Z",
+      "read_health": "ok",
+      "sha256_received": "7619383b99d6b904a127df23edeb1d0e7669429ba59c13dc76fc202b98c905e9",
+      "raw_file": "lanes16/cyber-w2/raw/r05.html",
+      "quote": "Since September 2026, the NCSC has seen a marked rise in AI-assisted cyber attacks.",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Which frameworks; the text read names none",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "cy2-EV7",
+      "source_id": "cy2-src-ncsc",
+      "issuer": "UK NCSC",
+      "title": "Artificial intelligence and cyber intrusion (NCSC Assessment)",
+      "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+      "published_at": "2026-11-03",
+      "published_prec": "date",
+      "published_text": "RSS 2026-11-03; page dates 2026-11-02 and 2026-11-03",
+      "fetched_at": "2026-11-29T22:05:38Z",
+      "read_health": "ok",
+      "sha256_received": "75105fa37f5aacccc60d14a3c8551ecce6a5a2c998616607e3020d284151d5d3",
+      "raw_file": "lanes16/cyber-w2/raw/r06.html",
+      "quote": "The scenarios are assessed to be plausible possibilities in the medium-term but are not predictions",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "The key judgements are the NCSC's own and are not repeated here",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "cy2-EV8",
+      "source_id": "cy2-src-gtig",
+      "issuer": "Mandiant (Google Threat Intelligence)",
+      "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
+      "published_at": "2026-11-02T14:00:00Z",
+      "published_prec": "instant",
+      "published_text": "RSS 2026-11-02T14:00:00Z",
+      "fetched_at": "2026-11-29T22:05:39Z",
+      "read_health": "ok",
+      "sha256_received": "e56653d5245056fef692a3eb1e41070be66e58ced39b368408eae85f1dfa53d5",
+      "raw_file": "lanes16/cyber-w2/raw/r07.html",
+      "quote": "threat actors hijacked enterprise access to Large Language Models (LLMs), a tactic known as \"LLMJacking.\"",
+      "figure": "Over $100,000 in fraudulent charges in a single day; up to $1 million cumulative at some organisations",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Named victims",
+      "sample": false,
+      "provenance": "verified"
+    }
+  ],
+  "links": [
+    {
+      "id": "cy2-L1",
+      "link_id": "cy2-L1",
+      "from": "cy2-I2",
+      "to": "cy2-I3",
+      "from_label": null,
+      "to_label": null,
+      "relation": "same_framework",
+      "kind": "FACT",
+      "strength": null,
+      "quote": null,
+      "basis": "The FBI FLASH and Microsoft's post both describe ARTEX by name",
+      "source": {
+        "name": "FBI: FLASH-20261113-001: Threat Overview of ARTEX Autonomous Penetration Testing Framework",
+        "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+        "published": "2026-11-13T00:00:00Z",
+        "fetched": "2026-11-29T22:05:29Z"
+      },
+      "sample": false,
+      "domain": "cyber",
+      "domains": ["cyber"],
+      "note": null,
+      "evidence_ids": ["cy2-EV3", "cy2-EV4"],
+      "merged_from": "lanes16/cyber-w2",
+      "provenance": "verified"
+    },
+    {
+      "id": "cy2-L2",
+      "link_id": "cy2-L2",
+      "from": "cy2-I5",
+      "to": "cy2-I2",
+      "from_label": null,
+      "to_label": null,
+      "relation": "may_include",
+      "kind": "INFERENCE",
+      "strength": "moderate",
+      "quote": null,
+      "basis": null,
+      "source": {
+        "name": "UK NCSC: Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+        "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+        "published": "2026-11-24T00:00:00Z",
+        "fetched": "2026-11-29T22:05:36Z"
+      },
+      "sample": false,
+      "domain": "cyber",
+      "domains": ["cyber"],
+      "note": "The NCSC text read describes \"agentic offensive frameworks\" without naming ARTEX; that ARTEX is among them is our inference.",
+      "evidence_ids": ["cy2-EV6", "cy2-EV3"],
+      "merged_from": "lanes16/cyber-w2",
+      "provenance": "verified"
+    }
+  ],
+  "coverage": []
+}
