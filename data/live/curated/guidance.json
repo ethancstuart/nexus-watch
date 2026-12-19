@@ -1,0 +1,2205 @@
+{
+  "items": [
+    {
+      "id": "rd-G01",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Ready.gov: store at least one gallon of water per person per day for several days",
+      "so_what": "The per-person, per-day water figure the kit model uses by default; Ready.gov adds that very hot weather can double it.",
+      "source": {
+        "name": "Ready.gov (FEMA): Water",
+        "url": "https://www.ready.gov/water",
+        "published": "2021-02-22T00:00:00Z",
+        "fetched": "2026-11-29T23:10:18Z",
+        "published_text": "2021-02-22"
+      },
+      "evidence_ids": ["rd-EV01"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.7,
+      "time": {
+        "text": "Last Updated: 02/22/2021",
+        "iso": "2021-02-22T00:00:00Z",
+        "prec": "date",
+        "basis": "issuer"
+      },
+      "topic": "water",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G02",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Ready.gov: store at least a several-day supply of non-perishable food",
+      "so_what": "Ready.gov gives no day count for food; the kit model uses the owner's own days figure.",
+      "source": {
+        "name": "Ready.gov (FEMA): Food",
+        "url": "https://www.ready.gov/food",
+        "published": "2026-03-12T00:00:00Z",
+        "fetched": "2026-11-29T23:10:20Z",
+        "published_text": "2026-03-12"
+      },
+      "evidence_ids": ["rd-EV02"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.7,
+      "time": {
+        "text": "Last Updated: 03/12/2026",
+        "iso": "2026-03-12T00:00:00Z",
+        "prec": "date",
+        "basis": "issuer"
+      },
+      "topic": "food",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G03",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Ready.gov kit list includes a battery-powered or hand crank radio and a NOAA Weather Radio with tone alert",
+      "so_what": "A receive-only path that does not depend on home power or the internet.",
+      "source": {
+        "name": "Ready.gov (FEMA): Build A Kit",
+        "url": "https://www.ready.gov/kit",
+        "published": "2026-07-01T00:00:00Z",
+        "fetched": "2026-11-29T23:10:23Z",
+        "published_text": "2026-07-01"
+      },
+      "evidence_ids": ["rd-EV03"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.5,
+      "time": {
+        "text": "Last Updated: 07/01/2026",
+        "iso": "2026-07-01T00:00:00Z",
+        "prec": "date",
+        "basis": "issuer"
+      },
+      "topic": "comms",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G04",
+      "domain": "energy",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Ready.gov: use generators and fuel outdoors, at least 20 feet from windows, doors and attached garages",
+      "so_what": "Shown whenever a power-outage rule fires; Ready.gov also gives about 4 hours for a closed refrigerator and about 48 for a full freezer.",
+      "source": {
+        "name": "Ready.gov (FEMA): Power Outages",
+        "url": "https://www.ready.gov/power-outages",
+        "published": "2026-06-04T00:00:00Z",
+        "fetched": "2026-11-29T23:10:25Z",
+        "published_text": "2026-06-04"
+      },
+      "evidence_ids": ["rd-EV04"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.6,
+      "time": {
+        "text": "Last Updated: 06/04/2026",
+        "iso": "2026-06-04T00:00:00Z",
+        "prec": "date",
+        "basis": "issuer"
+      },
+      "topic": "generator",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G05",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Ready.gov: an earthquake supply kit should hold enough food and water for several days",
+      "so_what": "Preparedness guidance only; NexusWatch makes no earthquake forecast.",
+      "source": {
+        "name": "Ready.gov (FEMA): Earthquakes",
+        "url": "https://www.ready.gov/earthquakes",
+        "published": "2026-09-09T00:00:00Z",
+        "fetched": "2026-11-29T23:10:28Z",
+        "published_text": "2026-09-09"
+      },
+      "evidence_ids": ["rd-EV05"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.5,
+      "time": {
+        "text": "Last Updated: 09/09/2026",
+        "iso": "2026-09-09T00:00:00Z",
+        "prec": "date",
+        "basis": "issuer"
+      },
+      "topic": "earthquake",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G06",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Ready.gov: heat waves may cause you to lose power",
+      "so_what": "Ready.gov's own link between heat and power loss; the heat rule therefore also checks the power items.",
+      "source": {
+        "name": "Ready.gov (FEMA): Extreme Heat",
+        "url": "https://www.ready.gov/heat",
+        "published": "2026-07-16T00:00:00Z",
+        "fetched": "2026-11-29T23:10:30Z",
+        "published_text": "2026-07-16"
+      },
+      "evidence_ids": ["rd-EV06"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.6,
+      "time": {
+        "text": "Last Updated: 07/16/2026",
+        "iso": "2026-07-16T00:00:00Z",
+        "prec": "date",
+        "basis": "issuer"
+      },
+      "topic": "heat",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G07",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Ready.gov: keep your cell phone charged when wildfires could be in your area",
+      "so_what": "Ties fire-weather rules to the battery and comms items.",
+      "source": {
+        "name": "Ready.gov (FEMA): Wildfires",
+        "url": "https://www.ready.gov/wildfires",
+        "published": "2026-11-18T00:00:00Z",
+        "fetched": "2026-11-29T23:10:33Z",
+        "published_text": "2026-11-18"
+      },
+      "evidence_ids": ["rd-EV07"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.5,
+      "time": {
+        "text": "Last Updated: 11/18/2026",
+        "iso": "2026-11-18T00:00:00Z",
+        "prec": "date",
+        "basis": "issuer"
+      },
+      "topic": "wildfire",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G08",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Ready.gov: Wireless Emergency Alerts are free and need no subscription",
+      "so_what": "Official alerts reach phones without NexusWatch; NexusWatch sends no push notifications.",
+      "source": {
+        "name": "Ready.gov (FEMA): Emergency Alerts",
+        "url": "https://www.ready.gov/alerts",
+        "published": "2026-05-27T00:00:00Z",
+        "fetched": "2026-11-29T23:10:36Z",
+        "published_text": "2026-05-27"
+      },
+      "evidence_ids": ["rd-EV08"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.5,
+      "time": {
+        "text": "Last Updated: 05/27/2026",
+        "iso": "2026-05-27T00:00:00Z",
+        "prec": "date",
+        "basis": "issuer"
+      },
+      "topic": "alerts",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G09",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Red Cross: water, one gallon per person per day; 3-day supply for evacuation, 2-week supply for home",
+      "so_what": "The Red Cross's home figure is two weeks; the kit model shows it beside Ready.gov's \"several days\" without merging them.",
+      "source": {
+        "name": "American Red Cross: Survival Kit Supplies",
+        "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/survival-kit-supplies.html",
+        "published": null,
+        "fetched": "2026-11-29T23:10:47Z"
+      },
+      "evidence_ids": ["rd-EV09"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.7,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:10:47Z",
+        "iso": "2026-11-29T23:10:47Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "water",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G10",
+      "domain": "energy",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Red Cross: store non-perishable food and water supplies for at least two weeks for power outages",
+      "so_what": "A two-week target the owner can pick in the kit model; a half-full freezer holds for about 24 hours.",
+      "source": {
+        "name": "American Red Cross: Power Outage Safety",
+        "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html",
+        "published": null,
+        "fetched": "2026-11-29T23:10:49Z"
+      },
+      "evidence_ids": ["rd-EV10"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.7,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:10:49Z",
+        "iso": "2026-11-29T23:10:49Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "power",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G11",
+      "domain": "energy",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Red Cross: store generator fuel in an approved safety can",
+      "so_what": "Red Cross gives no storage-duration or quantity figure; local law may limit how much fuel a household stores.",
+      "source": {
+        "name": "American Red Cross: Generator Safety",
+        "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage/safe-generator-use.html",
+        "published": null,
+        "fetched": "2026-11-29T23:12:24Z"
+      },
+      "evidence_ids": ["rd-EV11"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.6,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:12:24Z",
+        "iso": "2026-11-29T23:12:24Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "fuel",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G12",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "NWS: an Extreme Heat Watch means conditions are favorable but occurrence and timing are still uncertain",
+      "so_what": "NWS labels: Watch \"Be Prepared!\"; Warning and Advisory \"Take Action!\".",
+      "source": {
+        "name": "National Weather Service: Heat Watch vs. Warning",
+        "url": "https://www.weather.gov/safety/heat-ww",
+        "published": null,
+        "fetched": "2026-11-29T23:12:30Z"
+      },
+      "evidence_ids": ["rd-EV12"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "travel", "readiness"],
+      "relevance": 0.6,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:12:30Z",
+        "iso": "2026-11-29T23:12:30Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "heat",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G13",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "NWS: a Red Flag Warning is issued when fire conditions are ongoing or expected to occur shortly",
+      "so_what": "A Fire Weather Watch means critical fire weather is \"possible but not imminent or occurring\".",
+      "source": {
+        "name": "National Weather Service: Red Flag Warning / Fire Weather Watch",
+        "url": "https://www.weather.gov/safety/wildfire-ww",
+        "published": null,
+        "fetched": "2026-11-29T23:12:33Z"
+      },
+      "evidence_ids": ["rd-EV13"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.6,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:12:33Z",
+        "iso": "2026-11-29T23:12:33Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "wildfire",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G14",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "NWS: a Flood Watch means flooding is possible, not that it will occur",
+      "so_what": "A Flood Warning means flooding is imminent or occurring.",
+      "source": {
+        "name": "National Weather Service: Flood Watch vs. Warning",
+        "url": "https://www.weather.gov/safety/flood-watch-warning",
+        "published": null,
+        "fetched": "2026-11-29T23:12:36Z"
+      },
+      "evidence_ids": ["rd-EV14"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "travel", "readiness"],
+      "relevance": 0.6,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:12:36Z",
+        "iso": "2026-11-29T23:12:36Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "flood",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G15",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "USGS: organize disaster supplies in convenient locations (step 3 of four)",
+      "so_what": null,
+      "source": {
+        "name": "USGS: What can I do to be prepared for an earthquake?",
+        "url": "https://www.usgs.gov/faqs/what-can-i-do-be-prepared-earthquake",
+        "published": null,
+        "fetched": "2026-11-29T23:14:10Z"
+      },
+      "evidence_ids": ["rd-EV15"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.5,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:14:10Z",
+        "iso": "2026-11-29T23:14:10Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "earthquake",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G16",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "USGS: ShakeAlert is not earthquake prediction; apps alert for M4.5 and larger where shaking of MMI III or more is expected",
+      "so_what": "The default magnitude for the household quake rule comes from this USGS delivery threshold; the rule reacts to quakes that have happened.",
+      "source": {
+        "name": "USGS: Earthquake Early Warning - Overview",
+        "url": "https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-overview",
+        "published": null,
+        "fetched": "2026-11-29T23:14:14Z"
+      },
+      "evidence_ids": ["rd-EV16"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.6,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:14:14Z",
+        "iso": "2026-11-29T23:14:14Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "earthquake",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G17",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "USGS's aftershock forecasts give \"the probability of aftershocks large enough to potentially do damage (M5+)\"",
+      "so_what": "An issued aftershock forecast is USGS's, not ours; NexusWatch cites it as FACT and never makes its own.",
+      "source": {
+        "name": "USGS: Aftershock Forecast Overview",
+        "url": "https://earthquake.usgs.gov/data/oaf/overview.php",
+        "published": null,
+        "fetched": "2026-11-29T23:17:08Z"
+      },
+      "evidence_ids": ["rd-EV17"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.5,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:17:08Z",
+        "iso": "2026-11-29T23:17:08Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "earthquake",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "reworded_note": "Reworded by t4b so the issuer is named on every prediction mention (lint_truth); meaning and quotes unchanged.",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G18",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Cal OES: be prepared to be on your own for at least three days and nights; an Earthquake Advisory is a CEPEC-based statement",
+      "so_what": "Three days is the California floor the kit model shows; an issued Cal OES Earthquake Advisory is the issuer's statement, shown as FACT and not our prediction.",
+      "source": {
+        "name": "Cal OES: Earthquake Preparedness",
+        "url": "https://www.caloes.ca.gov/office-of-the-director/operations/planning-preparedness-prevention/seismic-hazards/earthquake-preparedness/",
+        "published": null,
+        "fetched": "2026-11-29T23:14:51Z"
+      },
+      "evidence_ids": ["rd-EV18"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.6,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:14:51Z",
+        "iso": "2026-11-29T23:14:51Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "earthquake",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "reworded_note": "Reworded by t4b so the issuer is named on every prediction mention (lint_truth); meaning and quotes unchanged.",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G19",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Cal OES: the rule of thumb is three days' supply of water and food for each household member",
+      "so_what": "Cal OES adds pets' food and water.",
+      "source": {
+        "name": "Cal OES (news.caloes.ca.gov): Essential Earthquake Safety Tips",
+        "url": "https://www.news.caloes.ca.gov/essential-earthquake-safety-tips/",
+        "published": "2021-09-07T00:00:00Z",
+        "fetched": "2026-11-29T23:15:16Z",
+        "published_text": "2021-09-07"
+      },
+      "evidence_ids": ["rd-EV19"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.7,
+      "time": {
+        "text": "Published: Sep 7, 2021",
+        "iso": "2021-09-07T00:00:00Z",
+        "prec": "date",
+        "basis": "issuer"
+      },
+      "topic": "water",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G20",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "LA County: water for 7-10 days at 1 gallon per person per day; food for 7-10 days including pet food",
+      "so_what": "LA County's figure is the longest local one; the kit model lets the owner choose which target to show.",
+      "source": {
+        "name": "LA County (ready.lacounty.gov): Ten Essential Emergency Supplies",
+        "url": "https://ready.lacounty.gov/ten-essential-emergency-supplies/",
+        "published": "2022-11-17T19:37:53Z",
+        "fetched": "2026-11-29T23:15:24Z"
+      },
+      "evidence_ids": ["rd-EV20"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.7,
+      "time": {
+        "text": "article:modified_time 2022-11-17T11:37:53-08:00",
+        "iso": "2022-11-17T19:37:53Z",
+        "prec": "instant",
+        "basis": "issuer"
+      },
+      "topic": "water",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G21",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "LADWP: under a Boil Water Notice, bring water to a full rolling boil for 1 minute, then let it cool",
+      "so_what": "A boil notice draws on stored water or on fuel for boiling; LADWP says cooling may take 30 minutes.",
+      "source": {
+        "name": "LADWP: Boil Water Notice - Small Area of Koreatown FAQs",
+        "url": "https://www.ladwp.com/who-we-are/water-system/water-quality/boil-water-notice-small-area-koreatown-frequently-asked-questions-faqs",
+        "published": null,
+        "fetched": "2026-11-29T23:17:11Z"
+      },
+      "evidence_ids": ["rd-EV21"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.6,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:17:11Z",
+        "iso": "2026-11-29T23:17:11Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "water",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G22",
+      "domain": "energy",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "SCE: it starts considering a Public Safety Power Shutoff when strong winds, dry vegetation and low humidity are forecast",
+      "so_what": "SCE's own notices run 3 days, 2 days and 1 day ahead, then 1-4 hours before a shutoff.",
+      "source": {
+        "name": "Southern California Edison (SCE): Public Safety Power Shutoff (PSPS)",
+        "url": "https://www.sce.com/outages-safety/outage-preparedness/outage-types/public-safety-power-shutoff-psps",
+        "published": null,
+        "fetched": "2026-11-29T23:15:37Z"
+      },
+      "evidence_ids": ["rd-EV22"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.6,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-29T23:15:37Z",
+        "iso": "2026-11-29T23:15:37Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "power",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G23",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Ready.gov: keep several days' supply of food and water for pets, with a water bowl",
+      "so_what": "Ready.gov gives no day count or amount for pets, on its web page or in its PDF; the kit model uses the owner's own pet figures.",
+      "source": {
+        "name": "Ready.gov (FEMA): Prepare Your Pets for Disasters",
+        "url": "https://www.ready.gov/pets",
+        "published": "2026-03-20T00:00:00Z",
+        "fetched": "2026-11-30T01:52:58Z",
+        "published_text": "2026-03-20"
+      },
+      "evidence_ids": ["rd-EV23", "rd-EV24"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.7,
+      "time": {
+        "text": "Last Updated: 03/20/2026",
+        "iso": "2026-03-20T00:00:00Z",
+        "prec": "date",
+        "basis": "issuer"
+      },
+      "topic": "pets",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G24",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Red Cross: a pet emergency kit should include food, drinking water and bowls",
+      "so_what": "The national Red Cross pet page gives no amounts or days; it notes that hotels and shelters may not accept animals other than service animals.",
+      "source": {
+        "name": "American Red Cross: Pet Disaster Preparedness & Recovery",
+        "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/pet-disaster-preparedness.html",
+        "published": null,
+        "fetched": "2026-11-30T01:53:00Z"
+      },
+      "evidence_ids": ["rd-EV25"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.5,
+      "time": {
+        "text": "No issuer date on the page; read 2026-11-30T01:53:00Z",
+        "iso": "2026-11-30T01:53:00Z",
+        "prec": "instant",
+        "basis": "read"
+      },
+      "topic": "pets",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-G25",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "Red Cross Cascades Region guide: one gallon of water per person per day, and the same amount for each pet",
+      "so_what": "The only numeric pet-water figure found. It is from a regional guide for Oregon and Southwest Washington (PDF dated 2016) and is the same for every pet, so the kit model offers it as a reference the owner may choose, not as a default.",
+      "source": {
+        "name": "American Red Cross Cascades Region: Prepare! A Resource Guide (PDF)",
+        "url": "https://www.redcross.org/content/dam/redcross/uncategorized/11/redcrossprepareguide.pdf",
+        "published": "2016-06-29T00:00:00Z",
+        "fetched": "2026-11-30T01:53:58Z",
+        "published_text": "2016-06-29"
+      },
+      "evidence_ids": ["rd-EV26"],
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Official preparedness guidance page (no issuer alert class)",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.7,
+      "time": {
+        "text": "No printed date; PDF metadata ModDate 2016-06-29",
+        "iso": "2016-06-29T00:00:00Z",
+        "prec": "date",
+        "basis": "pdf_metadata"
+      },
+      "topic": "pets",
+      "quote_display": "verbatim, attributed",
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    }
+  ],
+  "signals": [
+    {
+      "id": "rd-S01",
+      "domain": "energy",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "EIA: California regular retail gasoline averaged $5.274 per gallon in the week of 11/23/2026",
+      "so_what": "Down from $6.031 five weeks earlier; the seventh weekly decline in a row (computed from EIA's table).",
+      "source": {
+        "name": "EIA weekly retail gasoline prices (dnav table, series EMM_EPMR_PTE_SCA_DPG)",
+        "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_SCA_DPG&f=W",
+        "published": "2026-11-23T00:00:00Z",
+        "fetched": "2026-11-29T23:16:47Z",
+        "published_text": "2026-11-23"
+      },
+      "evidence_ids": ["rd-EV-S01"],
+      "evidence_inline": {
+        "raw_file": "lanes16/readiness/raw/eia-ca-reg-hist.html",
+        "raw_sha256": "8ed3ac8586b574a0dc1b40b6e7dbc0d21d3002dd5a14e5a033753f8af35d0ba6",
+        "quote": "Weekly California Regular All Formulations Retail Gasoline Prices (Dollars per Gallon)",
+        "figures": [
+          {
+            "label": "latest value",
+            "text": "5.274"
+          },
+          {
+            "label": "release",
+            "text": "Release Date: 11/24/2026"
+          },
+          {
+            "label": "next",
+            "text": "Next Release Date: 12/1/2026"
+          }
+        ],
+        "does_not_show": "A statewide average; not a price at any station near the owner."
+      },
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "Data table read",
+      "geo": {
+        "type": "none",
+        "precision": "none",
+        "label": "California (statewide)"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "markets", "risk", "readiness"],
+      "relevance": 0.5,
+      "time": {
+        "text": "Week of 11/23/26 (EIA table), released 11/24/2026",
+        "iso": "2026-11-23T00:00:00Z",
+        "prec": "date",
+        "basis": "issuer"
+      },
+      "topic": "fuel-price",
+      "as_read": {
+        "at": "2026-11-29T23:16:47Z",
+        "label": "as read 2026-11-29T23:16:47Z"
+      },
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    },
+    {
+      "id": "rd-S02",
+      "domain": "hazards",
+      "kind": "FACT",
+      "sample": false,
+      "verified": true,
+      "checked": false,
+      "title": "NWS API: 25 active alerts for California at 2026-11-29T23:15:24Z (as read)",
+      "so_what": "A state-level read; the household rule filters to the owner's zone on this machine only.",
+      "source": {
+        "name": "NWS API /alerts/active?area=CA",
+        "url": "https://api.weather.gov/alerts/active?area=CA",
+        "published": "2026-11-29T23:15:24Z",
+        "fetched": "2026-11-29T23:17:04Z"
+      },
+      "evidence_ids": ["rd-EV-S02"],
+      "evidence_inline": {
+        "raw_file": "lanes16/readiness/raw/nws-alerts-ca.json",
+        "raw_sha256": "e06ccda8cddfe6cebb42f9d68285bb7b49a9e48c066b2a96d84980e4da4c9a40",
+        "quote": "\"updated\": \"2026-11-29T23:15:24+00:00\"",
+        "figures": [],
+        "does_not_show": "Which alerts apply to the owner's zone; zone filtering happens locally and is not shown here."
+      },
+      "status": "NEW",
+      "class": "NOT_A_CLASS",
+      "class_term": "API read",
+      "geo": {
+        "type": "none",
+        "precision": "none",
+        "label": "California (statewide)"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "risk", "readiness"],
+      "relevance": 0.4,
+      "time": {
+        "text": "updated 2026-11-29T23:15:24+00:00 (as read)",
+        "iso": "2026-11-29T23:15:24Z",
+        "prec": "instant",
+        "basis": "issuer"
+      },
+      "topic": "alerts",
+      "as_read": {
+        "at": "2026-11-29T23:17:04Z",
+        "label": "as read 2026-11-29T23:17:04Z"
+      },
+      "watch_keys": [],
+      "merged_from": "lanes16/readiness/GUIDANCE.json",
+      "provenance": "verified"
+    }
+  ],
+  "evidence": [
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV01",
+      "issuer": "Ready.gov (FEMA)",
+      "title": "Water",
+      "url": "https://www.ready.gov/water",
+      "published_at": "2021-02-22",
+      "published_text": "Last Updated: 02/22/2021",
+      "published_prec": "date",
+      "fetched_at": "2026-11-29T23:10:18Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/readygov-water.html",
+      "raw_sha256": "a944508b0bbba8fbaf06cfe242e2166bd93012056a790586bd4e34bd9bacf86d",
+      "quote": "Store at least one gallon of water per person per day for several days, for drinking and sanitation.",
+      "figures": [
+        {
+          "label": "normal daily fluid need",
+          "quote": "about three quarters of a gallon of fluid daily"
+        },
+        {
+          "label": "hot weather",
+          "quote": "In very hot temperatures, water needs can double."
+        },
+        {
+          "label": "home-filled containers",
+          "quote": "replaced every six months"
+        },
+        {
+          "label": "boiling",
+          "quote": "rolling boil for one full minute"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No number of days: the page says \"several days\". It does not cover pets.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV02",
+      "issuer": "Ready.gov (FEMA)",
+      "title": "Food",
+      "url": "https://www.ready.gov/food",
+      "published_at": "2026-03-12",
+      "published_text": "Last Updated: 03/12/2026",
+      "published_prec": "date",
+      "fetched_at": "2026-11-29T23:10:20Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/readygov-food.html",
+      "raw_sha256": "a0c5d935a51ce0f3f7a002cf5a6804339685088fae08fb2cf41e02c7628b31d8",
+      "quote": "Store at least a several-day supply of non-perishable food.",
+      "figures": [
+        {
+          "label": "dry ice, 10 cubic foot freezer",
+          "quote": "below freezing for three to four days"
+        },
+        {
+          "label": "unsafe temperature range",
+          "quote": "between 40 and 140 degrees Fahrenheit"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No calories per person and no number of days.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV03",
+      "issuer": "Ready.gov (FEMA)",
+      "title": "Build A Kit",
+      "url": "https://www.ready.gov/kit",
+      "published_at": "2026-07-01",
+      "published_text": "Last Updated: 07/01/2026",
+      "published_prec": "date",
+      "fetched_at": "2026-11-29T23:10:23Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/readygov-kit.html",
+      "raw_sha256": "0c8abf8e6fa5c1a320876253122591e4ad5acc80f78e1f678a014074754d2766",
+      "quote": "Battery-powered or hand crank radio and a NOAA Weather Radio with tone alert",
+      "figures": [
+        {
+          "label": "kit water line",
+          "quote": "one gallon per person per day for several days"
+        },
+        {
+          "label": "phone line",
+          "quote": "Cell phone with chargers and a backup battery"
+        },
+        {
+          "label": "review cycle",
+          "quote": "Re-think your needs every year"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No battery capacity, runtime or satellite-internet guidance.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV04",
+      "issuer": "Ready.gov (FEMA)",
+      "title": "Power Outages",
+      "url": "https://www.ready.gov/power-outages",
+      "published_at": "2026-06-04",
+      "published_text": "Last Updated: 06/04/2026",
+      "published_prec": "date",
+      "fetched_at": "2026-11-29T23:10:25Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/readygov-power-outages.html",
+      "raw_sha256": "25cf96e041402572440f1123489fa8ecc4485a671426fe44f2f2c348bad29c89",
+      "quote": "Generators and fuel should always be used outdoors and at least 20 feet away from windows, doors and attached garages.",
+      "figures": [
+        {
+          "label": "refrigerator",
+          "quote": "keep food cold for about four hours"
+        },
+        {
+          "label": "full freezer",
+          "quote": "keep the temperature for about 48 hours"
+        },
+        {
+          "label": "food discard temperature",
+          "quote": "40 degrees or higher for two hours or more"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No generator fuel quantity, runtime or storage-duration figure.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV05",
+      "issuer": "Ready.gov (FEMA)",
+      "title": "Earthquakes",
+      "url": "https://www.ready.gov/earthquakes",
+      "published_at": "2026-09-09",
+      "published_text": "Last Updated: 09/09/2026",
+      "published_prec": "date",
+      "fetched_at": "2026-11-29T23:10:28Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/readygov-earthquakes.html",
+      "raw_sha256": "bf8b09583a23a764f596a0c867970f4388feb41c0195e5e667979ea874b56896",
+      "quote": "Make a supply kit that includes enough food and water for several days, a flashlight, a fire extinguisher and a whistle.",
+      "figures": [
+        {
+          "label": "after shaking",
+          "quote": "Expect aftershocks to follow the main shock"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No earthquake likelihood for any place; no number of days.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV06",
+      "issuer": "Ready.gov (FEMA)",
+      "title": "Extreme Heat",
+      "url": "https://www.ready.gov/heat",
+      "published_at": "2026-07-16",
+      "published_text": "Last Updated: 07/16/2026",
+      "published_prec": "date",
+      "fetched_at": "2026-11-29T23:10:30Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/readygov-heat.html",
+      "raw_sha256": "8af525077fe73b07c37840eac706f7dbf96ce9e8901401d8171eed5585d2a84f",
+      "quote": "Heat waves may cause you to lose power.",
+      "figures": [
+        {
+          "label": "Ready.gov definition",
+          "quote": "temperatures above 90 degrees for at least two to three days"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Not the NWS alert criteria for any zone; NWS sets those locally.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV07",
+      "issuer": "Ready.gov (FEMA)",
+      "title": "Wildfires",
+      "url": "https://www.ready.gov/wildfires",
+      "published_at": "2026-11-18",
+      "published_text": "Last Updated: 11/18/2026",
+      "published_prec": "date",
+      "fetched_at": "2026-11-29T23:10:33Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/readygov-wildfires.html",
+      "raw_sha256": "23edc706c0a01378a36a566900b08e5200360d91ee44df0c0f62c8df0a50ce0c",
+      "quote": "Keep your cell phone charged when wildfires could be in your area.",
+      "figures": [
+        {
+          "label": "mask",
+          "quote": "store an N95 mask"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No battery size or charge-time figure.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV08",
+      "issuer": "Ready.gov (FEMA)",
+      "title": "Emergency Alerts",
+      "url": "https://www.ready.gov/alerts",
+      "published_at": "2026-05-27",
+      "published_text": "Last Updated: 05/27/2026",
+      "published_prec": "date",
+      "fetched_at": "2026-11-29T23:10:36Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/readygov-alerts.html",
+      "raw_sha256": "183350e93c839e05fa1bd56a8df3edf0108537ccfe418d6bf9e4c0e1eb3f6550",
+      "quote": "You are not charged for receiving WEAs, and there is no need to subscribe.",
+      "figures": [
+        {
+          "label": "FEMA App",
+          "quote": "for up to five locations nationwide"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Which alerts reach a given phone; WEA delivery is not logged publicly by this page.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV09",
+      "issuer": "American Red Cross",
+      "title": "Survival Kit Supplies",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/survival-kit-supplies.html",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:10:47Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/redcross-kit.html",
+      "raw_sha256": "d0a723a35af902d8be5b81c884de8ade5decc5ed8be838198a1ec65c39f247f9",
+      "quote": "Water: one gallon per person, per day (3-day supply for evacuation, 2-week supply for home)",
+      "figures": [
+        {
+          "label": "food",
+          "quote": "3-day supply for evacuation, 2-week supply for home"
+        },
+        {
+          "label": "medications",
+          "quote": "Medications (7-day supply)"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No page date was found, so the edition is UNKNOWN.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV10",
+      "issuer": "American Red Cross",
+      "title": "Power Outage Safety",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:10:49Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/redcross-power.html",
+      "raw_sha256": "864fe27d60ca41615c45c5f874aeeea75ef67a31fe80fbbee47d141a22dd2880",
+      "quote": "Store non-perishable food and water supplies for at least two weeks.",
+      "figures": [
+        {
+          "label": "half-full freezer",
+          "quote": "24 hours if it is half full"
+        },
+        {
+          "label": "fallen power lines",
+          "quote": "at least 35 feet away"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No page date was found, so the edition is UNKNOWN.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV11",
+      "issuer": "American Red Cross",
+      "title": "Generator Safety",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage/safe-generator-use.html",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:12:24Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/redcross-generator.html",
+      "raw_sha256": "77d3573783e56099eb55ce06014dcebbd323c3206c23597dedbbf0a1175f0c90",
+      "quote": "Store fuel for the generator in an approved safety can.",
+      "figures": [
+        {
+          "label": "quantity limits",
+          "quote": "Local laws may restrict the amount of fuel you may store"
+        },
+        {
+          "label": "refuelling",
+          "quote": "let it cool down before refueling"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No storage-duration figure for gasoline and no quantity limit; the page defers to local law and the local fire department. The page says it was developed with technical advice from CDC and CPSC; that is the Red Cross's statement, and nothing here is attributed to CDC or CPSC (both could not be read).",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV12",
+      "issuer": "National Weather Service",
+      "title": "Heat Watch vs. Warning",
+      "url": "https://www.weather.gov/safety/heat-ww",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:12:30Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/nws-heat-ww.html",
+      "raw_sha256": "5160364f5d91bc5b61a076afa05acae2d7fa1b2b865e80aeb5fa648036ac95a0",
+      "quote": "An Extreme Heat Watch is issued when conditions are favorable for an extreme heat event but its occurrence and timing is still uncertain.",
+      "figures": [
+        {
+          "label": "Watch label",
+          "quote": "Extreme Heat Watch—Be Prepared!"
+        },
+        {
+          "label": "Warning label",
+          "quote": "Extreme Heat Warning—Take Action!"
+        },
+        {
+          "label": "Advisory label",
+          "quote": "Heat Advisory—Take Action!"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No criteria for any zone; NWS offices set them locally. The page's own warning definition uses severity wording, which the product shows only inside an attributed quote.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV13",
+      "issuer": "National Weather Service",
+      "title": "Red Flag Warning / Fire Weather Watch",
+      "url": "https://www.weather.gov/safety/wildfire-ww",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:12:33Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/nws-wildfire-ww.html",
+      "raw_sha256": "2d7c6db6b054f0a2b0c4ebeaffb053709ddad2c64fdc3a14045f6c81c86cf3c3",
+      "quote": "NWS issues a Red Flag Warning when fire conditions are ongoing or expected to occur shortly.",
+      "figures": [
+        {
+          "label": "Fire Weather Watch",
+          "quote": "possible but not imminent or occurring"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No link to utility shutoffs; utilities decide those (see rd-EV22).",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV14",
+      "issuer": "National Weather Service",
+      "title": "Flood Watch vs. Warning",
+      "url": "https://www.weather.gov/safety/flood-watch-warning",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:12:36Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/nws-flood-ww.html",
+      "raw_sha256": "2d9ca0a963587adb033dff58e0c151ce16e080949a700e1dd221d184d9a4b3da",
+      "quote": "A Flood Watch is issued when conditions are favorable for flooding. It does not mean flooding will occur, but it is possible.",
+      "figures": [
+        {
+          "label": "Flood Warning",
+          "quote": "A Flood Warning is issued when flooding is imminent or occurring."
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No criteria for any zone.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV15",
+      "issuer": "USGS",
+      "title": "What can I do to be prepared for an earthquake?",
+      "url": "https://www.usgs.gov/faqs/what-can-i-do-be-prepared-earthquake",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:14:10Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/usgs-faq-prepared.html",
+      "raw_sha256": "6b449924d3da62d2019b6552c17c2658460fa1d075f47ce31cb78ffbf83847cd",
+      "quote": "Organize disaster supplies in convenient locations.",
+      "figures": [
+        {
+          "label": "step count",
+          "quote": "four basic steps"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No quantities. The page credits the steps to the Earthquake Country Alliance, of which USGS is a partner.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV16",
+      "issuer": "USGS",
+      "title": "Earthquake Early Warning - Overview",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-overview",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:14:14Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/usgs-eew-overview.html",
+      "raw_sha256": "2ead8e01fb830c3c3630ab0cb9ca118cce7c1a94c213c2cf978f256f3ade9d19",
+      "quote": "ShakeAlert® is not earthquake prediction.",
+      "figures": [
+        {
+          "label": "app alert magnitude",
+          "quote": "for earthquakes M4.5 and larger"
+        },
+        {
+          "label": "app alert intensity",
+          "quote": "(Modified Mercalli Intensity - MMI III) or greater"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No WEA magnitude threshold on this page; the WEA figure is UNKNOWN from our reads.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV17",
+      "issuer": "USGS",
+      "title": "Aftershock Forecast Overview",
+      "url": "https://earthquake.usgs.gov/data/oaf/overview.php",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:17:08Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/usgs-oaf-overview.html",
+      "raw_sha256": "ff32ed020f404fd2480b3ebe5367555a7f4addea449dce17599bd3c7eaeb7bf4",
+      "quote": "the probability of aftershocks large enough to potentially do damage (M5+)",
+      "figures": [
+        {
+          "label": "felt aftershocks",
+          "quote": "the expected number of smaller aftershocks that may be felt (M3+ and M4+)"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Issued only after a significant earthquake; there is no forecast before one.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV18",
+      "issuer": "Cal OES",
+      "title": "Earthquake Preparedness",
+      "url": "https://www.caloes.ca.gov/office-of-the-director/operations/planning-preparedness-prevention/seismic-hazards/earthquake-preparedness/",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:14:51Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/caloes-eq-prep.html",
+      "raw_sha256": "a07d3fc65fad6ac10839e30290ceb3446995193b570706678bdc622941ff0a92",
+      "quote": "An Earthquake Advisory is a statement that summarizes the scientific evaluation of the California Earthquake Prediction Evaluation Council (CEPEC) regarding the short-term elevated likelihood of a damaging earthquake.",
+      "figures": [
+        {
+          "label": "minimum self-reliance",
+          "quote": "at least three days and nights"
+        },
+        {
+          "label": "utilities after a disaster",
+          "quote": "water may be scarce"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No probability for any place. An Advisory is Cal OES's product; NexusWatch shows it only as a FACT when issued.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV19",
+      "issuer": "Cal OES (news.caloes.ca.gov)",
+      "title": "Essential Earthquake Safety Tips",
+      "url": "https://www.news.caloes.ca.gov/essential-earthquake-safety-tips/",
+      "published_at": "2021-09-07",
+      "published_text": "Published: Sep 7, 2021",
+      "published_prec": "date",
+      "fetched_at": "2026-11-29T23:15:16Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/caloes-eq-tips.html",
+      "raw_sha256": "b7749d6d039b95035163a8e6a9cc57cb47bbbf6f8368492f5ebf9e27870fd404",
+      "quote": "The rule of thumb is three days' supply of water and food for each member of your household.",
+      "figures": [
+        {
+          "label": "pets",
+          "quote": "Don't forget your pet's food and water."
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No gallons figure on this page.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV20",
+      "issuer": "LA County (ready.lacounty.gov)",
+      "title": "Ten Essential Emergency Supplies",
+      "url": "https://ready.lacounty.gov/ten-essential-emergency-supplies/",
+      "published_at": "2022-11-17T19:37:53Z",
+      "published_text": "article:modified_time 2022-11-17T11:37:53-08:00",
+      "published_prec": "instant",
+      "fetched_at": "2026-11-29T23:15:24Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/lac-ten-essentials.html",
+      "raw_sha256": "55c12f69f39bbe499e25da50a0d1722ffbe5588e99a890e184362f6f64238037",
+      "quote": "Water for 7-10 days (1 gallon per person per day)",
+      "figures": [
+        {
+          "label": "food",
+          "quote": "Food for 7-10 days (including pet food)"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "The same lines appear on ready.lacounty.gov/disaster-supply-kits/ (also read). The 2026 Emergency Survival Guide PDF was not read (PDF text extraction was added only later, for the pet addendum).",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV21",
+      "issuer": "LADWP",
+      "title": "Boil Water Notice - Small Area of Koreatown FAQs",
+      "url": "https://www.ladwp.com/who-we-are/water-system/water-quality/boil-water-notice-small-area-koreatown-frequently-asked-questions-faqs",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:17:11Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/ladwp-bwn-koreatown.html",
+      "raw_sha256": "b64c08358b8c374aa1e8028c5996af28f671914220f217ef50106b6b191b76ab",
+      "quote": "Bring water to a FULL ROLLING BOIL for 1 MINUTE, then allow the water to COOL BEFORE USE.",
+      "figures": [
+        {
+          "label": "cooling time",
+          "quote": "water may take 30 minutes to cool"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "The notice's issue date and whether it is still in effect: not on this page (UNKNOWN). Used only as LADWP's own boil instruction and its issuer term \"Boil Water Notice\".",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV22",
+      "issuer": "Southern California Edison (SCE)",
+      "title": "Public Safety Power Shutoff (PSPS)",
+      "url": "https://www.sce.com/outages-safety/outage-preparedness/outage-types/public-safety-power-shutoff-psps",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-29T23:15:37Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/sce-psps.html",
+      "raw_sha256": "50d1f2d545a977e3c7df7e38d4517497f4661ce4fe8b8857383474f7fb58ce0b",
+      "quote": "During dangerous fire weather conditions, when strong winds, dry vegetation and low humidity are forecast, we start considering a PSPS.",
+      "figures": [
+        {
+          "label": "notice 1",
+          "quote": "3 Days Ahead Notification"
+        },
+        {
+          "label": "notice 2",
+          "quote": "2 Days Ahead Notification"
+        },
+        {
+          "label": "notice 3",
+          "quote": "1 Day Ahead Notification"
+        },
+        {
+          "label": "notice 4",
+          "quote": "1-4 Hours Before Shutoff Notification"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Whether a given address is affected (address lookup not used). SCE uses its own weather stations, not NWS alerts, for PSPS decisions.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV23",
+      "issuer": "Ready.gov (FEMA)",
+      "title": "Prepare Your Pets for Disasters",
+      "url": "https://www.ready.gov/pets",
+      "published_at": "2026-03-20",
+      "published_text": "Last Updated: 03/20/2026",
+      "published_prec": "date",
+      "fetched_at": "2026-11-30T01:52:58Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/readygov-pets.html",
+      "raw_sha256": "6ddcf262811bdc5e7ba65695bfe5073804c6e43f065b7bd8c831516ae92110bd",
+      "quote": "Water. Store a water bowl and several days’ supply of water.",
+      "figures": [
+        {
+          "label": "food",
+          "quote": "Food. Keep several days’ supply of food in an airtight, waterproof container."
+        },
+        {
+          "label": "two kits",
+          "quote": "one larger kit if you are sheltering in place and one lightweight version for if you need to evacuate"
+        },
+        {
+          "label": "review",
+          "quote": "especially foods and medicines, are fresh"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No number of days, no gallons or food amounts, and nothing by species, weight or size.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": {
+        "text_file": "lanes16/readiness/derived/readygov-pets-pdf.txt",
+        "extractor": "macOS PDFKit via osascript (bin/pdftext.py)"
+      },
+      "evidence_id": "rd-EV24",
+      "issuer": "Ready.gov (FEMA)",
+      "title": "Prepare Your Pets for Disasters (PDF)",
+      "url": "https://www.ready.gov/sites/default/files/2023-06/ready.gov_prepare-pets-for-disasters.pdf",
+      "published_at": "2023-06-16",
+      "published_text": "No printed date; PDF metadata ModDate 2023-06-16",
+      "published_prec": "date",
+      "fetched_at": "2026-11-30T01:53:53Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/readygov-pets-pdf.pdf",
+      "raw_sha256": "756fc3171ab4775a3733d2f7d0b419366c9d2bc7967756cb2d3e0428689ffb88",
+      "quote": "Food and Water. Keep several days’ supply of both.",
+      "figures": [],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Same guidance as the web page (rd-EV23): no number of days or amounts. Text extracted on this machine with macOS PDFKit (bin/pdftext.py); the date is the PDF's own metadata, not a printed date.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": null,
+      "evidence_id": "rd-EV25",
+      "issuer": "American Red Cross",
+      "title": "Pet Disaster Preparedness & Recovery",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/pet-disaster-preparedness.html",
+      "published_at": null,
+      "published_text": null,
+      "published_prec": null,
+      "fetched_at": "2026-11-30T01:53:00Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/redcross-pets.html",
+      "raw_sha256": "85a5beda89a52bb95a5ff95e10c1b0f4665ca130e5456be8418ef1e764d9beed",
+      "quote": "Food, drinking water, bowls, cat litter/pan and a manual can opener if your pet eats canned food.",
+      "figures": [
+        {
+          "label": "shelters",
+          "quote": "Hotels and shelters may not accept animal guests, other than service animals."
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "No amounts or number of days for pets. No page date was found, so the edition is UNKNOWN.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "text_from": {
+        "text_file": "lanes16/readiness/derived/redcross-cascades-prepare.txt",
+        "extractor": "macOS PDFKit via osascript (bin/pdftext.py)"
+      },
+      "evidence_id": "rd-EV26",
+      "issuer": "American Red Cross Cascades Region",
+      "title": "Prepare! A Resource Guide (PDF)",
+      "url": "https://www.redcross.org/content/dam/redcross/uncategorized/11/redcrossprepareguide.pdf",
+      "published_at": "2016-06-29",
+      "published_text": "No printed date; PDF metadata ModDate 2016-06-29",
+      "published_prec": "date",
+      "fetched_at": "2026-11-30T01:53:58Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/redcross-cascades-prepare.pdf",
+      "raw_sha256": "36676c1502fc2f0e79bc909a9b94f7ed322afedad4ba9f2a4a86550dc9aeab54",
+      "quote": "Store a minimum of three days’ worth of water per person: one gallon per person per day (and the same amount for each pet).",
+      "figures": [
+        {
+          "label": "region served",
+          "quote": "Serving Oregon and Southwest Washington"
+        },
+        {
+          "label": "pet kit",
+          "quote": "Food, drinkable water, bowls, cat litter/pan, bags"
+        }
+      ],
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "A regional chapter guide for Oregon and Southwest Washington: not the national Red Cross pages and not California guidance. The pet water figure is the same per pet, with no adjustment for species, weight or size. No pet food amount. Text extracted on this machine with macOS PDFKit (bin/pdftext.py); the date is the PDF's own metadata.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "rd-EV-S01",
+      "issuer": "EIA",
+      "title": "EIA weekly retail gasoline prices (dnav table, series EMM_EPMR_PTE_SCA_DPG)",
+      "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_SCA_DPG&f=W",
+      "published_at": "2026-11-23",
+      "published_prec": "date",
+      "published_text": "Week of 11/23/26 (EIA table), released 11/24/2026",
+      "fetched_at": "2026-11-29T23:16:47Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/eia-ca-reg-hist.html",
+      "raw_sha256": "8ed3ac8586b574a0dc1b40b6e7dbc0d21d3002dd5a14e5a033753f8af35d0ba6",
+      "quote": null,
+      "figure": "EIA: California regular retail gasoline averaged $5.274 per gallon in the week of 11/23/2026",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Built by t4b from the seat's fetch-log line (no evidence row in GUIDANCE.json); the figure is the seat's reading of the raw file.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "rd-EV-S02",
+      "issuer": "NWS",
+      "title": "NWS API /alerts/active?area=CA",
+      "url": "https://api.weather.gov/alerts/active?area=CA",
+      "published_at": "2026-11-29T23:15:24Z",
+      "published_prec": "instant",
+      "published_text": "updated 2026-11-29T23:15:24+00:00 (as read)",
+      "fetched_at": "2026-11-29T23:17:04Z",
+      "read_health": "ok",
+      "raw_file": "lanes16/readiness/raw/nws-alerts-ca.json",
+      "raw_sha256": "e06ccda8cddfe6cebb42f9d68285bb7b49a9e48c066b2a96d84980e4da4c9a40",
+      "quote": null,
+      "figure": "NWS API: 25 active alerts for California at 2026-11-29T23:15:24Z (as read)",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Built by t4b from the seat's fetch-log line (no evidence row in GUIDANCE.json); the figure is the seat's reading of the raw file.",
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    }
+  ],
+  "links": [
+    {
+      "link_id": "rd-L01",
+      "domain": "energy",
+      "from": "node:ev-power-outage",
+      "to": "node:kit-generator",
+      "from_label": "Power outage in the owner's utility area",
+      "to_label": "Generator and fuel",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV04"],
+      "quote": null,
+      "basis": "Ready.gov's power-outage page gives generator safety rules for use during an outage",
+      "basis_check": "Generators can be helpful when the power goes out",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L02",
+      "domain": "energy",
+      "from": "node:ev-power-outage",
+      "to": "node:kit-food",
+      "from_label": "Power outage in the owner's utility area",
+      "to_label": "Refrigerated and frozen food",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV04"],
+      "quote": null,
+      "basis": "Ready.gov lists food spoilage among outage effects",
+      "basis_check": "Cause food spoilage and water contamination",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L03",
+      "domain": "energy",
+      "from": "node:ev-power-outage",
+      "to": "node:kit-comms",
+      "from_label": "Power outage in the owner's utility area",
+      "to_label": "Comms (satellite internet, phones, radio)",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV04"],
+      "quote": null,
+      "basis": "Ready.gov says an outage may disrupt communications",
+      "basis_check": "Disrupt communications, water and transportation",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L04",
+      "domain": "energy",
+      "from": "node:ev-power-outage",
+      "to": "node:kit-battery",
+      "from_label": "Power outage in the owner's utility area",
+      "to_label": "Battery and solar",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV04"],
+      "quote": null,
+      "basis": "Ready.gov says to plan batteries and other alternative power sources",
+      "basis_check": "Plan for batteries and other alternative power sources",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L05",
+      "domain": "energy",
+      "from": "node:ev-psps",
+      "to": "node:ev-power-outage",
+      "from_label": "SCE PSPS notice (3 days, 2 days, 1 day, 1-4 hours)",
+      "to_label": "Power outage in the owner's utility area",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV22"],
+      "quote": null,
+      "basis": "SCE describes a PSPS as de-energising a circuit or circuit segment",
+      "basis_check": "deenergizing a circuit or circuit segment",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L06",
+      "domain": "hazards",
+      "from": "node:ev-nws-red-flag",
+      "to": "node:ev-psps",
+      "from_label": "NWS Red Flag Warning or Fire Weather Watch",
+      "to_label": "SCE PSPS notice",
+      "kind": "INFERENCE",
+      "strength": "moderate",
+      "evidence_ids": ["rd-EV22"],
+      "quote": null,
+      "basis": "SCE says it considers a PSPS when fire weather is forecast; it uses its own weather stations, and it does not cite NWS alerts",
+      "basis_check": "we start considering a PSPS",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L07",
+      "domain": "hazards",
+      "from": "node:ev-nws-heat",
+      "to": "node:kit-water",
+      "from_label": "NWS Extreme Heat Watch/Warning or Heat Advisory",
+      "to_label": "Stored water",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV01"],
+      "quote": null,
+      "basis": "Ready.gov says water needs can double in very hot temperatures",
+      "basis_check": "water needs can double",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L08",
+      "domain": "hazards",
+      "from": "node:ev-nws-heat",
+      "to": "node:ev-power-outage",
+      "from_label": "NWS Extreme Heat Watch/Warning or Heat Advisory",
+      "to_label": "Power outage in the owner's utility area",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV06"],
+      "quote": null,
+      "basis": "Ready.gov says heat waves may cause power loss",
+      "basis_check": "Heat waves may cause you to lose power",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L09",
+      "domain": "hazards",
+      "from": "node:ev-nws-heat",
+      "to": "node:kit-battery",
+      "from_label": "NWS Extreme Heat Watch/Warning or Heat Advisory",
+      "to_label": "Battery and solar",
+      "kind": "INFERENCE",
+      "strength": "moderate",
+      "evidence_ids": ["rd-EV06"],
+      "quote": null,
+      "basis": "Cooling loads raise daily kWh if run on backup power; no source states a figure, the owner's measured load decides",
+      "basis_check": "Heat waves may cause you to lose power",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L10",
+      "domain": "hazards",
+      "from": "node:ev-nws-red-flag",
+      "to": "node:kit-battery",
+      "from_label": "NWS Red Flag Warning or Fire Weather Watch",
+      "to_label": "Battery and solar (phones charged)",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV07"],
+      "quote": null,
+      "basis": "Ready.gov says to keep phones charged when wildfires could be in the area",
+      "basis_check": "Keep your cell phone charged when wildfires could be in your area",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L11",
+      "domain": "hazards",
+      "from": "node:ev-quake",
+      "to": "node:kit-water",
+      "from_label": "USGS-reported quake at or above the owner's magnitude within the owner's radius",
+      "to_label": "Stored water",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV18"],
+      "quote": null,
+      "basis": "Cal OES says water may be scarce after a disaster, with utilities likely lost",
+      "basis_check": "water may be scarce",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L12",
+      "domain": "hazards",
+      "from": "node:ev-quake",
+      "to": "node:ev-power-outage",
+      "from_label": "USGS-reported quake at or above the owner's magnitude within the owner's radius",
+      "to_label": "Power outage in the owner's utility area",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV18"],
+      "quote": null,
+      "basis": "Cal OES says the power may be out after a disaster",
+      "basis_check": "It is possible the power will be out",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L13",
+      "domain": "hazards",
+      "from": "node:ev-boil-notice",
+      "to": "node:kit-water",
+      "from_label": "Boil Water Notice for the owner's water system",
+      "to_label": "Stored water",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV21"],
+      "quote": null,
+      "basis": "LADWP says to use boiled or alternate-source water for drinking and food while the notice is in place",
+      "basis_check": "must be from an acceptable alternate source or must be boiled first",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L14",
+      "domain": "hazards",
+      "from": "node:ev-boil-notice",
+      "to": "node:kit-fuel",
+      "from_label": "Boil Water Notice for the owner's water system",
+      "to_label": "Fuel (for boiling)",
+      "kind": "INFERENCE",
+      "strength": "moderate",
+      "evidence_ids": ["rd-EV21"],
+      "quote": null,
+      "basis": "Boiling needs a heat source; on home power that costs no stored fuel, so this edge applies only if power is also out",
+      "basis_check": "FULL ROLLING BOIL for 1 MINUTE",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L15",
+      "domain": "energy",
+      "from": "node:ev-fuel-price",
+      "to": "node:kit-fuel",
+      "from_label": "EIA weekly California regular price up by at least the owner's threshold",
+      "to_label": "Fuel (refill cost only)",
+      "kind": "INFERENCE",
+      "strength": "weak",
+      "evidence_ids": ["rd-EV11"],
+      "quote": null,
+      "basis": "A price change alters the cost of topping up, not the days covered; storage limits still apply",
+      "basis_check": "Local laws may restrict the amount of fuel you may store",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    },
+    {
+      "link_id": "rd-L16",
+      "domain": "hazards",
+      "from": "node:ev-nws-flood",
+      "to": "node:kit-food",
+      "from_label": "NWS Flood Watch or Warning",
+      "to_label": "Food",
+      "kind": "FACT",
+      "strength": null,
+      "evidence_ids": ["rd-EV02"],
+      "quote": null,
+      "basis": "Ready.gov says to throw away food that has touched contaminated flood water",
+      "basis_check": "Throw away any food that has come into contact with contaminated flood water",
+      "note": null,
+      "sample": false,
+      "verified": true,
+      "provenance": "verified"
+    }
+  ],
+  "meta": {
+    "note": "The readiness seat's verified official guidance (lanes16/readiness/GUIDANCE.json): FACT items, sample=false, quotes verbatim with source. Signals are as read on 29 Nov. Notes carry note_id (not id), as they are not feed items."
+  }
+}

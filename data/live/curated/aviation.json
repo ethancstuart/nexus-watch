@@ -1,0 +1,1849 @@
+{
+  "items": [
+    {
+      "id": "av-E1",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "FAA Command Center nationwide ground stop: \"ALL AIRPORTS ARE GROUND STOPPED\" (ADVZY 111), cancelled by ADVZY 005",
+      "so_what": "FAA's own words: \"ALL AIRPORTS ARE GROUND STOPPED\" (ADVZY 111); that included watched LAX.",
+      "source": {
+        "name": "FAA ATCSCC",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&advn=111",
+        "published": null,
+        "fetched": "2026-11-29T21:46:56Z",
+        "published_text": "26/11/13 20:54"
+      },
+      "evidence_ids": ["av-EV1", "av-EV3", "av-EV5"],
+      "status": "CANCELLED",
+      "class": "advisory: ATCSCC ADVZY NATIONAL GROUND STOP",
+      "geo": {
+        "type": "area",
+        "precision": "issuer_area",
+        "label": "ALL AIRPORTS (ATCSCC: \"DESTINATION AIRPORT:ALL\")"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 1.0,
+      "time": {
+        "text": "26/11/13 20:54",
+        "iso": "2026-11-13T20:54:00Z",
+        "prec": "instant"
+      },
+      "revisions": [
+        {
+          "rev": 1,
+          "status": "NEW",
+          "advzy": "111",
+          "issuer_time_text": "26/11/13 20:54",
+          "issuer_time": "2026-11-13T20:54:00Z",
+          "event_time_text": "13/2053 - 14/0400",
+          "evidence_ids": ["av-EV1"]
+        },
+        {
+          "rev": 2,
+          "status": "REVISED",
+          "advzy": "120",
+          "issuer_time_text": "26/11/13 22:46",
+          "issuer_time": "2026-11-13T22:46:00Z",
+          "event_time_text": "13/2245 - 14/0400",
+          "summary": "REMAINS IN EFFECT; REASON: COMMUNICATIONS FAILURE; EXPECT UPDATE:0400Z",
+          "evidence_ids": ["av-EV3"]
+        },
+        {
+          "rev": 3,
+          "status": "CANCELLED",
+          "advzy": "005 (11/14/2026)",
+          "issuer_time_text": "26/11/14 01:19",
+          "issuer_time": "2026-11-14T01:19:00Z",
+          "event_time_text": "14/0116 - 14/0130",
+          "summary": "NATIONWIDE GROUND STOP HAS BEEN CANCELLED",
+          "evidence_ids": ["av-EV5"]
+        }
+      ],
+      "threading_note": "ATCSCC gives no programme id; v2 and v3 are threaded by the issuer's words \"REMAINS IN EFFECT\" and \"CNX ... HAS BEEN CANCELLED\" for destination ALL (ours, INFERENCE strong).",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.1",
+        "verify_claim": "Nationwide ground stop issued, 13 Nov",
+        "verdict": "VERIFIED"
+      },
+      "brief_skip": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-E2",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "FAA Command Center: \"NATION WIDE AIRBORNE HOLDING\" due \"EQUIPTMENT OUTAGES\" (ADVZY 116)",
+      "so_what": null,
+      "source": {
+        "name": "FAA ATCSCC",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&advn=116",
+        "published": null,
+        "fetched": "2026-11-29T21:46:58Z",
+        "published_text": "26/11/13 21:20"
+      },
+      "evidence_ids": ["av-EV2"],
+      "status": "EXPIRED",
+      "class": "advisory: ATCSCC ADVZY NATION WIDE AIRBORNE HOLDING",
+      "geo": {
+        "type": "area",
+        "precision": "issuer_area",
+        "label": "ANY AND ALL AIRPORTS WITHIN THE NAS"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 1.0,
+      "time": {
+        "text": "26/11/13 21:20",
+        "iso": "2026-11-13T21:20:00Z",
+        "prec": "instant"
+      },
+      "status_note": "EXPIRED by the issuer's EFFECTIVE TIME \"132120-140330\"; no cancel advisory found in the 14 Nov list.",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.3",
+        "verify_claim": "Related programmes the same evening",
+        "verdict": "VERIFIED"
+      },
+      "brief_skip": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-E3",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "FAA Command Center: all-centre extended flight-plan drop times (ADVZY 117), cancelled by ADVZY 054",
+      "so_what": null,
+      "source": {
+        "name": "FAA ATCSCC",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&advn=54",
+        "published": null,
+        "fetched": "2026-11-29T21:47:10Z",
+        "published_text": "26/11/14 12:44"
+      },
+      "evidence_ids": ["av-EV6", "av-EV7"],
+      "status": "CANCELLED",
+      "class": "advisory: ATCSCC ADVZY EXTENDED FLIGHT PLAN DROP TIMES",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.6,
+      "time": {
+        "text": "11/13/26 21:21",
+        "iso": "2026-11-13T21:21:00Z",
+        "prec": "instant"
+      },
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.3",
+        "verify_claim": "Related programmes the same evening",
+        "verdict": "VERIFIED"
+      },
+      "brief_skip": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-E4",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "FAA: communications failure on the FAA FTI network; instability at 17 of 22 en-route centres (FAA initial account)",
+      "so_what": "An FAA network failure, not an airline system and, per FAA, not an attack.",
+      "source": {
+        "name": "FAA",
+        "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+        "published": null,
+        "fetched": "2026-11-29T21:45:31Z",
+        "published_text": "Sunday, November 15, 2026"
+      },
+      "evidence_ids": ["av-EV8", "av-EV9"],
+      "status": "REVISED v2",
+      "class": "FAA statement",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "security", "risk"],
+      "relevance": 0.8,
+      "time": {
+        "text": "Sunday, November 15, 2026",
+        "iso": "2026-11-15T00:00:00Z",
+        "prec": "date"
+      },
+      "revisions": [
+        {
+          "rev": 1,
+          "status": "NEW",
+          "issuer_time_text": "Nov. 13, 2026",
+          "issuer_time": "2026-11-13",
+          "evidence_ids": ["av-EV8"],
+          "issuer_time_prec": "date"
+        },
+        {
+          "rev": 2,
+          "status": "REVISED",
+          "issuer_time_text": "Sunday, November 15, 2026",
+          "issuer_time": "2026-11-15",
+          "evidence_ids": ["av-EV9"],
+          "issuer_time_prec": "date"
+        }
+      ],
+      "threading_note": "FAA gives the two pages no shared id; threaded by us (INFERENCE strong).",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.4",
+        "verify_claim": "FAA's account of cause and impact",
+        "verdict": "VERIFIED (as FAA's statement; FAA calls the investigation initial)"
+      },
+      "brief_skip": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-E5",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "Delta: \"FAA-mandated nationwide ground stop\"; no Delta departures during it; fee-free rebooking for travel 13-16 Nov",
+      "so_what": null,
+      "source": {
+        "name": "Delta Air Lines",
+        "url": "https://news.delta.com/delta-continues-operational-recovery-following-faa-mandated-nationwide-ground-stop-extends-flexible",
+        "published": null,
+        "fetched": "2026-11-29T21:47:46Z",
+        "published_text": "Nov 15, 2026 11:15am"
+      },
+      "evidence_ids": ["av-EV10", "av-EV11"],
+      "status": "REVISED v5",
+      "class": "airline statement",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.6,
+      "time": {
+        "text": "Sunday, Nov. 15 - 11:15 a.m. ET",
+        "iso": "2026-11-15T16:15:00Z",
+        "prec": "instant"
+      },
+      "revisions": [
+        {
+          "rev": 1,
+          "status": "NEW",
+          "issuer_time_text": "Friday, Nov. 13 - 6:00 p.m. ET",
+          "issuer_time": "2026-11-13T23:00:00Z",
+          "evidence_ids": ["av-EV10"]
+        },
+        {
+          "rev": 2,
+          "status": "REVISED",
+          "issuer_time_text": "Friday, Nov. 13 - 9:00 p.m. ET",
+          "issuer_time": "2026-11-14T02:00:00Z",
+          "evidence_ids": ["av-EV10"]
+        },
+        {
+          "rev": 3,
+          "status": "REVISED",
+          "issuer_time_text": "Saturday, Nov. 14 - 9:50 a.m. ET",
+          "issuer_time": "2026-11-14T14:50:00Z",
+          "evidence_ids": ["av-EV10"]
+        },
+        {
+          "rev": 4,
+          "status": "REVISED",
+          "issuer_time_text": "Saturday, Nov. 14 - 5:15 p.m. ET",
+          "issuer_time": "2026-11-14T22:15:00Z",
+          "evidence_ids": ["av-EV10"]
+        },
+        {
+          "rev": 5,
+          "status": "REVISED",
+          "issuer_time_text": "Sunday, Nov. 15 - 11:15 a.m. ET",
+          "issuer_time": "2026-11-15T16:15:00Z",
+          "evidence_ids": ["av-EV10"]
+        }
+      ],
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "1.2",
+        "verify_claim": "What Delta says happened",
+        "verdict": "VERIFIED"
+      },
+      "brief_skip": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-E6-LAX",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "LAX ground stop for \"CARRIER ASA ONLY\", \"IMPACTING CONDITION: OTHER / OTHER\" (ADVZY 021), extended (030), cancelled (035)",
+      "so_what": "A single-carrier stop at the watched airport; the issuer does not link it to the national stop.",
+      "source": {
+        "name": "FAA ATCSCC",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&advn=21",
+        "published": null,
+        "fetched": "2026-11-29T22:11:28Z",
+        "published_text": "26/11/14 02:42"
+      },
+      "evidence_ids": ["av-EV15", "av-EV15b", "av-EV15c"],
+      "status": "CANCELLED",
+      "class": "advisory: ATCSCC ADVZY CDM GROUND STOP",
+      "geo": {
+        "type": "point",
+        "coords": [-118.4085, 33.9416],
+        "precision": "public_place",
+        "label": "LAX",
+        "coord_source": "FAA NAS status airport-events latitude/longitude (raw/a02)"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 1.0,
+      "time": {
+        "text": "26/11/14 02:42",
+        "iso": "2026-11-14T02:42:00Z",
+        "prec": "instant"
+      },
+      "reason_text": "OTHER / OTHER; COMMENTS: ASA AND SUBS ONLY",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "av-E6-LAX",
+        "verify_claim": "LAX ground stop for \"CARRIER ASA ONLY\", \"IMPACTING CONDITION: OTHER / OTHER\" (ADVZY 021); extended to \"14/0500Z\" (ADVZY 030); cancelled (ADVZY 035)",
+        "verdict": "VERIFIED"
+      },
+      "brief_skip": true,
+      "layer": "airport",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-E6-EWR",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "EWR \"CDM GROUND STOP\" (ADVZY 016), then \"CDM GS CNX\" (ADVZY 019, 02:36): list rows only",
+      "so_what": null,
+      "source": {
+        "name": "FAA ATCSCC",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&advn=16",
+        "published": null,
+        "fetched": "2026-11-29T21:46:38Z",
+        "published_text": "11/14/26 02:09"
+      },
+      "evidence_ids": ["av-EV7b"],
+      "status": "CANCELLED",
+      "class": "advisory: ATCSCC ADVZY CDM GROUND STOP",
+      "geo": {
+        "type": "point",
+        "coords": [-74.1745, 40.6895],
+        "precision": "public_place",
+        "label": "EWR",
+        "coord_source": "FAA NAS status airport-events latitude/longitude (raw/a02)"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.4,
+      "time": {
+        "text": "11/14/26 02:09",
+        "iso": "2026-11-14T02:09:00Z",
+        "prec": "instant"
+      },
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "av-E6-EWR",
+        "verify_claim": "EWR \"CDM GROUND STOP\" (ADVZY 016), then \"CDM GS CNX\" (ADVZY 019)",
+        "verdict": "VERIFIED as list rows only. The advisory texts were not read, so the reason and scope are UNKNOWN. Coordinates 40.6895, "
+      },
+      "brief_skip": true,
+      "layer": "airport",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-E7-ORD",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "ORD ground stop, \"IMPACTING CONDITION: EQUIPMENT / OUTAGE\", \"COMMS ISSUES\" (ADVZY 107), sent before the national stop",
+      "so_what": null,
+      "source": {
+        "name": "FAA ATCSCC",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&advn=107",
+        "published": null,
+        "fetched": "2026-11-29T22:11:35Z",
+        "published_text": "26/11/13 20:28"
+      },
+      "evidence_ids": ["av-EV16"],
+      "status": "EXPIRED",
+      "class": "advisory: ATCSCC ADVZY CDM GROUND STOP",
+      "geo": {
+        "type": "area",
+        "precision": "public_place",
+        "label": "ORD",
+        "note": "no official coordinate read in this lane; show in the no-coordinates tray (Seat gave a point without coords; carried as a named area with no geometry.)"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.4,
+      "time": {
+        "text": "26/11/13 20:28",
+        "iso": "2026-11-13T20:28:00Z",
+        "prec": "instant"
+      },
+      "reason_text": "EQUIPMENT / OUTAGE; COMMENTS: COMMS ISSUES",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "av-E7-ORD",
+        "verify_claim": "ORD ground stop, \"IMPACTING CONDITION: EQUIPMENT / OUTAGE\", \"COMMENTS: COMMS ISSUES\", period \"13/2010Z - 13/2130Z\" (ADVZY 107)",
+        "verdict": "VERIFIED. Status EXPIRED rests on the issuer's EFFECTIVE TIME \"132027-132230\" and on no ORD cancel row among list rows 1"
+      },
+      "brief_skip": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-E7-MDW",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "MDW ground stop, \"IMPACTING CONDITION: EQUIPMENT / OUTAGE\" (ADVZY 109)",
+      "so_what": null,
+      "source": {
+        "name": "FAA ATCSCC",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&advn=109",
+        "published": null,
+        "fetched": "2026-11-29T22:11:38Z",
+        "published_text": "26/11/13 20:31"
+      },
+      "evidence_ids": ["av-EV16b"],
+      "status": "EXPIRED",
+      "class": "advisory: ATCSCC ADVZY CDM GROUND STOP",
+      "geo": {
+        "type": "area",
+        "precision": "public_place",
+        "label": "MDW",
+        "note": "no official coordinate read in this lane; show in the no-coordinates tray (Seat gave a point without coords; carried as a named area with no geometry.)"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.4,
+      "time": {
+        "text": "26/11/13 20:31",
+        "iso": "2026-11-13T20:31:00Z",
+        "prec": "instant"
+      },
+      "reason_text": "EQUIPMENT / OUTAGE",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "av-E7-MDW",
+        "verify_claim": "MDW ground stop, \"IMPACTING CONDITION: EQUIPMENT / OUTAGE\", period \"13/2017Z - 13/2130Z\" (ADVZY 109)",
+        "verdict": "VERIFIED. Status EXPIRED on the same basis: EFFECTIVE TIME \"132030-132230\", and no MDW cancel row in the 13 Nov list"
+      },
+      "brief_skip": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-E6-cluster",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "Airport \"CDM GROUND STOP\"s during the restart, 14 Nov 01:41-04:41 (list rows): ORD 011/020/025/033, SEA 012/023, SAN 014/022/027, MSP 017/024, DFW 029, ATL 034",
+      "so_what": null,
+      "source": {
+        "name": "FAA ATCSCC",
+        "url": "https://www.fly.faa.gov/adv/adv_list?whichAdvisories=ATCSCC&advisoryCategory=All&airflow=true&_airflow=on&ctop=true&_ctop=on&gStop=true&_gStop=on&gDelay=true&_gDelay=on&route=true&_route=on&other=true&_other=on&date=2026-11-14",
+        "published": null,
+        "fetched": "2026-11-29T21:46:38Z",
+        "published_text": "ATCSCC ADVISORIES FOR 2026-11-14"
+      },
+      "evidence_ids": ["av-EV7b"],
+      "status": "NEW",
+      "class": "advisory: ATCSCC ADVZY CDM GROUND STOP",
+      "geo": {
+        "type": "none",
+        "precision": "none",
+        "label": "ORD SEA SAN MSP DFW ATL (no official coordinates read; tray chips)"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.4,
+      "time": {
+        "text": "11/14/26 01:41",
+        "iso": "2026-11-14T01:41:00Z",
+        "prec": "instant"
+      },
+      "status_note": "List rows only: reasons and threading not read; not linked to av-E1.",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "av-E6-cluster",
+        "verify_claim": "Airport \"CDM GROUND STOP\"s, 14 Nov 01:41-04:41: ORD 011/020/025/033, SEA 012/023, SAN 014/022/027, MSP 017/024, DFW 029, ATL 034",
+        "verdict": "VERIFIED as list rows only. The reasons, scope and threading are UNKNOWN (texts not read). No official coordinates were "
+      },
+      "brief_skip": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-L1",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "EWR ground stop: \"airport volume\" (ATCSCC ADVZY 105, 29 Nov); active at 2026-11-29T21:44Z (as read)",
+      "so_what": "Active at 2026-11-29T21:44:18Z as read from FAA NAS status; this is not a current status.",
+      "source": {
+        "name": "FAA NAS status",
+        "url": "https://nasstatus.faa.gov/api/airport-events",
+        "published": null,
+        "fetched": "2026-11-29T21:44:18Z",
+        "published_text": "read 2026-11-29T21:44:18Z"
+      },
+      "evidence_ids": ["av-EV17"],
+      "status": "NEW",
+      "class": "NAS status: groundStop",
+      "geo": {
+        "type": "point",
+        "coords": [-74.1745, 40.6895],
+        "precision": "public_place",
+        "label": "EWR",
+        "coord_source": "FAA NAS status airport-events latitude/longitude (raw/a02)"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.4,
+      "time": {
+        "text": "startTime 2026-11-29T20:49:00Z",
+        "iso": "2026-11-29T20:49:00Z",
+        "prec": "instant"
+      },
+      "live_note": "Live at 21:44Z on 29 Nov 2026; stale on merge. Re-read before display.",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.10",
+        "verify_claim": "Live programmes today, 29 Nov",
+        "verdict": "VERIFIED as read at 21:44Z"
+      },
+      "brief_skip": false,
+      "layer": "airport",
+      "as_read": {
+        "at": "2026-11-29T21:44:18Z",
+        "label": "active at 2026-11-29T21:44Z (as read)",
+        "active": true
+      },
+      "active_as_read": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-L2",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "AUS ground stop: \"runway construction\" (ATCSCC ADVZY 106, 29 Nov); active at 2026-11-29T21:44Z (as read)",
+      "so_what": "Active at 2026-11-29T21:44:18Z as read from FAA NAS status; this is not a current status.",
+      "source": {
+        "name": "FAA NAS status",
+        "url": "https://nasstatus.faa.gov/api/airport-events",
+        "published": null,
+        "fetched": "2026-11-29T21:44:18Z",
+        "published_text": "read 2026-11-29T21:44:18Z"
+      },
+      "evidence_ids": ["av-EV17"],
+      "status": "NEW",
+      "class": "NAS status: groundStop",
+      "geo": {
+        "type": "point",
+        "coords": [-97.6626, 30.1884],
+        "precision": "public_place",
+        "label": "AUS",
+        "coord_source": "FAA NAS status airport-events latitude/longitude (raw/a02)"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.4,
+      "time": {
+        "text": "startTime 2026-11-29T20:47:00Z",
+        "iso": "2026-11-29T20:47:00Z",
+        "prec": "instant"
+      },
+      "live_note": "Live at 21:44Z on 29 Nov 2026; stale on merge. Re-read before display.",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.10",
+        "verify_claim": "Live programmes today, 29 Nov",
+        "verdict": "VERIFIED as read at 21:44Z"
+      },
+      "brief_skip": false,
+      "layer": "airport",
+      "as_read": {
+        "at": "2026-11-29T21:44:18Z",
+        "label": "active at 2026-11-29T21:44Z (as read)",
+        "active": true
+      },
+      "active_as_read": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-L3",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "HPN ground delay programme: \"airport volume\" (ATCSCC ADVZY 107, 29 Nov); active at 2026-11-29T21:44Z (as read)",
+      "so_what": "Active at 2026-11-29T21:44:18Z as read from FAA NAS status; this is not a current status.",
+      "source": {
+        "name": "FAA NAS status",
+        "url": "https://nasstatus.faa.gov/api/airport-events",
+        "published": null,
+        "fetched": "2026-11-29T21:44:18Z",
+        "published_text": "read 2026-11-29T21:44:18Z"
+      },
+      "evidence_ids": ["av-EV17"],
+      "status": "NEW",
+      "class": "NAS status: groundDelay",
+      "geo": {
+        "type": "point",
+        "coords": [-73.7085, 41.0683],
+        "precision": "public_place",
+        "label": "HPN",
+        "coord_source": "FAA NAS status airport-events latitude/longitude (raw/a02)"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.4,
+      "time": {
+        "text": "startTime 2026-11-29T21:00:00Z",
+        "iso": "2026-11-29T21:00:00Z",
+        "prec": "instant"
+      },
+      "live_note": "Live at 21:44Z on 29 Nov 2026; stale on merge. Re-read before display.",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.10",
+        "verify_claim": "Live programmes today, 29 Nov",
+        "verdict": "VERIFIED as read at 21:44Z"
+      },
+      "brief_skip": false,
+      "layer": "airport",
+      "as_read": {
+        "at": "2026-11-29T21:44:18Z",
+        "label": "active at 2026-11-29T21:44Z (as read)",
+        "active": true
+      },
+      "active_as_read": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-L4",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "LAX closure NOTAM 05/277 \"AD AP CLSD TO NON SKED TRANSIENT GA ACFT …\" (general aviation only), in NAS status at 21:44Z on 29 Nov; NOTAM start 2026-05-27T18:26Z, end 2027-05-28T16:00Z (issuer fields)",
+      "so_what": "Noise for a traveller: the Watchboard edit in CASE §5.3 mutes it.",
+      "source": {
+        "name": "FAA NAS status",
+        "url": "https://nasstatus.faa.gov/api/airport-events",
+        "published": null,
+        "fetched": "2026-11-29T21:44:18Z",
+        "published_text": "read 2026-11-29T21:44:18Z"
+      },
+      "evidence_ids": ["av-EV17", "av-EV18"],
+      "status": "NEW",
+      "class": "NAS status: freeForm (NOTAM 05/277)",
+      "geo": {
+        "type": "point",
+        "coords": [-118.4085, 33.9416],
+        "precision": "public_place",
+        "label": "LAX",
+        "coord_source": "FAA NAS status airport-events latitude/longitude (raw/a02)"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.1,
+      "time": {
+        "text": "startTime 2026-05-27T18:26:00Z",
+        "iso": "2026-05-27T18:26:00Z",
+        "prec": "instant"
+      },
+      "text_scrub_note": "Business phone numbers in the NOTAM text are stripped (ARCH-INPUT §3).",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "av-L4",
+        "verify_claim": "LAX closure NOTAM \"!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR …\" is in NAS status as an airport closure",
+        "verdict": "VERIFIED as read at 21:44Z on 29 Nov. JSON `freeForm`: `notamNumber` 277, `issuedDate` and `startTime` 2026-05-27T18:26:"
+      },
+      "brief_skip": false,
+      "layer": "airport",
+      "as_read": {
+        "at": "2026-11-29T21:44:18Z",
+        "label": "active at 2026-11-29T21:44Z (as read)",
+        "active": true
+      },
+      "active_as_read": true,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-B1",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "FAA Command Center ground-stopped all US airports (ADVZY 111, \"26/11/13 20:54\") and cancelled the stop (ADVZY 005, \"26/11/14 01:19\").",
+      "so_what": "FAA's own words: \"ALL AIRPORTS ARE GROUND STOPPED\" (ADVZY 111); that included watched LAX.",
+      "source": {
+        "name": "FAA ATCSCC",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&advn=5",
+        "published": null,
+        "fetched": "2026-11-29T21:47:08Z",
+        "published_text": "26/11/14 01:19"
+      },
+      "evidence_ids": ["av-EV1", "av-EV5"],
+      "status": "NEW",
+      "class": "brief line",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 1.0,
+      "time": {
+        "text": "26/11/14 01:19",
+        "iso": "2026-11-14T01:19:00Z",
+        "prec": "instant"
+      },
+      "edition": "2026-11-14",
+      "section": "aviation",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.1",
+        "verify_claim": "Nationwide ground stop issued, 13 Nov",
+        "verdict": "VERIFIED"
+      },
+      "brief_skip": false,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-B2",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "FAA: the stop followed \"communication issues impacting multiple Air Route Traffic Control Centers\"; ATCSCC's reason field: \"COMMUNICATIONS FAILURE\". FAA calls its statement preliminary.",
+      "so_what": null,
+      "source": {
+        "name": "FAA",
+        "url": "https://www.faa.gov/newsroom/statements/general-statements",
+        "published": null,
+        "fetched": "2026-11-29T21:48:18Z",
+        "published_text": "Nov. 13, 2026"
+      },
+      "evidence_ids": ["av-EV8", "av-EV3"],
+      "status": "NEW",
+      "class": "brief line",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.8,
+      "time": {
+        "text": "Nov. 13, 2026",
+        "iso": "2026-11-13T00:00:00Z",
+        "prec": "date"
+      },
+      "edition": "2026-11-14",
+      "section": "aviation",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.4",
+        "verify_claim": "FAA's account of cause and impact",
+        "verdict": "VERIFIED (as FAA's statement; FAA calls the investigation initial)"
+      },
+      "brief_skip": false,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-B3",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "Delta: \"No Delta flights are departing at this time\" (6:00 p.m. ET); \"safely resuming operations\" (9:00 p.m. ET); Saturday travellers \"should expect delays and additional schedule adjustments\".",
+      "so_what": null,
+      "source": {
+        "name": "Delta Air Lines",
+        "url": "https://news.delta.com/delta-continues-operational-recovery-following-faa-mandated-nationwide-ground-stop-extends-flexible",
+        "published": null,
+        "fetched": "2026-11-29T21:47:46Z",
+        "published_text": "Saturday, Nov. 14 - 9:50 a.m. ET"
+      },
+      "evidence_ids": ["av-EV10"],
+      "status": "NEW",
+      "class": "brief line",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.6,
+      "time": {
+        "text": "Saturday, Nov. 14 - 9:50 a.m. ET",
+        "iso": "2026-11-14T14:50:00Z",
+        "prec": "instant"
+      },
+      "edition": "2026-11-14",
+      "section": "aviation",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "1.2",
+        "verify_claim": "What Delta says happened",
+        "verdict": "VERIFIED"
+      },
+      "brief_skip": false,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-B4",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "Watched LAX: \"CDM GROUND STOP\" for \"CARRIER ASA ONLY\" (ADVZY 021, \"26/11/14 02:42\"), period extended to \"14/0500Z\" (ADVZY 030), cancelled (ADVZY 035, \"26/11/14 04:57\"); \"IMPACTING CONDITION: OTHER / OTHER\".",
+      "so_what": "A single-carrier stop; the issuer does not link it to the national stop.",
+      "source": {
+        "name": "FAA ATCSCC",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&advn=21",
+        "published": null,
+        "fetched": "2026-11-29T22:11:28Z",
+        "published_text": "26/11/14 02:42"
+      },
+      "evidence_ids": ["av-EV15", "av-EV15b", "av-EV15c"],
+      "status": "NEW",
+      "class": "brief line",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 1.0,
+      "time": {
+        "text": "11/14/26 02:42",
+        "iso": "2026-11-14T02:42:00Z",
+        "prec": "instant"
+      },
+      "edition": "2026-11-14",
+      "section": "aviation",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "av-B4",
+        "verify_claim": "The Brief line for the same three advisories, with \"the issuer does not link it to the national stop\"",
+        "verdict": "VERIFIED (the \"does not link\" part is an absence: none of the three texts names another advisory, and each gives the rea"
+      },
+      "brief_skip": false,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-B6",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "Cause revised. FAA (15 Nov): data flooding the FAA FTI network destabilised \"legacy equipment\"; instability at 17 of 22 en-route centres; the \"initial investigation\" points to two \"potential locations\".",
+      "so_what": "An FAA network failure, not an airline system and, per FAA, not an attack.",
+      "source": {
+        "name": "FAA",
+        "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+        "published": null,
+        "fetched": "2026-11-29T21:45:31Z",
+        "published_text": "Sunday, November 15, 2026"
+      },
+      "evidence_ids": ["av-EV9"],
+      "status": "NEW",
+      "class": "brief line",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "security", "risk"],
+      "relevance": 0.8,
+      "time": {
+        "text": "Sunday, November 15, 2026",
+        "iso": "2026-11-15T00:00:00Z",
+        "prec": "date"
+      },
+      "edition": "2026-11-16",
+      "section": "aviation",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.4",
+        "verify_claim": "FAA's account of cause and impact",
+        "verdict": "VERIFIED (as FAA's statement; FAA calls the investigation initial)"
+      },
+      "brief_skip": false,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-B7",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "FAA: \"no indication that this was a cyberattack or an outside nefarious actor\".",
+      "so_what": null,
+      "source": {
+        "name": "FAA",
+        "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+        "published": null,
+        "fetched": "2026-11-29T21:45:31Z",
+        "published_text": "Sunday, November 15, 2026"
+      },
+      "evidence_ids": ["av-EV9"],
+      "status": "NEW",
+      "class": "brief line",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "security", "risk"],
+      "relevance": 0.8,
+      "time": {
+        "text": "Sunday, November 15, 2026",
+        "iso": "2026-11-15T00:00:00Z",
+        "prec": "date"
+      },
+      "edition": "2026-11-16",
+      "section": "aviation",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.6",
+        "verify_claim": "Cyberattack ruled in or out",
+        "verdict": "VERIFIED (FAA's statement)"
+      },
+      "brief_skip": false,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-B8",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "FAA: about 12,462 flights cancelled on 13 Nov, 9,082 by major airlines; \"not all cancellations were directly caused by the nationwide ground stop\".",
+      "so_what": null,
+      "source": {
+        "name": "FAA",
+        "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+        "published": null,
+        "fetched": "2026-11-29T21:45:31Z",
+        "published_text": "Sunday, November 15, 2026"
+      },
+      "evidence_ids": ["av-EV9"],
+      "status": "NEW",
+      "class": "brief line",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.8,
+      "time": {
+        "text": "Sunday, November 15, 2026",
+        "iso": "2026-11-15T00:00:00Z",
+        "prec": "date"
+      },
+      "edition": "2026-11-16",
+      "section": "aviation",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.4",
+        "verify_claim": "FAA's account of cause and impact",
+        "verdict": "VERIFIED (as FAA's statement; FAA calls the investigation initial)"
+      },
+      "brief_skip": false,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-B9",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "FAA disabled the suspect function on \"more than 60 other Juniper routers\" and \"paused installing them\".",
+      "so_what": null,
+      "source": {
+        "name": "FAA",
+        "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+        "published": null,
+        "fetched": "2026-11-29T21:45:31Z",
+        "published_text": "Sunday, November 15, 2026"
+      },
+      "evidence_ids": ["av-EV9"],
+      "status": "NEW",
+      "class": "brief line",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "security", "risk"],
+      "relevance": 0.6,
+      "time": {
+        "text": "Sunday, November 15, 2026",
+        "iso": "2026-11-15T00:00:00Z",
+        "prec": "date"
+      },
+      "edition": "2026-11-16",
+      "section": "aviation",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.5",
+        "verify_claim": "FAA's corrective actions",
+        "verdict": "VERIFIED"
+      },
+      "brief_skip": false,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-B10",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "Separate event: FAA activated two Debris Response Areas for the ULA KV-01 mishap (15 Nov) and stopped some aircraft at departure. No link to 13 Nov is stated or drawn.",
+      "so_what": null,
+      "source": {
+        "name": "FAA",
+        "url": "https://www.faa.gov/newsroom/statements/general-statements",
+        "published": null,
+        "fetched": "2026-11-29T21:48:18Z",
+        "published_text": "Nov. 16, 2026"
+      },
+      "evidence_ids": ["av-EV12"],
+      "status": "NEW",
+      "class": "brief line",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.3,
+      "time": {
+        "text": "Nov. 16, 2026",
+        "iso": "2026-11-16T00:00:00Z",
+        "prec": "date"
+      },
+      "edition": "2026-11-16",
+      "section": "aviation",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "2.7",
+        "verify_claim": "ULA KV-01 mishap: investigation required; Debris Response Areas",
+        "verdict": "VERIFIED"
+      },
+      "brief_skip": false,
+      "provenance": "verified"
+    },
+    {
+      "id": "av-B11",
+      "domain": "aviation",
+      "kind": "FACT",
+      "sample": false,
+      "title": "Delta extended fee-free rebooking to travel through Mon 16 Nov.",
+      "so_what": null,
+      "source": {
+        "name": "Delta Air Lines",
+        "url": "https://news.delta.com/delta-continues-operational-recovery-following-faa-mandated-nationwide-ground-stop-extends-flexible",
+        "published": null,
+        "fetched": "2026-11-29T21:47:46Z",
+        "published_text": "Sunday, Nov. 15 - 11:15 a.m. ET"
+      },
+      "evidence_ids": ["av-EV10"],
+      "status": "NEW",
+      "class": "brief line",
+      "geo": {
+        "type": "none",
+        "precision": "none"
+      },
+      "watch_hits": [],
+      "lenses": ["all", "travel", "risk"],
+      "relevance": 0.6,
+      "time": {
+        "text": "Sunday, Nov. 15 - 11:15 a.m. ET",
+        "iso": "2026-11-15T16:15:00Z",
+        "prec": "instant"
+      },
+      "edition": "2026-11-16",
+      "section": "aviation",
+      "checked": false,
+      "verified": true,
+      "strength": null,
+      "watch_keys": [],
+      "merged_from": {
+        "pod": "lanes16/aviation",
+        "verify_row": "1.5",
+        "verify_claim": "Delta's recovery measures",
+        "verdict": "VERIFIED"
+      },
+      "brief_skip": false,
+      "provenance": "verified"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "av-EV1",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC ADVZY 111 DCC 11/13/2026 NATIONAL GROUND STOP",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&advn=111",
+      "raw_file": "raw/a17-advzy-20261113-111.html",
+      "published_at": "2026-11-13T20:54:00Z",
+      "published_prec": "instant",
+      "published_text": "26/11/13 20:54",
+      "fetched_at": "2026-11-29T21:46:56Z",
+      "read_health": "ok",
+      "sha256_received": "9135fc31cf48e43774fd2557c193a7c61ada03db5e651955db265639f4df7690",
+      "quote": "ALL AIRPORTS ARE GROUND STOPPED. ALL DEPARTING TRAFFIC SHOULD REMAIN GROUND STOPPED UNTIL FURTHER NOTICE.",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "A cause: it says only \"EXTRAORDINARY CIRCUMSTANCES AND FOR REASONS OF SAFETY\".",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV3",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC ADVZY 120 DCC 11/13/2026 NATIONWIDE GROUND STOP",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&advn=120",
+      "raw_file": "raw/a17-advzy-20261113-120.html",
+      "published_at": "2026-11-13T22:46:00Z",
+      "published_prec": "instant",
+      "published_text": "26/11/13 22:46",
+      "fetched_at": "2026-11-29T21:47:01Z",
+      "read_health": "ok",
+      "sha256_received": "7142823affdd035677317f31edee14902438cf25c720262a22dc3243584d2304",
+      "quote": "REASON: COMMUNICATIONS FAILURE",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "What failed, or where.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV5",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC ADVZY 005 DCC 11/14/2026 CNX NATIONWIDE GROUND STOP",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&advn=5",
+      "raw_file": "raw/a18-advzy-20261114-5.html",
+      "published_at": "2026-11-14T01:19:00Z",
+      "published_prec": "instant",
+      "published_text": "26/11/14 01:19",
+      "fetched_at": "2026-11-29T21:47:08Z",
+      "read_health": "ok",
+      "sha256_received": "e52523af90b67039d7514678bf16792017731fd8d793ade3f2ab3785bb445ebb",
+      "quote": "THE FAA COMMAND CENTER NATIONWIDE GROUND STOP HAS BEEN CANCELLED.",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "How fast traffic returned.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV2",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC ADVZY 116 ALL/DCC 11/13/2026 NATION WIDE AIRBORNE HOLDING",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&advn=116",
+      "raw_file": "raw/a17-advzy-20261113-116.html",
+      "published_at": "2026-11-13T21:20:00Z",
+      "published_prec": "instant",
+      "published_text": "26/11/13 21:20",
+      "fetched_at": "2026-11-29T21:46:58Z",
+      "read_health": "ok",
+      "sha256_received": "48d13a8751b2d6a376de9b1072936e85beb2634da8f17cecb01a60278653af4e",
+      "quote": "USERS CAN EXPECT AIRBORNE HOLDING TO ANY AND ALL AIRPORTS WITHIN THE NAS DUE EQUIPTMENT OUTAGES.",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Which equipment; any reference to ADVZY 111.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV6",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC ADVZY 054 ALL 11/14/2026 EXTENDED FLIGHT PLAN DROP TIMES CANCELLATION",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&advn=54",
+      "raw_file": "raw/a18-advzy-20261114-54.html",
+      "published_at": "2026-11-14T12:44:00Z",
+      "published_prec": "instant",
+      "published_text": "26/11/14 12:44",
+      "fetched_at": "2026-11-29T21:47:10Z",
+      "read_health": "ok",
+      "sha256_received": "28cb5d6650c35fdf00be1396fb0856568e287a20bcea59fbb1fb4ffbcf4ee86c",
+      "quote": "THIS ADVISORY CANCELS ADVISORY 117.",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "ADVZY 117's own text (list row only).",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV7",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC advisories for 2026-11-13 (daily list)",
+      "url": "https://www.fly.faa.gov/adv/adv_list?whichAdvisories=ATCSCC&advisoryCategory=All&airflow=true&_airflow=on&ctop=true&_ctop=on&gStop=true&_gStop=on&gDelay=true&_gDelay=on&route=true&_route=on&other=true&_other=on&date=2026-11-13",
+      "raw_file": "raw/a15-fly-adv_list-20261113.html",
+      "published_at": "2026-11-13",
+      "published_prec": "date",
+      "published_text": "ATCSCC ADVISORIES FOR 2026-11-13",
+      "fetched_at": "2026-11-29T21:46:23Z",
+      "read_health": "ok",
+      "sha256_received": "9df2a7b47b45b3cbf4b4804ddac4c3c79d1ba8e14e0946aea33d30fc4a388ca7",
+      "quote": null,
+      "figure": "123 advisories; ORD/ZAU CDM GROUND STOP 20:28, MDW/ZAU CDM GROUND STOP 20:31, NATIONAL GROUND STOP 20:54",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "The reason inside each advisory; only titles and send times are listed.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV8",
+      "source_id": "av-src-faa",
+      "issuer": "FAA",
+      "title": "FAA General Statements: \"FAA Statement\", Nov. 13, 2026",
+      "url": "https://www.faa.gov/newsroom/statements/general-statements",
+      "raw_file": "raw/a23-faa-general-statements.html",
+      "published_at": "2026-11-13",
+      "published_prec": "date",
+      "published_text": "Nov. 13, 2026",
+      "fetched_at": "2026-11-29T21:48:18Z",
+      "read_health": "ok",
+      "sha256_received": "f5f06dd6432bbff992c8df650a9967084faac2c2d618f874765a1e2d71a8b428",
+      "quote": "The FAA issued a nationwide ground stop for all U.S. airports following communication issues impacting multiple Air Route Traffic Control Centers.",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Time of posting; cause detail. FAA: \"This information is preliminary and subject to change.\"",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV9",
+      "source_id": "av-src-faa",
+      "issuer": "FAA",
+      "title": "Nationwide Ground Stop: Questions and Answers",
+      "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+      "raw_file": "raw/a09-faa-nationwide-ground-stop-QA.html",
+      "published_at": "2026-11-15",
+      "published_prec": "date",
+      "published_text": "Sunday, November 15, 2026",
+      "fetched_at": "2026-11-29T21:45:31Z",
+      "read_health": "ok",
+      "sha256_received": "55bb0ef7f80169468bf6b752c0c428268b6d0af2806204bd0eb0ad1a20f74f02",
+      "quote": "Based on all available evidence, we have no indication that this was a cyberattack or an outside nefarious actor.",
+      "figure": "~3,500 aircraft landed; ~12,462 flights cancelled on 13 Nov incl. 9,082 by major airlines; instability at 17 of 22 ARTCCs; 60+ Juniper routers changed",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "The final root cause (FAA: \"continue to investigate the root cause\"); which 17 of 22 centres.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV10",
+      "source_id": "av-src-delta",
+      "issuer": "Delta Air Lines",
+      "title": "Delta continues operational recovery following FAA-mandated nationwide ground stop; extends flexible rebooking options",
+      "url": "https://news.delta.com/delta-continues-operational-recovery-following-faa-mandated-nationwide-ground-stop-extends-flexible",
+      "raw_file": "raw/a19-delta-ground-stop-statement.html",
+      "published_at": "2026-11-15T16:15:00Z",
+      "published_prec": "instant",
+      "published_text": "Nov 15, 2026 11:15am (updates from Friday, Nov. 13 - 6:00 p.m. ET)",
+      "fetched_at": "2026-11-29T21:47:46Z",
+      "read_health": "ok",
+      "sha256_received": "c1730eb4c212310c085b1c62fdb238c5edb8bffebd507471b3bbac7c7eca550a",
+      "quote": "No Delta flights are departing at this time",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Delta's own cancellation count; any fault in Delta's own systems.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV11",
+      "source_id": "av-src-delta",
+      "issuer": "Delta Air Lines",
+      "title": "An update from Ed Bastian to SkyMiles Members: What's new and what's next at Delta (RSS item)",
+      "url": "https://news.delta.com/rss.xml",
+      "raw_file": "raw/a06-delta-rss.xml",
+      "published_at": "2026-11-21T15:00:00Z",
+      "published_prec": "instant",
+      "published_text": "Sat, 21 Nov 2026 10:00:00 -0500",
+      "fetched_at": "2026-11-29T21:44:57Z",
+      "read_health": "ok",
+      "sha256_received": "7393eb03a1d82885565d2a32b0ef201018da30226e31b7c9c75f9237ad8cb822",
+      "quote": "I want to acknowledge those of you whose travel was disrupted by the nationwide ground stop earlier this month.",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Figures.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV15",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC ADVZY 021 LAX/ZLA 11/14/2026 CDM GROUND STOP",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&advn=21",
+      "raw_file": "raw/a24-advzy-20261114-21.html",
+      "published_at": "2026-11-14T02:42:00Z",
+      "published_prec": "instant",
+      "published_text": "26/11/14 02:42",
+      "fetched_at": "2026-11-29T22:11:28Z",
+      "read_health": "ok",
+      "sha256_received": "9646cd69182e4e633a8bd3e4f57efd82fd99fad0421dc5fdedb6d8daf011e180",
+      "quote": "FLT INCL: CARRIER ASA ONLY",
+      "figure": "GROUND STOP PERIOD: 14/0227Z - 14/0400Z; IMPACTING CONDITION: OTHER / OTHER",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Which carrier \"ASA\" denotes (the issuer gives the code only); any link to the national stop (reason \"OTHER / OTHER\").",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV15b",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC ADVZY 030 LAX/ZLA 11/14/2026 CDM GROUND STOP",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&advn=30",
+      "raw_file": "raw/a24-advzy-20261114-30.html",
+      "published_at": "2026-11-14T03:46:00Z",
+      "published_prec": "instant",
+      "published_text": "26/11/14 03:46",
+      "fetched_at": "2026-11-29T22:11:31Z",
+      "read_health": "ok",
+      "sha256_received": "28a0f492a86dd331f306c107d57e8c42958af8c00329b7e527072f19904482e7",
+      "quote": "GROUND STOP PERIOD: 14/0227Z - 14/0500Z",
+      "figure": "Same programme: period end moved from 14/0400Z to 14/0500Z",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Why it was extended.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV15c",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC ADVZY 035 LAX/ZLA 11/14/2026 CDM GS CNX",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&advn=35",
+      "raw_file": "raw/a24-advzy-20261114-35.html",
+      "published_at": "2026-11-14T04:57:00Z",
+      "published_prec": "instant",
+      "published_text": "26/11/14 04:57",
+      "fetched_at": "2026-11-29T22:11:33Z",
+      "read_health": "ok",
+      "sha256_received": "72f19d83ce9aeac8ae1d68eaa74a11c7b235c4a23c7dd6b8c056687f230f25eb",
+      "quote": "GS CNX PERIOD: 14/0456Z - 14/0735Z",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Anything beyond the cancel.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV7b",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC advisories for 2026-11-14 (daily list)",
+      "url": "https://www.fly.faa.gov/adv/adv_list?whichAdvisories=ATCSCC&advisoryCategory=All&airflow=true&_airflow=on&ctop=true&_ctop=on&gStop=true&_gStop=on&gDelay=true&_gDelay=on&route=true&_route=on&other=true&_other=on&date=2026-11-14",
+      "raw_file": "raw/a16-fly-adv_list-20261114.html",
+      "published_at": "2026-11-14",
+      "published_prec": "date",
+      "published_text": "ATCSCC ADVISORIES FOR 2026-11-14",
+      "fetched_at": "2026-11-29T21:46:38Z",
+      "read_health": "ok",
+      "sha256_received": "0b26ee81119d07e0b5a99285565dfe8a8b92f51082909f24447354634833d01b",
+      "quote": null,
+      "figure": "CNX NATIONWIDE GROUND STOP 01:19; CDM GROUND STOPs at ORD, SEA, SAN, EWR, MSP, LAX, DFW, ATL 01:41-04:41",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "The reason inside each advisory; only titles and send times are listed.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV16",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC ADVZY 107 ORD/ZAU 11/13/2026 CDM GROUND STOP",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&advn=107",
+      "raw_file": "raw/a25-advzy-20261113-107.html",
+      "published_at": "2026-11-13T20:28:00Z",
+      "published_prec": "instant",
+      "published_text": "26/11/13 20:28",
+      "fetched_at": "2026-11-29T22:11:35Z",
+      "read_health": "ok",
+      "sha256_received": "c1b4f6f5e49eb66beca814871b2954f66ca87f6edcf7db4522f3efa75a914cb3",
+      "quote": "IMPACTING CONDITION: EQUIPMENT / OUTAGE",
+      "figure": "GROUND STOP PERIOD: 13/2010Z - 13/2130Z; COMMENTS: COMMS ISSUES",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Which equipment; any reference to ADVZY 111.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV16b",
+      "source_id": "av-src-faa",
+      "issuer": "FAA ATCSCC",
+      "title": "ATCSCC ADVZY 109 MDW/ZAU 11/13/2026 CDM GROUND STOP",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&advn=109",
+      "raw_file": "raw/a25-advzy-20261113-109.html",
+      "published_at": "2026-11-13T20:31:00Z",
+      "published_prec": "instant",
+      "published_text": "26/11/13 20:31",
+      "fetched_at": "2026-11-29T22:11:38Z",
+      "read_health": "ok",
+      "sha256_received": "81b3639ade6147d2a8862e8c9d8b29d4670514bd5f2fb8e1b79b5c1fcc95e666",
+      "quote": "IMPACTING CONDITION: EQUIPMENT / OUTAGE",
+      "figure": "GROUND STOP PERIOD: 13/2017Z - 13/2130Z",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Which equipment; any reference to ADVZY 111.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV17",
+      "source_id": "av-src-faa",
+      "issuer": "FAA NAS status",
+      "title": "NAS status airport events (JSON), live",
+      "url": "https://nasstatus.faa.gov/api/airport-events",
+      "raw_file": "raw/a02-nas-airport-events.json",
+      "published_at": "2026-11-29T21:44:18Z",
+      "published_prec": "instant",
+      "published_text": "read 2026-11-29T21:44:18Z",
+      "fetched_at": "2026-11-29T21:44:18Z",
+      "read_health": "ok",
+      "sha256_received": "ce8a5834be7bc9e17b755855ba83719aaf59042a1359c6fbd820137ef8cba9a0",
+      "quote": null,
+      "figure": "EWR ground stop (airport volume, ADVZY 105); AUS ground stop (runway construction, ADVZY 106); HPN ground delay programme (airport volume, ADVZY 107)",
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Anything before the read: the feed is live-only.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV18",
+      "source_id": "av-src-faa",
+      "issuer": "FAA NAS status",
+      "title": "NAS status airport status information (XML), live",
+      "url": "https://nasstatus.faa.gov/api/airport-status-information",
+      "raw_file": "raw/a01-nas-airport-status-information.xml",
+      "published_at": "2026-11-29T21:44:00Z",
+      "published_prec": "instant",
+      "published_text": "Sun Nov 29 21:44:00 2026 GMT",
+      "fetched_at": "2026-11-29T21:44:16Z",
+      "read_health": "ok",
+      "sha256_received": "b231fe42e433e4fb7e593437889369e58828ff1dd9d169c9afc022a5068f31db",
+      "quote": null,
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Anything before the read: the feed is live-only.",
+      "sample": false,
+      "provenance": "verified"
+    },
+    {
+      "evidence_id": "av-EV12",
+      "source_id": "av-src-faa",
+      "issuer": "FAA",
+      "title": "FAA General Statements: \"FAA Requires Mishap Investigation of ULA KV-01\", Nov. 16, 2026",
+      "url": "https://www.faa.gov/newsroom/statements/general-statements",
+      "raw_file": "raw/a23-faa-general-statements.html",
+      "published_at": "2026-11-16",
+      "published_prec": "date",
+      "published_text": "Nov. 16, 2026",
+      "fetched_at": "2026-11-29T21:48:18Z",
+      "read_health": "ok",
+      "sha256_received": "f5f06dd6432bbff992c8df650a9967084faac2c2d618f874765a1e2d71a8b428",
+      "quote": "the FAA activated two Debris Response Areas",
+      "figure": null,
+      "kind": "FACT",
+      "confidence": "high",
+      "does_not_show": "Any link to 13 Nov (none stated, none drawn).",
+      "sample": false,
+      "provenance": "verified"
+    }
+  ],
+  "links": [
+    {
+      "id": "av-R1",
+      "from": "node:fti-data-flood",
+      "from_label": "Data flood on the FAA FTI network",
+      "to": "node:comms-radar-instability",
+      "to_label": "Instability with aircraft communications and radar feeds",
+      "kind": "FACT",
+      "relation": "caused",
+      "quote": "This disrupted the system and created instability with aircraft communications and radar feeds.",
+      "source": {
+        "name": "FAA: Nationwide Ground Stop: Questions and Answers",
+        "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+        "published": "2026-11-15T00:00:00Z",
+        "fetched": "2026-11-29T21:45:31Z"
+      },
+      "evidence_ids": ["av-EV9"],
+      "sample": false,
+      "domain": "aviation",
+      "link_id": "av-R1",
+      "domains": ["aviation"],
+      "merged_from": "lanes16/aviation",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-R2",
+      "from": "node:comms-radar-instability",
+      "from_label": "Communication issues at multiple centres",
+      "to": "av-E1",
+      "kind": "FACT",
+      "relation": "prompted",
+      "quote": "issued a nationwide ground stop for all U.S. airports following communication issues impacting multiple Air Route Traffic Control Centers",
+      "source": {
+        "name": "FAA: FAA General Statements: \"FAA Statement\", Nov. 13, 2026",
+        "url": "https://www.faa.gov/newsroom/statements/general-statements",
+        "published": "2026-11-13T00:00:00Z",
+        "fetched": "2026-11-29T21:48:18Z"
+      },
+      "evidence_ids": ["av-EV8"],
+      "sample": false,
+      "domain": "aviation",
+      "link_id": "av-R2",
+      "domains": ["aviation"],
+      "merged_from": "lanes16/aviation",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-R3",
+      "from": "av-E1",
+      "to": "node:3500-landed",
+      "to_label": "About 3,500 airborne aircraft landed",
+      "kind": "FACT",
+      "relation": "during",
+      "quote": "Approximately 3,500 aircraft safely landed",
+      "source": {
+        "name": "FAA: Nationwide Ground Stop: Questions and Answers",
+        "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+        "published": "2026-11-15T00:00:00Z",
+        "fetched": "2026-11-29T21:45:31Z"
+      },
+      "evidence_ids": ["av-EV9"],
+      "sample": false,
+      "domain": "aviation",
+      "link_id": "av-R3",
+      "domains": ["aviation"],
+      "merged_from": "lanes16/aviation",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-R4",
+      "from": "av-E1",
+      "to": "node:12462-cancellations",
+      "to_label": "About 12,462 cancellations on 13 Nov (not all caused by the stop)",
+      "kind": "FACT",
+      "relation": "followed_by",
+      "quote": "not all cancellations were directly caused by the nationwide ground stop",
+      "source": {
+        "name": "FAA: Nationwide Ground Stop: Questions and Answers",
+        "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+        "published": "2026-11-15T00:00:00Z",
+        "fetched": "2026-11-29T21:45:31Z"
+      },
+      "evidence_ids": ["av-EV9"],
+      "sample": false,
+      "domain": "aviation",
+      "link_id": "av-R4",
+      "domains": ["aviation"],
+      "merged_from": "lanes16/aviation",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-R5",
+      "from": "av-E1",
+      "to": "av-E5",
+      "kind": "FACT",
+      "relation": "stopped_departures_of",
+      "quote": "FAA-mandated nationwide air traffic control ground stop is currently in effect. No Delta flights are departing at this time",
+      "source": {
+        "name": "Delta Air Lines: Delta continues operational recovery following FAA-mandated nationwide ground stop; extends flexible rebooking options",
+        "url": "https://news.delta.com/delta-continues-operational-recovery-following-faa-mandated-nationwide-ground-stop-extends-flexible",
+        "published": "2026-11-15T16:15:00Z",
+        "fetched": "2026-11-29T21:47:46Z"
+      },
+      "evidence_ids": ["av-EV10"],
+      "sample": false,
+      "domain": "aviation",
+      "link_id": "av-R5",
+      "domains": ["aviation"],
+      "merged_from": "lanes16/aviation",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-R6",
+      "from": "node:advzy-054",
+      "from_label": "ADVZY 054 (14 Nov)",
+      "to": "av-E3",
+      "kind": "FACT",
+      "relation": "cancels",
+      "quote": "THIS ADVISORY CANCELS ADVISORY 117.",
+      "source": {
+        "name": "FAA ATCSCC: ATCSCC ADVZY 054 ALL 11/14/2026 EXTENDED FLIGHT PLAN DROP TIMES CANCELLATION",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&advn=54",
+        "published": "2026-11-14T12:44:00Z",
+        "fetched": "2026-11-29T21:47:10Z"
+      },
+      "evidence_ids": ["av-EV6"],
+      "sample": false,
+      "domain": "aviation",
+      "link_id": "av-R6",
+      "domains": ["aviation"],
+      "merged_from": "lanes16/aviation",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-R7",
+      "from": "av-E4",
+      "to": "av-E2",
+      "kind": "INFERENCE",
+      "strength": "moderate",
+      "relation": "likely_prompted",
+      "quote": null,
+      "source": {
+        "name": "FAA ATCSCC: ATCSCC ADVZY 116 ALL/DCC 11/13/2026 NATION WIDE AIRBORNE HOLDING",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&advn=116",
+        "published": "2026-11-13T21:20:00Z",
+        "fetched": "2026-11-29T21:46:58Z"
+      },
+      "evidence_ids": ["av-EV2", "av-EV1"],
+      "basis": "ADVZY 116 gives \"DUE EQUIPTMENT OUTAGES\", 26 min after ADVZY 111, same issuer; it names no advisory and no cause detail.",
+      "sample": false,
+      "domain": "aviation",
+      "link_id": "av-R7",
+      "domains": ["aviation"],
+      "merged_from": "lanes16/aviation",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-R8",
+      "from": "av-E1",
+      "to": "av-E3",
+      "kind": "INFERENCE",
+      "strength": "moderate",
+      "relation": "accompanied_by",
+      "quote": null,
+      "source": {
+        "name": "FAA ATCSCC: ATCSCC advisories for 2026-11-13 (daily list)",
+        "url": "https://www.fly.faa.gov/adv/adv_list?whichAdvisories=ATCSCC&advisoryCategory=All&airflow=true&_airflow=on&ctop=true&_ctop=on&gStop=true&_gStop=on&gDelay=true&_gDelay=on&route=true&_route=on&other=true&_other=on&date=2026-11-13",
+        "published": "2026-11-13T00:00:00Z",
+        "fetched": "2026-11-29T21:46:23Z"
+      },
+      "evidence_ids": ["av-EV7", "av-EV6"],
+      "basis": "Sent to all centres 27 min after ADVZY 111; cancelled the next morning; no stated link.",
+      "sample": false,
+      "domain": "aviation",
+      "link_id": "av-R8",
+      "domains": ["aviation"],
+      "merged_from": "lanes16/aviation",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-R9",
+      "from": "av-E7-ORD",
+      "to": "av-E4",
+      "kind": "INFERENCE",
+      "strength": "moderate",
+      "relation": "likely_same_failure",
+      "quote": null,
+      "source": {
+        "name": "FAA ATCSCC: ATCSCC ADVZY 107 ORD/ZAU 11/13/2026 CDM GROUND STOP",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132026&advn=107",
+        "published": "2026-11-13T20:28:00Z",
+        "fetched": "2026-11-29T22:11:35Z"
+      },
+      "evidence_ids": ["av-EV16", "av-EV16b", "av-EV8"],
+      "basis": "ORD and MDW stops give \"IMPACTING CONDITION: EQUIPMENT / OUTAGE\" (ORD: \"COMMS ISSUES\"), sent 26 and 23 min before ADVZY 111; FAA states communication issues at multiple centres but names neither these stops nor ZAU.",
+      "sample": false,
+      "domain": "aviation",
+      "link_id": "av-R9",
+      "domains": ["aviation"],
+      "merged_from": "lanes16/aviation",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-R10",
+      "from": "node:el-dorado-router-work",
+      "from_label": "Router work at the El Dorado, Arkansas site (FAA: initial investigation)",
+      "to": "node:fti-data-flood",
+      "to_label": "Data flood on the FAA FTI network",
+      "kind": "FACT",
+      "relation": "initially_identified_as_potential_source",
+      "quote": "L3 Harris, the FAA’s current network service provider, had been doing work at the El Dorado site, including deployment of a new router.",
+      "source": {
+        "name": "FAA: Nationwide Ground Stop: Questions and Answers",
+        "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+        "published": "2026-11-15T00:00:00Z",
+        "fetched": "2026-11-29T21:45:31Z"
+      },
+      "evidence_ids": ["av-EV9"],
+      "note": "FAA calls the two sites \"potential locations\" from its \"initial investigation\"; show those words on the edge.",
+      "sample": false,
+      "domain": "aviation",
+      "link_id": "av-R10",
+      "domains": ["aviation"],
+      "merged_from": "lanes16/aviation",
+      "provenance": "verified"
+    },
+    {
+      "id": "av-R11",
+      "from": "node:fti-data-flood",
+      "to": "node:router-function-disabled",
+      "to_label": "FAA disables the function on the originating and 60+ other Juniper routers; pauses installs",
+      "kind": "FACT",
+      "relation": "response",
+      "quote": "we quickly disabled the same functionality on more than 60 other Juniper routers in the system, and we have paused installing them",
+      "source": {
+        "name": "FAA: Nationwide Ground Stop: Questions and Answers",
+        "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+        "published": "2026-11-15T00:00:00Z",
+        "fetched": "2026-11-29T21:45:31Z"
+      },
+      "evidence_ids": ["av-EV9"],
+      "sample": false,
+      "domain": "aviation",
+      "from_label": "Data flood on the FAA FTI network",
+      "link_id": "av-R11",
+      "domains": ["aviation"],
+      "merged_from": "lanes16/aviation",
+      "provenance": "verified"
+    }
+  ],
+  "coverage": [
+    {
+      "source_id": "aviation-src-us-dot-newsroom",
+      "name": "US DOT newsroom",
+      "domain": "aviation",
+      "url": "https://www.transportation.gov/newsroom/press-releases",
+      "last_read": "2026-11-29T21:47:56Z",
+      "read_health": "http_error",
+      "cadence": "could not read (HTTP 403)",
+      "sample": false,
+      "note": "From av-B5: VERIFIED as our read-health record (lanes16/aviation VERIFY.md section 5), not an issuer statement. What the source published is UNKNOWN.",
+      "merged_from": "lanes16/aviation"
+    }
+  ]
+}

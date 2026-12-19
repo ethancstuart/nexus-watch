@@ -1,0 +1,44 @@
+[
+  {
+    "adapter": "usgs",
+    "file": "usgs-20261130T133041Z.json.raw",
+    "read_at": "2026-11-30T13:30:41Z",
+    "count": 129
+  },
+  {
+    "adapter": "nws",
+    "file": "nws-20261130T133038Z.json.raw",
+    "read_at": "2026-11-30T13:30:38Z",
+    "count": 2
+  },
+  {
+    "adapter": "faa_nas",
+    "file": "faa_nas-20261130T133036Z.json.raw",
+    "read_at": "2026-11-30T13:30:36Z",
+    "count": 4
+  },
+  {
+    "adapter": "fedreg",
+    "file": "fedreg-20261130T123019Z.json.raw",
+    "read_at": "2026-11-30T12:30:19Z",
+    "count": 22
+  },
+  {
+    "adapter": "ai_feeds",
+    "file": "ai_feeds-20261130T123008Z.json.raw",
+    "read_at": "2026-11-30T12:30:08Z",
+    "count": 178
+  },
+  {
+    "adapter": "kev",
+    "file": "kev-20261130T102933Z.json.raw",
+    "read_at": "2026-11-30T10:29:33Z",
+    "count": 42
+  },
+  {
+    "adapter": "eia",
+    "file": "eia-20261130T102920Z.bin.raw",
+    "read_at": "2026-11-30T10:29:20Z",
+    "count": 2
+  }
+]

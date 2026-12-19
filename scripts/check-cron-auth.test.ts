@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeAll, afterAll } from 'vitest';
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, writeFileSync, rmSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -19,7 +19,7 @@ import { join } from 'node:path';
  */
 
 const SCRIPT = join(process.cwd(), 'scripts', 'check-cron-auth.ts');
-const TSX = join(process.cwd(), 'node_modules', '.bin', 'tsx');
+const TSX = import.meta.resolve('tsx');
 
 const GOOD = `import { requireCron } from '../_cron-utils.js';
 export default async function handler(req, res) {
@@ -194,7 +194,7 @@ function writeRepo(handlers: Record<string, string>) {
 }
 
 function runGuard() {
-  const r = spawnSync(TSX, [SCRIPT], { cwd: root, encoding: 'utf8' });
+  const r = spawnSync(process.execPath, ['--import', TSX, SCRIPT], { cwd: root, encoding: 'utf8' });
   return { code: r.status, out: `${r.stdout}\n${r.stderr}` };
 }
 
@@ -258,5 +258,89 @@ describe('check-cron-auth', () => {
     writeRepo({ 'inline-and-secret': BAD['inline-and-secret']! });
     const { out } = runGuard();
     expect(out).toMatch(/CRON_SECRET is unset|fail closed|fails open/i);
+  });
+});
+
+const PY_GOOD = `"""Scheduled refresh; comments and docstrings do not count as auth."""
+from api._live.cron import CronHandler, require_cron
+
+class handler(CronHandler):
+    feeds = ('usgs',)
+    def do_GET(self):
+        """Read the public feeds after authorization."""
+        if not require_cron(self):
+            return
+        self.run_refresh()
+`;
+
+function writePythonRepo(source: string) {
+  rmSync(join(root, 'api'), { recursive: true, force: true });
+  writeRepo({ existing: GOOD });
+  writeFileSync(join(root, 'api/cron/python.py'), source);
+  writeFileSync(
+    join(root, 'vercel.json'),
+    JSON.stringify({ crons: [{ path: '/api/cron/existing' }, { path: '/api/cron/python' }] }),
+  );
+}
+
+describe('Python cron AST validation', () => {
+  it('accepts an explicit first-statement fail-closed helper call beside a TS route', () => {
+    writePythonRepo(PY_GOOD);
+    const { code, out } = runGuard();
+    expect(out).toContain('2 scheduled endpoint(s) authenticate');
+    expect(code).toBe(0);
+  });
+
+  const gate = 'if not require_cron(self):\n            return';
+  const invalid: Record<string, string> = {
+    'inherited-only': PY_GOOD.slice(0, PY_GOOD.indexOf('    def do_GET')),
+    'ignored-result': PY_GOOD.replace(gate, 'require_cron(self)'),
+    'late-gate': PY_GOOD.replace(gate, 'self.run_refresh()\n        ' + gate),
+    'nested-gate': PY_GOOD.replace(
+      gate,
+      'if self.path == "/allowed":\n            if not require_cron(self):\n                return',
+    ),
+    'no-return': PY_GOOD.replace(gate, 'if not require_cron(self):\n            pass'),
+    'side-effect-on-refusal': PY_GOOD.replace(
+      gate,
+      'if not require_cron(self):\n            self.run_refresh()\n            return',
+    ),
+    'return-side-effect': PY_GOOD.replace(gate, 'if not require_cron(self):\n            return self.run_refresh()'),
+    'string-only': PY_GOOD.replace(gate, '"if not require_cron(self): return"'),
+    'comment-only': PY_GOOD.replace(gate, '# if not require_cron(self): return'),
+    'wrong-import': PY_GOOD.replace('api._live.cron', 'untrusted.cron'),
+    'shadowed-helper': PY_GOOD + '\nrequire_cron = lambda request: True\n',
+    'local-shadow': PY_GOOD.replace(gate, 'require_cron = lambda request: True\n        ' + gate),
+    'module-io': PY_GOOD + '\nopen("should-never-be-created", "w").write("bad")\n',
+    'decorated-handler': PY_GOOD.replace('class handler', '@run_before_auth()\nclass handler'),
+    'decorated-method': PY_GOOD.replace('    def do_GET', '    @run_before_auth()\n    def do_GET'),
+    'default-io': PY_GOOD.replace('def do_GET(self)', 'def do_GET(self, data=fetch())'),
+    'class-io': PY_GOOD.replace("feeds = ('usgs',)", 'feeds = fetch()'),
+    'syntax-error': 'class handler(:',
+  };
+  it.each(Object.entries(invalid))('rejects %s without executing the file', (_name, source) => {
+    writePythonRepo(source);
+    const { code, out } = runGuard();
+    expect(code).toBe(1);
+    expect(out).toContain('/api/cron/python');
+    expect(out).not.toContain('/api/cron/existing ');
+    expect(existsSync(join(root, 'should-never-be-created'))).toBe(false);
+  });
+
+  it('still rejects a bad TS handler even when Python auth passes', () => {
+    writePythonRepo(PY_GOOD);
+    writeFileSync(join(root, 'api/cron/existing.ts'), BAD['no-auth']!);
+    const { code, out } = runGuard();
+    expect(code).toBe(1);
+    expect(out).toContain('/api/cron/existing ');
+    expect(out).not.toContain('/api/cron/python ');
+  });
+
+  it('rejects ambiguous TS and Python implementations of one route', () => {
+    writePythonRepo(PY_GOOD);
+    writeFileSync(join(root, 'api/cron/python.ts'), GOOD);
+    const { code, out } = runGuard();
+    expect(code).toBe(1);
+    expect(out).toContain('both .ts and .py');
   });
 });

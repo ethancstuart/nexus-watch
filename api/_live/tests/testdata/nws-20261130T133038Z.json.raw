@@ -1,0 +1,361 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.139b2bd87418bf6742f3c22cc0a813b71bac6e38.004.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.139b2bd87418bf6742f3c22cc0a813b71bac6e38.004.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.139b2bd87418bf6742f3c22cc0a813b71bac6e38.004.1",
+                "areaDesc": "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands",
+                "geocode": {
+                    "SAME": [
+                        "057655"
+                    ],
+                    "UGC": [
+                        "PZZ655"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/PZZ655"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7633dba62067c25b8b1b3537fd956dd7e68dbf3b.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.7633dba62067c25b8b1b3537fd956dd7e68dbf3b.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-29T14:06:00-08:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e359c876d42142cb60b64be5b2828e41e466a5e7.004.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.e359c876d42142cb60b64be5b2828e41e466a5e7.004.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-29T20:12:00-08:00"
+                    }
+                ],
+                "sent": "2026-11-30T02:45:00-08:00",
+                "effective": "2026-11-30T02:45:00-08:00",
+                "onset": "2026-12-01T07:00:00-08:00",
+                "expires": "2026-11-30T10:45:00-08:00",
+                "ends": "2026-12-02T03:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Gale Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Los Angeles/Oxnard CA",
+                "headline": "Gale Watch issued November 30 at 2:45AM PST until December 2 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
+                "description": "* WHAT...South winds 20 to 30 kt with gusts up to 35 kt and\ncombined seas 6 to 9 ft possible when conditions are worst.\n\n* WHERE...Inner waters from Point Mugu to San Mateo Pt. CA\nincluding Santa Catalina and Anacapa Islands.\n\n* WHEN...From Tuesday morning through late Tuesday night.\n\n* IMPACTS...Potentially strong winds may create dangerous sea\nconditions which could capsize or damage small and large\nvessels.\n\n* ADDITIONAL DETAILS...See the Coastal Waters Forecast (CWFLOX)\nfor more.",
+                "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and combined\nseas.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "MWWLOX"
+                    ],
+                    "WMOidentifier": [
+                        "WHUS76 KLOX 301045"
+                    ],
+                    "NWSheadline": [
+                        "GALE WATCH REMAINS IN EFFECT FROM TUESDAY MORNING THROUGH LATE TUESDAY NIGHT"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KLOX.GL.A.0023.261201T1500Z-261202T1100Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-02T03:00:00-08:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.9cf1c187dc8d4ad3960f2a1d675fd0bd5bb74a67.001.1,2026-11-28T20:07:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.7cadbd58e9f261f1ba8527f6a2a6d8e0bca1aad4.001.1,2026-11-28T14:08:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "GLA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d21b7df8c2024dbdd3d73b2248f186fa6183ddad.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d21b7df8c2024dbdd3d73b2248f186fa6183ddad.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.d21b7df8c2024dbdd3d73b2248f186fa6183ddad.001.1",
+                "areaDesc": "Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; Southern Ventura County Mountains; Northern Ventura County Mountains; Interstate 5 Corridor; Western San Gabriel Mountains and Highway 14 Corridor; Eastern San Gabriel Mountains; Western Antelope Valley Foothills; Eastern Antelope Valley Foothills",
+                "geocode": {
+                    "SAME": [
+                        "006083",
+                        "006111",
+                        "006037"
+                    ],
+                    "UGC": [
+                        "CAZ351",
+                        "CAZ352",
+                        "CAZ353",
+                        "CAZ376",
+                        "CAZ377",
+                        "CAZ378",
+                        "CAZ379",
+                        "CAZ380",
+                        "CAZ381",
+                        "CAZ382"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ351",
+                    "https://api.weather.gov/zones/forecast/CAZ352",
+                    "https://api.weather.gov/zones/forecast/CAZ353",
+                    "https://api.weather.gov/zones/forecast/CAZ376",
+                    "https://api.weather.gov/zones/forecast/CAZ377",
+                    "https://api.weather.gov/zones/forecast/CAZ378",
+                    "https://api.weather.gov/zones/forecast/CAZ379",
+                    "https://api.weather.gov/zones/forecast/CAZ380",
+                    "https://api.weather.gov/zones/forecast/CAZ381",
+                    "https://api.weather.gov/zones/forecast/CAZ382"
+                ],
+                "references": [],
+                "sent": "2026-11-29T11:25:00-08:00",
+                "effective": "2026-11-29T11:25:00-08:00",
+                "onset": "2026-12-01T04:00:00-08:00",
+                "expires": "2026-11-30T12:00:00-08:00",
+                "ends": "2026-12-01T22:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "High Wind Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Los Angeles/Oxnard CA",
+                "headline": "High Wind Watch issued November 29 at 11:25AM PST until December 1 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
+                "description": "* WHAT...Southeast to south winds 25 to 40 mph with gusts to 60 mph.\n\n* WHERE...Eastern Antelope Valley Foothills, Eastern San Gabriel\nMountains, Interstate 5 Corridor, Northern Ventura County\nMountains, Santa Barbara County Interior Mountains, Santa Ynez\nMountains Eastern Range, Santa Ynez Mountains Western Range,\nSouthern Ventura County Mountains, Western Antelope Valley\nFoothills, and Western San Gabriel Mountains and Highway 14\nCorridor.\n\n* WHEN...From late Monday night through Tuesday evening.\n\n* IMPACTS...Damaging winds could blow down trees and power lines.\nWidespread power outages are possible. Travel could be difficult,\nespecially for high profile vehicles.",
+                "instruction": "Monitor the latest forecasts and warnings for updates.\n\nFasten loose objects or shelter objects in a safe location prior to\nthe onset of winds.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "NPWLOX"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS76 KLOX 291925"
+                    ],
+                    "NWSheadline": [
+                        "HIGH WIND WATCH IN EFFECT FROM LATE MONDAY NIGHT THROUGH TUESDAY EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KLOX.HW.A.0007.261201T1200Z-261202T0600Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-01T22:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "HWA"
+                    ],
+                    "NationalWeatherService": [
+                        "HWA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d856d64c1d57ef98980a59d33395769b7688b6a.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d856d64c1d57ef98980a59d33395769b7688b6a.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.7d856d64c1d57ef98980a59d33395769b7688b6a.001.1",
+                "areaDesc": "Cuyama Valley; Catalina and Santa Barbara Islands; Santa Clarita Valley; Santa Barbara County Central Coast Beaches; Santa Barbara County Inland Central Coast; Santa Ynez Valley; Santa Barbara County Southwestern Coast; Santa Barbara County Southeastern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; Ventura County Beaches; Ventura County Inland Coast; Lake Casitas; Ojai Valley; Central Ventura County Valleys; Malibu Coast; Los Angeles County Beaches; Palos Verdes Hills; Los Angeles County Inland Coast including Downtown Los Angeles; Western Santa Monica Mountains Recreational Area; Eastern Santa Monica Mountains Recreational Area; Calabasas and Agoura Hills; Western San Fernando Valley; Eastern San Fernando Valley; Southeastern Ventura County Valleys; Santa Susana Mountains; Southern Ventura County Mountains; Northern Ventura County Mountains; Interstate 5 Corridor; Western San Gabriel Mountains and Highway 14 Corridor; Eastern San Gabriel Mountains; Western Antelope Valley Foothills; Eastern Antelope Valley Foothills; Antelope Valley; Los Angeles County San Gabriel Valley; San Miguel and Santa Rosa Islands; Santa Cruz and Anacapa Islands",
+                "geocode": {
+                    "SAME": [
+                        "006083",
+                        "006037",
+                        "006111"
+                    ],
+                    "UGC": [
+                        "CAZ038",
+                        "CAZ087",
+                        "CAZ088",
+                        "CAZ346",
+                        "CAZ347",
+                        "CAZ348",
+                        "CAZ349",
+                        "CAZ350",
+                        "CAZ351",
+                        "CAZ352",
+                        "CAZ353",
+                        "CAZ354",
+                        "CAZ355",
+                        "CAZ356",
+                        "CAZ357",
+                        "CAZ358",
+                        "CAZ362",
+                        "CAZ366",
+                        "CAZ367",
+                        "CAZ368",
+                        "CAZ369",
+                        "CAZ370",
+                        "CAZ371",
+                        "CAZ372",
+                        "CAZ373",
+                        "CAZ374",
+                        "CAZ375",
+                        "CAZ376",
+                        "CAZ377",
+                        "CAZ378",
+                        "CAZ379",
+                        "CAZ380",
+                        "CAZ381",
+                        "CAZ382",
+                        "CAZ383",
+                        "CAZ548",
+                        "CAZ549",
+                        "CAZ550"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ038",
+                    "https://api.weather.gov/zones/forecast/CAZ087",
+                    "https://api.weather.gov/zones/forecast/CAZ088",
+                    "https://api.weather.gov/zones/forecast/CAZ346",
+                    "https://api.weather.gov/zones/forecast/CAZ347",
+                    "https://api.weather.gov/zones/forecast/CAZ348",
+                    "https://api.weather.gov/zones/forecast/CAZ349",
+                    "https://api.weather.gov/zones/forecast/CAZ350",
+                    "https://api.weather.gov/zones/forecast/CAZ351",
+                    "https://api.weather.gov/zones/forecast/CAZ352",
+                    "https://api.weather.gov/zones/forecast/CAZ353",
+                    "https://api.weather.gov/zones/forecast/CAZ354",
+                    "https://api.weather.gov/zones/forecast/CAZ355",
+                    "https://api.weather.gov/zones/forecast/CAZ356",
+                    "https://api.weather.gov/zones/forecast/CAZ357",
+                    "https://api.weather.gov/zones/forecast/CAZ358",
+                    "https://api.weather.gov/zones/forecast/CAZ362",
+                    "https://api.weather.gov/zones/forecast/CAZ366",
+                    "https://api.weather.gov/zones/forecast/CAZ367",
+                    "https://api.weather.gov/zones/forecast/CAZ368",
+                    "https://api.weather.gov/zones/forecast/CAZ369",
+                    "https://api.weather.gov/zones/forecast/CAZ370",
+                    "https://api.weather.gov/zones/forecast/CAZ371",
+                    "https://api.weather.gov/zones/forecast/CAZ372",
+                    "https://api.weather.gov/zones/forecast/CAZ373",
+                    "https://api.weather.gov/zones/forecast/CAZ374",
+                    "https://api.weather.gov/zones/forecast/CAZ375",
+                    "https://api.weather.gov/zones/forecast/CAZ376",
+                    "https://api.weather.gov/zones/forecast/CAZ377",
+                    "https://api.weather.gov/zones/forecast/CAZ378",
+                    "https://api.weather.gov/zones/forecast/CAZ379",
+                    "https://api.weather.gov/zones/forecast/CAZ380",
+                    "https://api.weather.gov/zones/forecast/CAZ381",
+                    "https://api.weather.gov/zones/forecast/CAZ382",
+                    "https://api.weather.gov/zones/forecast/CAZ383",
+                    "https://api.weather.gov/zones/forecast/CAZ548",
+                    "https://api.weather.gov/zones/forecast/CAZ549",
+                    "https://api.weather.gov/zones/forecast/CAZ550"
+                ],
+                "references": [],
+                "sent": "2026-11-29T10:56:00-08:00",
+                "effective": "2026-11-29T10:56:00-08:00",
+                "onset": "2026-12-01T01:00:00-08:00",
+                "expires": "2026-11-30T14:00:00-08:00",
+                "ends": "2026-12-01T22:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Los Angeles/Oxnard CA",
+                "headline": "Flood Watch issued November 29 at 10:56AM PST until December 1 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
+                "description": "* WHAT...LIFE THREATENING FLOODING caused by excessive rainfall is\npossible.\n\n* WHERE...A portion of southwest California, including Los Angeles,\nVentura, and Santa Barbara counties as well as the Channel Islands\nand Catalina Island.\n\n* WHEN...From late Monday night through Tuesday evening.\n\n* IMPACTS...Excessive rainfall may result in significant and LIFE\nTHREATENING flooding of roads and other low-lying areas. In\naddition, there will be the risk for flooding of creeks and small\nstreams, as well as rapid rises in rivers, causing swift water\nrescues. There is also a significant threat of rockslides and\nmudslides, especially in the mountains and canyon roadways. For\nrecent burn areas, there is the potential for dangerous debris\nflows in and around recent burn scars.\n\n* ADDITIONAL DETAILS...\n- Rain rates of 0.50 to 1.00 inch per hour will be likely, with\nlocal rates up to 1.50 inch per hour near thunderstorms and\ncoastal slopes. Due to the convective nature of this system there\nwill also be the risk for intense sub-hourly rain rates that\ncould contribute to the dangerous flash flooding and debris\nflows, especially in recent burn scar areas. Storm totals in the\nWatch Area are expected to range between 2.0 and 4.0 inches,\nexcept for 4.0 to 8.0 inches across south and southwest facing\nfoothills and coastal slopes.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings and have multiple ways to receive alerts. Those living in\nareas prone to flooding or near recent burn scars should be prepared\nto take action should flooding develop. People are urged to check the\nlatest road conditions as this significant storm will likely bring\nnumerous road closures and travel delays.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFALOX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KLOX 291856"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH IN EFFECT FROM LATE MONDAY NIGHT THROUGH TUESDAY EVENING FOR LOS ANGELES, VENTURA, AND SANTA BARBARA COUNTIES DUE TO THE POTENTIAL FOR DANGEROUS AND LIFE THREATENING FLOODING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KLOX.FA.A.0005.261201T0900Z-261202T0600Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-01T22:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current watches, warnings, and advisories",
+    "updated": "2026-11-30T13:30:19+00:00"
+}
